@@ -1,0 +1,26 @@
+{
+  "maslov": [
+    ["x", "Spatial coordinate along the wave profile", "m"],
+    ["λ", "Spectral parameter (Re λ > 0 denotes growth for a temporal eigenvalue)", "1/s"],
+    ["n", "Symplectic half-dimension of Hamiltonian phase space", "1"],
+    ["m", "Dimension of a general first-order spatial ODE system", "1"],
+    ["J", "Canonical symplectic matrix [0 −I; I 0]", "1"],
+    ["C", "Symmetric 2n × 2n spectral pencil C(x, λ) in scaled state coordinates", "1/m"],
+    ["B", "Hamiltonian spatial generator J⁻¹ C(x, λ)", "1/m"],
+    ["A", "General m × m first-order spatial matrix A(x, λ)", "1/m"],
+    ["A_k", "Additive k-th compound matrix on the k-th exterior power", "1/m"],
+    ["Ω", "Canonical bilinear symplectic pairing uᵀ J v", "1"],
+    ["κ", "Unwrapped Maslov angle on the Lagrangian Grassmannian", "rad"],
+    ["κ_j", "Individual Souriau subangles of Q_S = (U − iV)(U + iV)⁻¹", "rad"],
+    ["I_hom", "Homoclinic Maslov index (κ(L) − κ(−L)) / (2π)", "1"],
+    ["I_per", "Periodic Maslov index via exterior power iteration", "1"],
+    ["D", "Analytic real or complex Evans function D(λ)", "1"],
+    ["Q", "Orthonormal frame with independent columns", "1"],
+    ["Q_S", "Square symmetric unitary Souriau matrix for the frame [U; V]", "1"],
+    ["P", "Asymptotic spectral projection tracked by Kato's ODE", "1"],
+    ["T_LT", "Lazutkin–Treschev homoclinic transversality invariant T(û)", "1"],
+    ["K_Ham", "Kapitula–Kevrekidis–Sandstede Hamiltonian–Krein index", "1"],
+    ["σ_ess", "Essential spectrum (asymptotic Fredholm borders)", "1/s"],
+    ["γ", "Sheet coordinate with λ = λ_branch ± γ² (λ = 1 − γ² at the Schrödinger edge)", "1/s^(1/2)"]
+  ]
+}

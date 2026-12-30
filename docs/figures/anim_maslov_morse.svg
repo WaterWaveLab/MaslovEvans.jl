@@ -1,0 +1,2052 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 883.08 450.072" role="img" aria-label="The Maslov angle rotates along a Pöschl–Teller well. Independent spectral scans show a rising index for the well and a reversal for the coupled waves." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="anim_maslov_morse-figure_1">
+  <g id="anim_maslov_morse-patch_1">
+   <path d="M 0 450.072  L 883.08 450.072  L 883.08 0  L 0 0  L 0 450.072  z " fill="none" />
+  </g>
+  <g id="anim_maslov_morse-axes_1">
+   <g id="anim_maslov_morse-patch_2">
+    <path d="M 58.419 181.944  L 186.561 181.944  L 186.561 53.802  L 58.419 53.802  L 58.419 181.944  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-line2d_1">
+    <path d="M 58.419 117.873  L 186.561 117.873  " clip-path="url(#anim_maslov_morse-p419efaa540)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_1">
+    <g id="anim_maslov_morse-xtick_1">
+     <g id="anim_maslov_morse-line2d_2">
+      <defs>
+       <path id="anim_maslov_morse-m24af6be14a" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="66.776087" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_1">
+      <g transform="translate(61.676087 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_maslov_morse-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="anim_maslov_morse-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_2">
+     <g id="anim_maslov_morse-line2d_3">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="122.49" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_2">
+      <g transform="translate(120.14 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_maslov_morse-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_3">
+     <g id="anim_maslov_morse-line2d_4">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="178.203913" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_3">
+      <g transform="translate(175.853913 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_4">
+     <g transform="translate(103.226602 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_maslov_morse-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-52" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(149.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(175.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(200.499969 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(252.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(298.09996 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(335.299957 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_2">
+    <g id="anim_maslov_morse-ytick_1">
+     <g id="anim_maslov_morse-line2d_5">
+      <defs>
+       <path id="anim_maslov_morse-m278d97f7d2" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="58.419" y="173.586913" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_5">
+      <g transform="translate(42.219 177.076757) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_2">
+     <g id="anim_maslov_morse-line2d_6">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="58.419" y="117.873" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_6">
+      <g transform="translate(47.719 121.362844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_3">
+     <g id="anim_maslov_morse-line2d_7">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="58.419" y="62.159087" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_7">
+      <g transform="translate(47.719 65.648931) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_8">
+     <g transform="translate(35.720328 149.97757) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_maslov_morse-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-49" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-67" transform="translate(154.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(204.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(231.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(285.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(331.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-79" transform="translate(368.599945 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(420.09993 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(445.099915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(496.999908 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(542.699905 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(579.899902 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_8">
+    <path d="M 178.203913 117.873  L 178.032166 113.501737  L 177.517982 109.157424  L 176.664533 104.866845  L 175.47708 100.656454  L 173.962944 96.552209  L 172.13146 92.579413  L 169.99392 88.76256  L 167.563502 85.125184  L 164.855192 81.689708  L 161.885686 78.477314  L 158.673292 75.507808  L 155.237816 72.799498  L 151.60044 70.36908  L 147.783587 68.23154  L 143.810791 66.400056  L 139.706546 64.88592  L 135.496155 63.698467  L 131.205576 62.845018  L 126.861263 62.330834  L 122.49 62.159087  L 118.118737 62.330834  L 113.774424 62.845018  L 109.483845 63.698467  L 105.273454 64.88592  L 101.169209 66.400056  L 97.196413 68.23154  L 93.37956 70.36908  L 89.742184 72.799498  L 86.306708 75.507808  L 83.094314 78.477314  L 80.124808 81.689708  L 77.416498 85.125184  L 74.98608 88.76256  L 72.84854 92.579413  L 71.017056 96.552209  L 69.50292 100.656454  L 68.315467 104.866845  L 67.462018 109.157424  L 66.947834 113.501737  L 66.776087 117.873  L 66.947834 122.244263  L 67.462018 126.588576  L 68.315467 130.879155  L 69.50292 135.089546  L 71.017056 139.193791  L 72.84854 143.166587  L 74.98608 146.98344  L 77.416498 150.620816  L 80.124808 154.056292  L 83.094314 157.268686  L 86.306708 160.238192  L 89.742184 162.946502  L 93.37956 165.37692  L 97.196413 167.51446  L 101.169209 169.345944  L 105.273454 170.86008  L 109.483845 172.047533  L 113.774424 172.900982  L 118.118737 173.415166  L 122.49 173.586913  L 126.861263 173.415166  L 131.205576 172.900982  L 135.496155 172.047533  L 139.706546 170.86008  L 143.810791 169.345944  L 147.783587 167.51446  L 151.60044 165.37692  L 155.237816 162.946502  L 158.673292 160.238192  L 161.885686 157.268686  L 164.855192 154.056292  L 167.563502 150.620816  L 169.99392 146.98344  L 172.13146 143.166587  L 173.962944 139.193791  L 175.47708 135.089546  L 176.664533 130.879155  L 177.517982 126.588576  L 178.032166 122.244263  L 178.203913 117.873  L 178.203913 117.873  " clip-path="url(#anim_maslov_morse-p419efaa540)" fill="none" stroke="#9c86c8" stroke-width="1.1" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_9">
+    <path d="M 122.49 181.944  L 122.49 53.802  " clip-path="url(#anim_maslov_morse-p419efaa540)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-line2d_10">
+    <path d="M 98.612609 168.210961  L 99.571244 168.654598  L 99.571244 168.654598  " clip-path="url(#anim_maslov_morse-p419efaa540)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_11">
+    <path d="M 122.49 117.873  L 99.571244 168.654598  " clip-path="url(#anim_maslov_morse-p419efaa540)" fill="none" stroke="#8e2a3f" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_3">
+    <path d="M 58.419 181.944  L 58.419 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_4">
+    <path d="M 58.419 181.944  L 186.561 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_12">
+    <defs>
+     <path id="anim_maslov_morse-m2cf8fa9b89" d="M 0 3.8  C 1.007772 3.8 1.974404 3.399608 2.687006 2.687006  C 3.399608 1.974404 3.8 1.007772 3.8 0  C 3.8 -1.007772 3.399608 -1.974404 2.687006 -2.687006  C 1.974404 -3.399608 1.007772 -3.8 0 -3.8  C -1.007772 -3.8 -1.974404 -3.399608 -2.687006 -2.687006  C -3.399608 -1.974404 -3.8 -1.007772 -3.8 0  C -3.8 1.007772 -3.399608 1.974404 -2.687006 2.687006  C -1.974404 3.399608 -1.007772 3.8 0 3.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anim_maslov_morse-p419efaa540)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="99.571244" y="168.654598" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_2">
+   <g id="anim_maslov_morse-patch_5">
+    <path d="M 261.99 100.296  L 423.99 100.296  L 423.99 53.802  L 261.99 53.802  L 261.99 100.296  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_3">
+    <g id="anim_maslov_morse-xtick_4">
+     <g id="anim_maslov_morse-line2d_13">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="283.779474" y="100.296" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_9">
+      <g transform="translate(278.679474 113.275688) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_maslov_morse-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_5">
+     <g id="anim_maslov_morse-line2d_14">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="362.726842" y="100.296" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_10">
+      <g transform="translate(360.376842 113.275688) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_6">
+     <g id="anim_maslov_morse-line2d_15">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="410.095263" y="100.296" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_11">
+      <g transform="translate(407.745263 113.275688) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_maslov_morse-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_4">
+    <g id="anim_maslov_morse-ytick_4">
+     <g id="anim_maslov_morse-line2d_16">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="94.48425" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_12">
+      <g transform="translate(251.29 97.974094) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_5">
+     <g id="anim_maslov_morse-line2d_17">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="59.61375" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_13">
+      <g transform="translate(251.29 63.103594) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_14">
+     <g transform="translate(244.832344 87.160992) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_maslov_morse-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(95.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(139.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(166.199982 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_18">
+    <path d="M 267.99 94.48425  L 283.384737 94.48425  L 283.384737 88.6725  L 284.174211 88.6725  L 284.174211 82.86075  L 362.332105 82.86075  L 362.332105 77.049  L 363.121579 77.049  L 363.121579 71.23725  L 409.700526 71.23725  L 409.700526 65.4255  L 410.49 65.4255  L 410.49 59.61375  L 417.99 59.61375  L 417.99 59.61375  " clip-path="url(#anim_maslov_morse-p2cfa128dc7)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_19">
+    <path d="M 267.99 94.48425  L 268.384737 94.48425  L 268.384737 94.48425  L 269.174211 94.48425  L 269.174211 94.48425  L 269.963684 94.48425  L 269.963684 94.48425  L 270.753158 94.48425  L 270.753158 94.48425  L 271.542632 94.48425  L 271.542632 94.48425  L 272.332105 94.48425  L 272.332105 94.48425  L 273.121579 94.48425  L 273.121579 94.48425  L 273.911053 94.48425  L 273.911053 94.48425  L 274.700526 94.48425  L 274.700526 94.48425  L 275.49 94.48425  L 275.49 94.48425  L 276.279474 94.48425  L 276.279474 94.48425  L 277.068947 94.48425  L 277.068947 94.48425  L 277.858421 94.48425  L 277.858421 94.48425  L 278.647895 94.48425  L 278.647895 94.48425  L 279.437368 94.48425  L 279.437368 94.48425  L 280.226842 94.48425  L 280.226842 94.48425  L 281.016316 94.48425  L 281.016316 94.48425  L 281.805789 94.48425  L 281.805789 94.48425  L 282.200526 94.48425  " clip-path="url(#anim_maslov_morse-p2cfa128dc7)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_6">
+    <path d="M 261.99 100.296  L 261.99 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_7">
+    <path d="M 261.99 100.296  L 423.99 100.296  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_20">
+    <defs>
+     <path id="anim_maslov_morse-mf98736cfbe" d="M 0 3.8  C 1.007772 3.8 1.974404 3.399608 2.687006 2.687006  C 3.399608 1.974404 3.8 1.007772 3.8 0  C 3.8 -1.007772 3.399608 -1.974404 2.687006 -2.687006  C 1.974404 -3.399608 1.007772 -3.8 0 -3.8  C -1.007772 -3.8 -1.974404 -3.399608 -2.687006 -2.687006  C -3.399608 -1.974404 -3.8 -1.007772 -3.8 0  C -3.8 1.007772 -3.399608 1.974404 -2.687006 2.687006  C -1.974404 3.399608 -1.007772 3.8 0 3.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anim_maslov_morse-p2cfa128dc7)">
+     <use xlink:href="#anim_maslov_morse-mf98736cfbe" x="282.200526" y="94.48425" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_3">
+   <g id="anim_maslov_morse-patch_8">
+    <path d="M 261.99 181.944  L 423.99 181.944  L 423.99 135.45  L 261.99 135.45  L 261.99 181.944  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_5">
+    <g id="anim_maslov_morse-xtick_7">
+     <g id="anim_maslov_morse-line2d_21">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="267.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_15">
+      <g transform="translate(259.49 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_maslov_morse-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_8">
+     <g id="anim_maslov_morse-line2d_22">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="305.49" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_16">
+      <g transform="translate(299.74 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_9">
+     <g id="anim_maslov_morse-line2d_23">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="342.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_17">
+      <g transform="translate(337.24 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_10">
+     <g id="anim_maslov_morse-line2d_24">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="380.49" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_18">
+      <g transform="translate(374.74 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_maslov_morse-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_11">
+     <g id="anim_maslov_morse-line2d_25">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="417.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_19">
+      <g transform="translate(412.24 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_20">
+     <g transform="translate(298.384688 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_maslov_morse-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-3bb" d="M 3354 416  C 3328 474 3296 499 3226 518  C 3091 352 2963 320 2829 320  C 2624 320 2547 525 2298 1370  L 1613 3642  C 1389 4397 1030 4467 838 4467  C 589 4467 384 4269 218 4026  C 230 3942 275 3930 326 3917  C 454 4013 621 4077 781 4077  C 960 4077 1210 3942 1472 3059  L 1555 2784  L 141 0  L 301 -77  C 448 -38 608 -13 781 0  L 1696 2323  L 2150 806  C 2330 211 2483 -70 2803 -70  C 2989 -70 3238 166 3354 416  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(145.099976 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(187.899963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(219.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(256.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(302.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(328.799942 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(353.799927 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(405.699921 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(451.399918 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(488.599915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(534.299911 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(613.299896 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(657.999893 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(689.599884 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(734.299881 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(771.499878 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-3bb" transform="translate(796.499863 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_6">
+    <g id="anim_maslov_morse-ytick_6">
+     <g id="anim_maslov_morse-line2d_26">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="174.195" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_21">
+      <g transform="translate(251.29 177.684844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_7">
+     <g id="anim_maslov_morse-line2d_27">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="143.199" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_22">
+      <g transform="translate(251.29 146.688844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_23">
+     <g transform="translate(244.832344 176.876766) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_maslov_morse-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+       <path id="anim_maslov_morse-LinLibertineO-2013" d="M 422 1523  L 3008 1523  C 3091 1523 3174 1651 3174 1728  C 3174 1786 3155 1837 3085 1837  L 499 1837  C 422 1837 333 1709 333 1632  C 333 1581 352 1523 422 1523  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-4c" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(52.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-2013" transform="translate(147.899979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" transform="translate(202.699966 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(251.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_28">
+    <path d="M -1 112.203  L 21.4275 112.203  L 21.4275 143.199  L 304.5525 143.199  L 304.5525 158.697  L 306.4275 158.697  L 306.4275 174.195  L 390.8025 174.195  L 390.8025 143.199  L 443.3025 143.199  L 443.3025 112.203  L 459.24 112.203  L 459.24 112.203  " clip-path="url(#anim_maslov_morse-p99923f610a)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_maslov_morse-line2d_29">
+    <path d="M -1 112.203  L 21.4275 112.203  L 21.4275 143.199  L 282.99 143.199  L 282.99 143.199  " clip-path="url(#anim_maslov_morse-p99923f610a)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_maslov_morse-patch_9">
+    <path d="M 261.99 181.944  L 261.99 135.45  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_10">
+    <path d="M 261.99 181.944  L 423.99 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_30">
+    <g clip-path="url(#anim_maslov_morse-p99923f610a)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="282.99" y="143.199" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_4">
+   <g id="anim_maslov_morse-patch_11">
+    <path d="M 508.419 181.944  L 636.561 181.944  L 636.561 53.802  L 508.419 53.802  L 508.419 181.944  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-line2d_31">
+    <path d="M 508.419 117.873  L 636.561 117.873  " clip-path="url(#anim_maslov_morse-p045f47b3a1)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_7">
+    <g id="anim_maslov_morse-xtick_12">
+     <g id="anim_maslov_morse-line2d_32">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="516.776087" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_24">
+      <g transform="translate(511.676087 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_13">
+     <g id="anim_maslov_morse-line2d_33">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="572.49" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_25">
+      <g transform="translate(570.14 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_14">
+     <g id="anim_maslov_morse-line2d_34">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="628.203913" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_26">
+      <g transform="translate(625.853913 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_27">
+     <g transform="translate(553.226602 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-52" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(149.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(175.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(200.499969 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(252.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(298.09996 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(335.299957 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_8">
+    <g id="anim_maslov_morse-ytick_8">
+     <g id="anim_maslov_morse-line2d_35">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="508.419" y="173.586913" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_28">
+      <g transform="translate(492.219 177.076757) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_9">
+     <g id="anim_maslov_morse-line2d_36">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="508.419" y="117.873" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_29">
+      <g transform="translate(497.719 121.362844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_10">
+     <g id="anim_maslov_morse-line2d_37">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="508.419" y="62.159087" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_30">
+      <g transform="translate(497.719 65.648931) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_31">
+     <g transform="translate(485.720328 149.97757) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-49" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-67" transform="translate(154.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(204.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(231.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(285.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(331.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-79" transform="translate(368.599945 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(420.09993 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(445.099915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(496.999908 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(542.699905 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(579.899902 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_38">
+    <path d="M 628.203913 117.873  L 628.032166 113.501737  L 627.517982 109.157424  L 626.664533 104.866845  L 625.47708 100.656454  L 623.962944 96.552209  L 622.13146 92.579413  L 619.99392 88.76256  L 617.563502 85.125184  L 614.855192 81.689708  L 611.885686 78.477314  L 608.673292 75.507808  L 605.237816 72.799498  L 601.60044 70.36908  L 597.783587 68.23154  L 593.810791 66.400056  L 589.706546 64.88592  L 585.496155 63.698467  L 581.205576 62.845018  L 576.861263 62.330834  L 572.49 62.159087  L 568.118737 62.330834  L 563.774424 62.845018  L 559.483845 63.698467  L 555.273454 64.88592  L 551.169209 66.400056  L 547.196413 68.23154  L 543.37956 70.36908  L 539.742184 72.799498  L 536.306708 75.507808  L 533.094314 78.477314  L 530.124808 81.689708  L 527.416498 85.125184  L 524.98608 88.76256  L 522.84854 92.579413  L 521.017056 96.552209  L 519.50292 100.656454  L 518.315467 104.866845  L 517.462018 109.157424  L 516.947834 113.501737  L 516.776087 117.873  L 516.947834 122.244263  L 517.462018 126.588576  L 518.315467 130.879155  L 519.50292 135.089546  L 521.017056 139.193791  L 522.84854 143.166587  L 524.98608 146.98344  L 527.416498 150.620816  L 530.124808 154.056292  L 533.094314 157.268686  L 536.306708 160.238192  L 539.742184 162.946502  L 543.37956 165.37692  L 547.196413 167.51446  L 551.169209 169.345944  L 555.273454 170.86008  L 559.483845 172.047533  L 563.774424 172.900982  L 568.118737 173.415166  L 572.49 173.586913  L 576.861263 173.415166  L 581.205576 172.900982  L 585.496155 172.047533  L 589.706546 170.86008  L 593.810791 169.345944  L 597.783587 167.51446  L 601.60044 165.37692  L 605.237816 162.946502  L 608.673292 160.238192  L 611.885686 157.268686  L 614.855192 154.056292  L 617.563502 150.620816  L 619.99392 146.98344  L 622.13146 143.166587  L 623.962944 139.193791  L 625.47708 135.089546  L 626.664533 130.879155  L 627.517982 126.588576  L 628.032166 122.244263  L 628.203913 117.873  L 628.203913 117.873  " clip-path="url(#anim_maslov_morse-p045f47b3a1)" fill="none" stroke="#9c86c8" stroke-width="1.1" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_39">
+    <path d="M 572.49 181.944  L 572.49 53.802  " clip-path="url(#anim_maslov_morse-p045f47b3a1)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-line2d_40">
+    <path d="M 548.612609 168.210961  L 551.810223 169.606808  L 555.096911 170.802392  L 558.4393 171.786059  L 561.881358 172.567578  L 565.390617 173.13274  L 569.000351 173.477518  L 572.320656 173.586656  L 575.813641 173.487688  L 579.365428 173.161051  L 582.843208 172.616504  L 586.05814 171.909522  L 589.654407 170.876993  L 592.765535 169.766572  L 596.105452 168.334377  L 599.66841 166.508112  L 602.440141 164.852029  L 605.382434 162.841077  L 608.37985 160.487068  L 611.39574 157.752613  L 613.415205 155.677335  L 615.41854 153.386104  L 617.381517 150.869846  L 619.283242 148.112587  L 621.093361 145.108149  L 622.782243 141.846536  L 624.313512 138.326942  L 625.649265 134.55031  L 626.748529 130.52417  L 627.5681 126.266032  L 628.065727 121.794569  L 628.199204 117.14863  L 627.930434 112.35953  L 627.641705 109.978095  L 627.227673 107.48901  L 626.701364 105.021224  L 626.063857 102.5798  L 625.31646 100.169745  L 624.428354 97.712457  L 623.426016 95.299511  L 622.311649 92.936212  L 621.087705 90.627759  L 619.732307 88.33989  L 618.269283 86.119302  L 616.701968 83.971053  L 615.033931 81.900038  L 615.033931 81.900038  " clip-path="url(#anim_maslov_morse-p045f47b3a1)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_41">
+    <path d="M 572.49 117.873  L 615.033931 81.900038  " clip-path="url(#anim_maslov_morse-p045f47b3a1)" fill="none" stroke="#8e2a3f" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_12">
+    <path d="M 508.419 181.944  L 508.419 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_13">
+    <path d="M 508.419 181.944  L 636.561 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_42">
+    <g clip-path="url(#anim_maslov_morse-p045f47b3a1)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="615.033931" y="81.900038" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_5">
+   <g id="anim_maslov_morse-patch_14">
+    <path d="M 711.99 100.296  L 873.99 100.296  L 873.99 53.802  L 711.99 53.802  L 711.99 100.296  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_9">
+    <g id="anim_maslov_morse-xtick_15">
+     <g id="anim_maslov_morse-line2d_43">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="733.779474" y="100.296" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_32">
+      <g transform="translate(728.679474 113.275688) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_16">
+     <g id="anim_maslov_morse-line2d_44">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="812.726842" y="100.296" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_33">
+      <g transform="translate(810.376842 113.275688) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_17">
+     <g id="anim_maslov_morse-line2d_45">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="860.095263" y="100.296" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_34">
+      <g transform="translate(857.745263 113.275688) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_10">
+    <g id="anim_maslov_morse-ytick_11">
+     <g id="anim_maslov_morse-line2d_46">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="94.48425" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_35">
+      <g transform="translate(701.29 97.974094) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_12">
+     <g id="anim_maslov_morse-line2d_47">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="59.61375" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_36">
+      <g transform="translate(701.29 63.103594) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_37">
+     <g transform="translate(694.832344 87.160992) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(95.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(139.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(166.199982 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_48">
+    <path d="M 717.99 94.48425  L 733.384737 94.48425  L 733.384737 88.6725  L 734.174211 88.6725  L 734.174211 82.86075  L 812.332105 82.86075  L 812.332105 77.049  L 813.121579 77.049  L 813.121579 71.23725  L 859.700526 71.23725  L 859.700526 65.4255  L 860.49 65.4255  L 860.49 59.61375  L 867.99 59.61375  L 867.99 59.61375  " clip-path="url(#anim_maslov_morse-p4ba05318eb)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_49">
+    <path d="M 717.99 94.48425  L 733.384737 94.48425  L 733.384737 88.6725  L 734.174211 88.6725  L 734.174211 82.86075  L 776.411053 82.86075  L 776.411053 82.86075  " clip-path="url(#anim_maslov_morse-p4ba05318eb)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_15">
+    <path d="M 711.99 100.296  L 711.99 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_16">
+    <path d="M 711.99 100.296  L 873.99 100.296  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_50">
+    <g clip-path="url(#anim_maslov_morse-p4ba05318eb)">
+     <use xlink:href="#anim_maslov_morse-mf98736cfbe" x="776.411053" y="82.86075" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_6">
+   <g id="anim_maslov_morse-patch_17">
+    <path d="M 711.99 181.944  L 873.99 181.944  L 873.99 135.45  L 711.99 135.45  L 711.99 181.944  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_11">
+    <g id="anim_maslov_morse-xtick_18">
+     <g id="anim_maslov_morse-line2d_51">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="717.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_38">
+      <g transform="translate(709.49 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_19">
+     <g id="anim_maslov_morse-line2d_52">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="755.49" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_39">
+      <g transform="translate(749.74 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_20">
+     <g id="anim_maslov_morse-line2d_53">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="792.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_40">
+      <g transform="translate(787.24 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_21">
+     <g id="anim_maslov_morse-line2d_54">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="830.49" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_41">
+      <g transform="translate(824.74 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_22">
+     <g id="anim_maslov_morse-line2d_55">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="867.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_42">
+      <g transform="translate(862.24 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_43">
+     <g transform="translate(748.384688 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(145.099976 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(187.899963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(219.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(256.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(302.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(328.799942 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(353.799927 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(405.699921 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(451.399918 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(488.599915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(534.299911 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(613.299896 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(657.999893 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(689.599884 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(734.299881 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(771.499878 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-3bb" transform="translate(796.499863 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_12">
+    <g id="anim_maslov_morse-ytick_13">
+     <g id="anim_maslov_morse-line2d_56">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="174.195" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_44">
+      <g transform="translate(701.29 177.684844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_14">
+     <g id="anim_maslov_morse-line2d_57">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="143.199" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_45">
+      <g transform="translate(701.29 146.688844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_46">
+     <g transform="translate(694.832344 176.876766) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-4c" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(52.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-2013" transform="translate(147.899979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" transform="translate(202.699966 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(251.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_58">
+    <path d="M 380.5275 81.207  L 380.80875 81.207  L 380.80875 112.203  L 380.88375 112.203  L 471.4275 112.203  L 471.4275 143.199  L 754.5525 143.199  L 754.5525 158.697  L 756.4275 158.697  L 756.4275 174.195  L 840.8025 174.195  L 840.8025 143.199  L 884.08 143.199  L 884.08 143.199  " clip-path="url(#anim_maslov_morse-p648a84ee53)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_maslov_morse-line2d_59">
+    <path d="M 380.5275 81.207  L 380.80875 81.207  L 380.80875 112.203  L 380.88375 112.203  L 471.4275 112.203  L 471.4275 143.199  L 754.5525 143.199  L 754.5525 158.697  L 756.4275 158.697  L 756.4275 174.195  L 776.115 174.195  L 776.115 174.195  " clip-path="url(#anim_maslov_morse-p648a84ee53)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_maslov_morse-patch_18">
+    <path d="M 711.99 181.944  L 711.99 135.45  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_19">
+    <path d="M 711.99 181.944  L 873.99 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_60">
+    <g clip-path="url(#anim_maslov_morse-p648a84ee53)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="776.115" y="174.195" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_7">
+   <g id="anim_maslov_morse-patch_20">
+    <path d="M 58.419 408.744  L 186.561 408.744  L 186.561 280.602  L 58.419 280.602  L 58.419 408.744  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-line2d_61">
+    <path d="M 58.419 344.673  L 186.561 344.673  " clip-path="url(#anim_maslov_morse-pa5eb29a5cc)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_13">
+    <g id="anim_maslov_morse-xtick_23">
+     <g id="anim_maslov_morse-line2d_62">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="66.776087" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_47">
+      <g transform="translate(61.676087 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_24">
+     <g id="anim_maslov_morse-line2d_63">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="122.49" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_48">
+      <g transform="translate(120.14 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_25">
+     <g id="anim_maslov_morse-line2d_64">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="178.203913" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_49">
+      <g transform="translate(175.853913 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_50">
+     <g transform="translate(103.226602 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-52" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(149.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(175.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(200.499969 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(252.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(298.09996 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(335.299957 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_14">
+    <g id="anim_maslov_morse-ytick_15">
+     <g id="anim_maslov_morse-line2d_65">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="58.419" y="400.386913" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_51">
+      <g transform="translate(42.219 403.876757) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_16">
+     <g id="anim_maslov_morse-line2d_66">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="58.419" y="344.673" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_52">
+      <g transform="translate(47.719 348.162844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_17">
+     <g id="anim_maslov_morse-line2d_67">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="58.419" y="288.959087" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_53">
+      <g transform="translate(47.719 292.448931) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_54">
+     <g transform="translate(35.720328 376.77757) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-49" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-67" transform="translate(154.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(204.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(231.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(285.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(331.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-79" transform="translate(368.599945 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(420.09993 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(445.099915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(496.999908 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(542.699905 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(579.899902 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_68">
+    <path d="M 178.203913 344.673  L 178.032166 340.301737  L 177.517982 335.957424  L 176.664533 331.666845  L 175.47708 327.456454  L 173.962944 323.352209  L 172.13146 319.379413  L 169.99392 315.56256  L 167.563502 311.925184  L 164.855192 308.489708  L 161.885686 305.277314  L 158.673292 302.307808  L 155.237816 299.599498  L 151.60044 297.16908  L 147.783587 295.03154  L 143.810791 293.200056  L 139.706546 291.68592  L 135.496155 290.498467  L 131.205576 289.645018  L 126.861263 289.130834  L 122.49 288.959087  L 118.118737 289.130834  L 113.774424 289.645018  L 109.483845 290.498467  L 105.273454 291.68592  L 101.169209 293.200056  L 97.196413 295.03154  L 93.37956 297.16908  L 89.742184 299.599498  L 86.306708 302.307808  L 83.094314 305.277314  L 80.124808 308.489708  L 77.416498 311.925184  L 74.98608 315.56256  L 72.84854 319.379413  L 71.017056 323.352209  L 69.50292 327.456454  L 68.315467 331.666845  L 67.462018 335.957424  L 66.947834 340.301737  L 66.776087 344.673  L 66.947834 349.044263  L 67.462018 353.388576  L 68.315467 357.679155  L 69.50292 361.889546  L 71.017056 365.993791  L 72.84854 369.966587  L 74.98608 373.78344  L 77.416498 377.420816  L 80.124808 380.856292  L 83.094314 384.068686  L 86.306708 387.038192  L 89.742184 389.746502  L 93.37956 392.17692  L 97.196413 394.31446  L 101.169209 396.145944  L 105.273454 397.66008  L 109.483845 398.847533  L 113.774424 399.700982  L 118.118737 400.215166  L 122.49 400.386913  L 126.861263 400.215166  L 131.205576 399.700982  L 135.496155 398.847533  L 139.706546 397.66008  L 143.810791 396.145944  L 147.783587 394.31446  L 151.60044 392.17692  L 155.237816 389.746502  L 158.673292 387.038192  L 161.885686 384.068686  L 164.855192 380.856292  L 167.563502 377.420816  L 169.99392 373.78344  L 172.13146 369.966587  L 173.962944 365.993791  L 175.47708 361.889546  L 176.664533 357.679155  L 177.517982 353.388576  L 178.032166 349.044263  L 178.203913 344.673  L 178.203913 344.673  " clip-path="url(#anim_maslov_morse-pa5eb29a5cc)" fill="none" stroke="#9c86c8" stroke-width="1.1" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_69">
+    <path d="M 122.49 408.744  L 122.49 280.602  " clip-path="url(#anim_maslov_morse-pa5eb29a5cc)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-line2d_70">
+    <path d="M 98.612609 395.010961  L 101.810223 396.406808  L 105.096911 397.602392  L 108.4393 398.586059  L 111.881358 399.367578  L 115.390617 399.93274  L 119.000351 400.277518  L 122.320656 400.386656  L 125.813641 400.287688  L 129.365428 399.961051  L 132.843208 399.416504  L 136.05814 398.709522  L 139.654407 397.676993  L 142.765535 396.566572  L 146.105452 395.134377  L 149.66841 393.308112  L 152.440141 391.652029  L 155.382434 389.641077  L 158.37985 387.287068  L 161.39574 384.552613  L 163.415205 382.477335  L 165.41854 380.186104  L 167.381517 377.669846  L 169.283242 374.912587  L 171.093361 371.908149  L 172.782243 368.646536  L 174.313512 365.126942  L 175.649265 361.35031  L 176.748529 357.32417  L 177.5681 353.066032  L 178.065727 348.594569  L 178.199204 343.94863  L 177.930434 339.15953  L 177.641705 336.778095  L 177.227673 334.28901  L 176.701364 331.821224  L 176.063857 329.3798  L 175.31646 326.969745  L 174.428354 324.512457  L 173.426016 322.099511  L 172.311649 319.736212  L 171.087705 317.427759  L 169.732307 315.13989  L 168.269283 312.919302  L 166.701968 310.771053  L 165.033931 308.700038  L 163.269856 306.711922  L 161.41297 304.810203  L 159.467497 302.999209  L 157.437866 301.283062  L 155.367817 299.694236  L 153.225643 298.204082  L 151.016042 296.815868  L 148.743862 295.532642  L 146.495507 294.39601  L 144.198067 293.362183  L 141.856238 292.433274  L 137.177315 290.92988  L 132.505107 289.866634  L 127.903331 289.222698  L 123.409064 288.966668  L 119.065512 289.064431  L 114.898315 289.478739  L 110.930507 290.171457  L 107.176914 291.104824  L 103.644131 292.243301  L 100.338311 293.552136  L 97.254523 295.001974  L 94.3928 296.56284  L 91.741289 298.212728  L 89.296198 299.92692  L 85.997096 302.574211  L 83.074748 305.29689  L 80.501286 308.053497  L 78.300423 310.741872  L 76.368836 313.417947  L 74.682554 316.063768  L 72.79142 319.491831  L 71.24443 322.811352  L 69.990739 326.021789  L 68.988357 329.129054  L 68.038446 332.880273  L 67.375795 336.520426  L 66.966066 340.075953  L 66.786959 343.572375  L 66.827268 347.060545  L 67.089715 350.576261  L 67.589385 354.157862  L 68.364514 357.881779  L 69.214768 360.976059  L 70.31427 364.210996  L 71.719348 367.615994  L 73.507135 371.219544  L 75.135095 374.025225  L 77.144485 377.043115  L 79.55081 380.173226  L 81.348072 382.241362  L 83.537178 384.506626  L 85.850817 386.644542  L 88.696593 388.967986  L 91.689309 391.098828  L 95.399519 393.357145  L 99.274379 395.31957  L 101.661747 396.34721  L 104.094446 397.262388  L 106.567181 398.063111  L 109.07457 398.747637  L 112.137848 399.416703  L 115.233915 399.912382  L 118.352963 400.233103  L 121.485115 400.37785  L 125.269808 400.317522  L 129.04167 400.000351  L 132.78329 399.427801  L 136.4774 398.602517  L 140.797845 397.292986  L 144.99808 395.637953  L 149.050528 393.648284  L 152.928579 391.337044  L 157.16181 388.283844  L 161.090747 384.847898  L 164.680909 381.059361  L 167.900787 376.951483  L 170.970111 372.126943  L 173.52876 367.013212  L 175.549784 361.664157  L 177.011894 356.136122  L 177.91111 350.37744  L 178.203791 344.556328  L 177.886733 338.736493  L 176.963406 332.981627  L 175.543876 327.663403  L 173.606486 322.51121  L 171.170149 317.575339  L 168.258643 312.903968  L 165.304712 309.022747  L 162.022646 305.414753  L 158.437599 302.107636  L 154.577047 299.126743  L 151.101772 296.867074  L 147.468105 294.872053  L 143.696163 293.152725  L 139.806825 291.718607  L 136.493304 290.747611  L 133.125998 289.983736  L 129.717841 289.429915  L 126.281923 289.088277  L 123.420412 288.966856  L 120.556443 288.992649  L 117.697584 289.165587  L 114.851389 289.485214  L 110.151424 290.342533  L 105.542187 291.599355  L 101.749731 292.963413  L 98.065809 294.598066  L 95.016183 296.20415  L 92.071704 297.995732  L 89.610571 299.695414  L 86.234085 302.369941  L 83.327516 305.045485  L 80.897114 307.604524  L 78.770901 310.137794  L 76.357682 313.434412  L 74.350557 316.626002  L 72.675307 319.722319  L 71.276335 322.736715  L 69.852936 326.414315  L 68.738206 330.017465  L 68.044478 332.852455  L 68.044478 332.852455  " clip-path="url(#anim_maslov_morse-pa5eb29a5cc)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_71">
+    <path d="M 122.49 344.673  L 68.044478 332.852455  " clip-path="url(#anim_maslov_morse-pa5eb29a5cc)" fill="none" stroke="#8e2a3f" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_21">
+    <path d="M 58.419 408.744  L 58.419 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_22">
+    <path d="M 58.419 408.744  L 186.561 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_72">
+    <g clip-path="url(#anim_maslov_morse-pa5eb29a5cc)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="68.044478" y="332.852455" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_8">
+   <g id="anim_maslov_morse-patch_23">
+    <path d="M 261.99 327.096  L 423.99 327.096  L 423.99 280.602  L 261.99 280.602  L 261.99 327.096  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_15">
+    <g id="anim_maslov_morse-xtick_26">
+     <g id="anim_maslov_morse-line2d_73">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="283.779474" y="327.096" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_55">
+      <g transform="translate(278.679474 340.075687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_27">
+     <g id="anim_maslov_morse-line2d_74">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="362.726842" y="327.096" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_56">
+      <g transform="translate(360.376842 340.075687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_28">
+     <g id="anim_maslov_morse-line2d_75">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="410.095263" y="327.096" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_57">
+      <g transform="translate(407.745263 340.075687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_16">
+    <g id="anim_maslov_morse-ytick_18">
+     <g id="anim_maslov_morse-line2d_76">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="321.28425" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_58">
+      <g transform="translate(251.29 324.774094) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_19">
+     <g id="anim_maslov_morse-line2d_77">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="286.41375" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_59">
+      <g transform="translate(251.29 289.903594) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_60">
+     <g transform="translate(244.832344 313.960992) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(95.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(139.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(166.199982 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_78">
+    <path d="M 267.99 321.28425  L 283.384737 321.28425  L 283.384737 315.4725  L 284.174211 315.4725  L 284.174211 309.66075  L 362.332105 309.66075  L 362.332105 303.849  L 363.121579 303.849  L 363.121579 298.03725  L 409.700526 298.03725  L 409.700526 292.2255  L 410.49 292.2255  L 410.49 286.41375  L 417.99 286.41375  L 417.99 286.41375  " clip-path="url(#anim_maslov_morse-p4671507f1b)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_79">
+    <path d="M 267.99 321.28425  L 283.384737 321.28425  L 283.384737 315.4725  L 284.174211 315.4725  L 284.174211 309.66075  L 359.568947 309.66075  L 359.568947 309.66075  " clip-path="url(#anim_maslov_morse-p4671507f1b)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_24">
+    <path d="M 261.99 327.096  L 261.99 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_25">
+    <path d="M 261.99 327.096  L 423.99 327.096  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_80">
+    <g clip-path="url(#anim_maslov_morse-p4671507f1b)">
+     <use xlink:href="#anim_maslov_morse-mf98736cfbe" x="359.568947" y="309.66075" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_9">
+   <g id="anim_maslov_morse-patch_26">
+    <path d="M 261.99 408.744  L 423.99 408.744  L 423.99 362.25  L 261.99 362.25  L 261.99 408.744  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_17">
+    <g id="anim_maslov_morse-xtick_29">
+     <g id="anim_maslov_morse-line2d_81">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="267.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_61">
+      <g transform="translate(259.49 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_30">
+     <g id="anim_maslov_morse-line2d_82">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="305.49" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_62">
+      <g transform="translate(299.74 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_31">
+     <g id="anim_maslov_morse-line2d_83">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="342.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_63">
+      <g transform="translate(337.24 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_32">
+     <g id="anim_maslov_morse-line2d_84">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="380.49" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_64">
+      <g transform="translate(374.74 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_33">
+     <g id="anim_maslov_morse-line2d_85">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="417.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_65">
+      <g transform="translate(412.24 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_66">
+     <g transform="translate(298.384688 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(145.099976 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(187.899963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(219.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(256.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(302.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(328.799942 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(353.799927 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(405.699921 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(451.399918 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(488.599915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(534.299911 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(613.299896 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(657.999893 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(689.599884 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(734.299881 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(771.499878 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-3bb" transform="translate(796.499863 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_18">
+    <g id="anim_maslov_morse-ytick_20">
+     <g id="anim_maslov_morse-line2d_86">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="400.995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_67">
+      <g transform="translate(251.29 404.484844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_21">
+     <g id="anim_maslov_morse-line2d_87">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="261.99" y="369.999" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_68">
+      <g transform="translate(251.29 373.488844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_69">
+     <g transform="translate(244.832344 403.676766) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-4c" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(52.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-2013" transform="translate(147.899979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" transform="translate(202.699966 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(251.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_88">
+    <path d="M -1 339.003  L 21.4275 339.003  L 21.4275 369.999  L 304.5525 369.999  L 304.5525 385.497  L 306.4275 385.497  L 306.4275 400.995  L 390.8025 400.995  L 390.8025 369.999  L 443.3025 369.999  L 443.3025 339.003  L 459.24 339.003  L 459.24 339.003  " clip-path="url(#anim_maslov_morse-pcd7835e340)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_maslov_morse-line2d_89">
+    <path d="M -1 339.003  L 21.4275 339.003  L 21.4275 369.999  L 304.5525 369.999  L 304.5525 385.497  L 306.4275 385.497  L 306.4275 400.995  L 359.865 400.995  L 359.865 400.995  " clip-path="url(#anim_maslov_morse-pcd7835e340)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_maslov_morse-patch_27">
+    <path d="M 261.99 408.744  L 261.99 362.25  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_28">
+    <path d="M 261.99 408.744  L 423.99 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_90">
+    <g clip-path="url(#anim_maslov_morse-pcd7835e340)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="359.865" y="400.995" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_10">
+   <g id="anim_maslov_morse-patch_29">
+    <path d="M 508.419 408.744  L 636.561 408.744  L 636.561 280.602  L 508.419 280.602  L 508.419 408.744  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-line2d_91">
+    <path d="M 508.419 344.673  L 636.561 344.673  " clip-path="url(#anim_maslov_morse-pb8b3d65504)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_19">
+    <g id="anim_maslov_morse-xtick_34">
+     <g id="anim_maslov_morse-line2d_92">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="516.776087" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_70">
+      <g transform="translate(511.676087 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_35">
+     <g id="anim_maslov_morse-line2d_93">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="572.49" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_71">
+      <g transform="translate(570.14 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_36">
+     <g id="anim_maslov_morse-line2d_94">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="628.203913" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_72">
+      <g transform="translate(625.853913 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_73">
+     <g transform="translate(553.226602 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-52" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(149.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(175.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(200.499969 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(252.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(298.09996 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(335.299957 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_20">
+    <g id="anim_maslov_morse-ytick_22">
+     <g id="anim_maslov_morse-line2d_95">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="508.419" y="400.386913" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_74">
+      <g transform="translate(492.219 403.876757) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_23">
+     <g id="anim_maslov_morse-line2d_96">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="508.419" y="344.673" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_75">
+      <g transform="translate(497.719 348.162844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_24">
+     <g id="anim_maslov_morse-line2d_97">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="508.419" y="288.959087" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_76">
+      <g transform="translate(497.719 292.448931) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_77">
+     <g transform="translate(485.720328 376.77757) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-49" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-67" transform="translate(154.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(204.399963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(231.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(285.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(331.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-79" transform="translate(368.599945 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(420.09993 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(445.099915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(496.999908 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(542.699905 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(579.899902 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_98">
+    <path d="M 628.203913 344.673  L 628.032166 340.301737  L 627.517982 335.957424  L 626.664533 331.666845  L 625.47708 327.456454  L 623.962944 323.352209  L 622.13146 319.379413  L 619.99392 315.56256  L 617.563502 311.925184  L 614.855192 308.489708  L 611.885686 305.277314  L 608.673292 302.307808  L 605.237816 299.599498  L 601.60044 297.16908  L 597.783587 295.03154  L 593.810791 293.200056  L 589.706546 291.68592  L 585.496155 290.498467  L 581.205576 289.645018  L 576.861263 289.130834  L 572.49 288.959087  L 568.118737 289.130834  L 563.774424 289.645018  L 559.483845 290.498467  L 555.273454 291.68592  L 551.169209 293.200056  L 547.196413 295.03154  L 543.37956 297.16908  L 539.742184 299.599498  L 536.306708 302.307808  L 533.094314 305.277314  L 530.124808 308.489708  L 527.416498 311.925184  L 524.98608 315.56256  L 522.84854 319.379413  L 521.017056 323.352209  L 519.50292 327.456454  L 518.315467 331.666845  L 517.462018 335.957424  L 516.947834 340.301737  L 516.776087 344.673  L 516.947834 349.044263  L 517.462018 353.388576  L 518.315467 357.679155  L 519.50292 361.889546  L 521.017056 365.993791  L 522.84854 369.966587  L 524.98608 373.78344  L 527.416498 377.420816  L 530.124808 380.856292  L 533.094314 384.068686  L 536.306708 387.038192  L 539.742184 389.746502  L 543.37956 392.17692  L 547.196413 394.31446  L 551.169209 396.145944  L 555.273454 397.66008  L 559.483845 398.847533  L 563.774424 399.700982  L 568.118737 400.215166  L 572.49 400.386913  L 576.861263 400.215166  L 581.205576 399.700982  L 585.496155 398.847533  L 589.706546 397.66008  L 593.810791 396.145944  L 597.783587 394.31446  L 601.60044 392.17692  L 605.237816 389.746502  L 608.673292 387.038192  L 611.885686 384.068686  L 614.855192 380.856292  L 617.563502 377.420816  L 619.99392 373.78344  L 622.13146 369.966587  L 623.962944 365.993791  L 625.47708 361.889546  L 626.664533 357.679155  L 627.517982 353.388576  L 628.032166 349.044263  L 628.203913 344.673  L 628.203913 344.673  " clip-path="url(#anim_maslov_morse-pb8b3d65504)" fill="none" stroke="#9c86c8" stroke-width="1.1" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_99">
+    <path d="M 572.49 408.744  L 572.49 280.602  " clip-path="url(#anim_maslov_morse-pb8b3d65504)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_maslov_morse-line2d_100">
+    <path d="M 548.612609 395.010961  L 551.810223 396.406808  L 555.096911 397.602392  L 558.4393 398.586059  L 561.881358 399.367578  L 565.390617 399.93274  L 569.000351 400.277518  L 572.320656 400.386656  L 575.813641 400.287688  L 579.365428 399.961051  L 582.843208 399.416504  L 586.05814 398.709522  L 589.654407 397.676993  L 592.765535 396.566572  L 596.105452 395.134377  L 599.66841 393.308112  L 602.440141 391.652029  L 605.382434 389.641077  L 608.37985 387.287068  L 611.39574 384.552613  L 613.415205 382.477335  L 615.41854 380.186104  L 617.381517 377.669846  L 619.283242 374.912587  L 621.093361 371.908149  L 622.782243 368.646536  L 624.313512 365.126942  L 625.649265 361.35031  L 626.748529 357.32417  L 627.5681 353.066032  L 628.065727 348.594569  L 628.199204 343.94863  L 627.930434 339.15953  L 627.641705 336.778095  L 627.227673 334.28901  L 626.701364 331.821224  L 626.063857 329.3798  L 625.31646 326.969745  L 624.428354 324.512457  L 623.426016 322.099511  L 622.311649 319.736212  L 621.087705 317.427759  L 619.732307 315.13989  L 618.269283 312.919302  L 616.701968 310.771053  L 615.033931 308.700038  L 613.269856 306.711922  L 611.41297 304.810203  L 609.467497 302.999209  L 607.437866 301.283062  L 605.367817 299.694236  L 603.225643 298.204082  L 601.016042 296.815868  L 598.743862 295.532642  L 596.495507 294.39601  L 594.198067 293.362183  L 591.856238 292.433274  L 587.177315 290.92988  L 582.505107 289.866634  L 577.903331 289.222698  L 573.409064 288.966668  L 569.065512 289.064431  L 564.898315 289.478739  L 560.930507 290.171457  L 557.176914 291.104824  L 553.644131 292.243301  L 550.338311 293.552136  L 547.254523 295.001974  L 544.3928 296.56284  L 541.741289 298.212728  L 539.296198 299.92692  L 535.997096 302.574211  L 533.074748 305.29689  L 530.501286 308.053497  L 528.300423 310.741872  L 526.368836 313.417947  L 524.682554 316.063768  L 522.79142 319.491831  L 521.24443 322.811352  L 519.990739 326.021789  L 518.988357 329.129054  L 518.038446 332.880273  L 517.375795 336.520426  L 516.966066 340.075953  L 516.786959 343.572375  L 516.827268 347.060545  L 517.089715 350.576261  L 517.589385 354.157862  L 518.364514 357.881779  L 519.214768 360.976059  L 520.31427 364.210996  L 521.719348 367.615994  L 523.507135 371.219544  L 525.135095 374.025225  L 527.144485 377.043115  L 529.55081 380.173226  L 531.348072 382.241362  L 533.537178 384.506626  L 535.850817 386.644542  L 538.696593 388.967986  L 541.689309 391.098828  L 545.399519 393.357145  L 549.274379 395.31957  L 551.661747 396.34721  L 554.094446 397.262388  L 556.567181 398.063111  L 559.07457 398.747637  L 562.137848 399.416703  L 565.233915 399.912382  L 568.352963 400.233103  L 571.485115 400.37785  L 575.269808 400.317522  L 579.04167 400.000351  L 582.78329 399.427801  L 586.4774 398.602517  L 590.797845 397.292986  L 594.99808 395.637953  L 599.050528 393.648284  L 602.928579 391.337044  L 607.16181 388.283844  L 611.090747 384.847898  L 614.680909 381.059361  L 617.900787 376.951483  L 620.970111 372.126943  L 623.52876 367.013212  L 625.549784 361.664157  L 627.011894 356.136122  L 627.91111 350.37744  L 628.203791 344.556328  L 627.886733 338.736493  L 626.963406 332.981627  L 625.543876 327.663403  L 623.606486 322.51121  L 621.170149 317.575339  L 618.258643 312.903968  L 615.304712 309.022747  L 612.022646 305.414753  L 608.437599 302.107636  L 604.577047 299.126743  L 601.101772 296.867074  L 597.468105 294.872053  L 593.696163 293.152725  L 589.806825 291.718607  L 586.493304 290.747611  L 583.125998 289.983736  L 579.717841 289.429915  L 576.281923 289.088277  L 573.420412 288.966856  L 570.556443 288.992649  L 567.697584 289.165587  L 564.851389 289.485214  L 560.151424 290.342533  L 555.542187 291.599355  L 551.749731 292.963413  L 548.065809 294.598066  L 545.016183 296.20415  L 542.071704 297.995732  L 539.610571 299.695414  L 536.234085 302.369941  L 533.327516 305.045485  L 530.897114 307.604524  L 528.770901 310.137794  L 526.357682 313.434412  L 524.350557 316.626002  L 522.675307 319.722319  L 521.276335 322.736715  L 519.852936 326.414315  L 518.738206 330.017465  L 517.897145 333.552734  L 517.298646 337.060211  L 516.9287 340.552078  L 516.779721 344.036704  L 516.848858 347.519654  L 517.136749 351.002115  L 517.645651 354.477971  L 518.377965 357.936776  L 519.336001 361.367084  L 520.517609 364.745634  L 521.917806 368.050196  L 523.527291 371.256703  L 525.329162 374.336033  L 527.303396 377.264577  L 529.424805 380.020264  L 531.663998 382.584445  L 533.974822 384.929939  L 536.806411 387.459933  L 539.635016 389.668446  L 542.400248 391.562732  L 545.469537 393.396041  L 548.693601 395.049299  L 551.870856 396.431004  L 555.268837 397.65858  L 558.71991 398.658412  L 560.359884 399.050389  L 555.422445 397.708259  L 552.109514 396.525444  L 550.255792 395.758028  L 550.255792 395.758028  " clip-path="url(#anim_maslov_morse-pb8b3d65504)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_101">
+    <path d="M 572.49 344.673  L 550.255792 395.758028  " clip-path="url(#anim_maslov_morse-pb8b3d65504)" fill="none" stroke="#8e2a3f" stroke-width="1.55" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_30">
+    <path d="M 508.419 408.744  L 508.419 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_31">
+    <path d="M 508.419 408.744  L 636.561 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_102">
+    <g clip-path="url(#anim_maslov_morse-pb8b3d65504)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="550.255792" y="395.758028" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_11">
+   <g id="anim_maslov_morse-patch_32">
+    <path d="M 711.99 327.096  L 873.99 327.096  L 873.99 280.602  L 711.99 280.602  L 711.99 327.096  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_21">
+    <g id="anim_maslov_morse-xtick_37">
+     <g id="anim_maslov_morse-line2d_103">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="733.779474" y="327.096" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_78">
+      <g transform="translate(728.679474 340.075687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-35" transform="translate(54.999985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_38">
+     <g id="anim_maslov_morse-line2d_104">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="812.726842" y="327.096" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_79">
+      <g transform="translate(810.376842 340.075687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_39">
+     <g id="anim_maslov_morse-line2d_105">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="860.095263" y="327.096" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_80">
+      <g transform="translate(857.745263 340.075687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_22">
+    <g id="anim_maslov_morse-ytick_25">
+     <g id="anim_maslov_morse-line2d_106">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="321.28425" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_81">
+      <g transform="translate(701.29 324.774094) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_26">
+     <g id="anim_maslov_morse-line2d_107">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="286.41375" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_82">
+      <g transform="translate(701.29 289.903594) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_83">
+     <g transform="translate(694.832344 313.960992) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(95.099991 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(139.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(166.199982 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_108">
+    <path d="M 717.99 321.28425  L 733.384737 321.28425  L 733.384737 315.4725  L 734.174211 315.4725  L 734.174211 309.66075  L 812.332105 309.66075  L 812.332105 303.849  L 813.121579 303.849  L 813.121579 298.03725  L 859.700526 298.03725  L 859.700526 292.2255  L 860.49 292.2255  L 860.49 286.41375  L 867.99 286.41375  L 867.99 286.41375  " clip-path="url(#anim_maslov_morse-p0c5ca21bff)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_109">
+    <path d="M 717.99 321.28425  L 733.384737 321.28425  L 733.384737 315.4725  L 734.174211 315.4725  L 734.174211 309.66075  L 812.332105 309.66075  L 812.332105 303.849  L 813.121579 303.849  L 813.121579 298.03725  L 859.700526 298.03725  L 859.700526 292.2255  L 860.49 292.2255  L 860.49 286.41375  L 863.253158 286.41375  L 863.253158 286.41375  " clip-path="url(#anim_maslov_morse-p0c5ca21bff)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_33">
+    <path d="M 711.99 327.096  L 711.99 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_34">
+    <path d="M 711.99 327.096  L 873.99 327.096  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_110">
+    <g clip-path="url(#anim_maslov_morse-p0c5ca21bff)">
+     <use xlink:href="#anim_maslov_morse-mf98736cfbe" x="863.253158" y="286.41375" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-axes_12">
+   <g id="anim_maslov_morse-patch_35">
+    <path d="M 711.99 408.744  L 873.99 408.744  L 873.99 362.25  L 711.99 362.25  L 711.99 408.744  z " fill="none" />
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_23">
+    <g id="anim_maslov_morse-xtick_40">
+     <g id="anim_maslov_morse-line2d_111">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="717.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_84">
+      <g transform="translate(709.49 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_41">
+     <g id="anim_maslov_morse-line2d_112">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="755.49" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_85">
+      <g transform="translate(749.74 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_42">
+     <g id="anim_maslov_morse-line2d_113">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="792.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_86">
+      <g transform="translate(787.24 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_43">
+     <g id="anim_maslov_morse-line2d_114">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="830.49" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_87">
+      <g transform="translate(824.74 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-xtick_44">
+     <g id="anim_maslov_morse-line2d_115">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m24af6be14a" x="867.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_88">
+      <g transform="translate(862.24 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-30" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-33" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_89">
+     <g transform="translate(748.384688 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(48.499985 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(100.399979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(145.099976 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(187.899963 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(219.499954 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(256.699951 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(302.399948 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(328.799942 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(353.799927 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(405.699921 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(451.399918 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(488.599915 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-6d" transform="translate(534.299911 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(613.299896 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(657.999893 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(689.599884 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(734.299881 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(771.499878 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-3bb" transform="translate(796.499863 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-matplotlib.axis_24">
+    <g id="anim_maslov_morse-ytick_27">
+     <g id="anim_maslov_morse-line2d_116">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="400.995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_90">
+      <g transform="translate(701.29 404.484844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-ytick_28">
+     <g id="anim_maslov_morse-line2d_117">
+      <g>
+       <use xlink:href="#anim_maslov_morse-m278d97f7d2" x="711.99" y="369.999" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_maslov_morse-text_91">
+      <g transform="translate(701.29 373.488844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_maslov_morse-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_maslov_morse-text_92">
+     <g transform="translate(694.832344 403.676766) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-4c" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(52.799988 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-2013" transform="translate(147.899979 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-53" transform="translate(202.699966 0)" />
+      <use xlink:href="#anim_maslov_morse-LinLibertineO-57" transform="translate(251.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_maslov_morse-line2d_118">
+    <path d="M 380.5275 308.007  L 380.80875 308.007  L 380.80875 339.003  L 380.88375 339.003  L 471.4275 339.003  L 471.4275 369.999  L 754.5525 369.999  L 754.5525 385.497  L 756.4275 385.497  L 756.4275 400.995  L 840.8025 400.995  L 840.8025 369.999  L 884.08 369.999  L 884.08 369.999  " clip-path="url(#anim_maslov_morse-p4da94ba2c7)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_maslov_morse-line2d_119">
+    <path d="M 380.5275 308.007  L 380.80875 308.007  L 380.80875 339.003  L 380.88375 339.003  L 471.4275 339.003  L 471.4275 369.999  L 754.5525 369.999  L 754.5525 385.497  L 756.4275 385.497  L 756.4275 400.995  L 840.8025 400.995  L 840.8025 369.999  L 862.365 369.999  L 862.365 369.999  " clip-path="url(#anim_maslov_morse-p4da94ba2c7)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_maslov_morse-patch_36">
+    <path d="M 711.99 408.744  L 711.99 362.25  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-patch_37">
+    <path d="M 711.99 408.744  L 873.99 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_maslov_morse-line2d_120">
+    <g clip-path="url(#anim_maslov_morse-p4da94ba2c7)">
+     <use xlink:href="#anim_maslov_morse-m2cf8fa9b89" x="862.365" y="369.999" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_maslov_morse-line2d_121">
+   <path d="M 441.54 445.032  L 441.54 5.04  " fill="none" stroke="#9c86c8" stroke-opacity="0.6" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g id="anim_maslov_morse-line2d_122">
+   <path d="M 5.04 225.036  L 878.04 225.036  " fill="none" stroke="#9c86c8" stroke-opacity="0.6" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g id="anim_maslov_morse-text_93">
+   <g transform="translate(53.788711 16.7634) scale(0.135 -0.135)" fill="#17365d">
+    <defs>
+     <path id="anim_maslov_morse-LinLibertineOB-4d" d="M 4237 742  C 4269 224 4250 224 3834 205  C 3795 166 3795 26 3834 -13  C 4134 -6 4710 0 4902 0  C 5094 0 5382 -6 5600 -13  C 5638 26 5638 166 5600 205  C 5165 224 5139 243 5107 774  L 4915 3469  C 4890 3814 4922 3898 5357 3923  C 5395 3962 5395 4102 5357 4141  L 4070 4128  L 2854 1286  L 2822 1286  L 1677 4128  L 365 4141  C 326 4102 326 3962 365 3923  C 806 3898 845 3891 800 3411  L 538 774  C 506 390 429 237 64 205  C 26 166 26 26 64 -13  C 256 -6 461 0 614 0  C 768 0 1152 -6 1344 -13  C 1382 26 1382 166 1344 205  C 922 237 883 422 922 787  L 1088 3187  L 1114 3187  L 2374 32  C 2387 -19 2464 -51 2502 -51  C 2541 -51 2598 -32 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-61" d="M 1888 307  C 1933 51 2106 -64 2387 -64  C 2739 -64 2989 70 3226 294  C 3206 365 3181 416 3110 474  C 3027 410 2963 384 2842 384  C 2701 384 2662 499 2662 813  L 2675 1734  C 2675 2656 2106 2842 1581 2842  C 1114 2842 390 2573 390 2150  C 390 1965 467 1824 723 1824  C 947 1824 1120 1965 1120 2125  C 1120 2208 1075 2317 1088 2426  C 1101 2496 1146 2573 1363 2573  C 1632 2573 1856 2458 1856 1645  L 1427 1510  C 749 1299 282 1114 282 608  C 282 166 525 -64 1082 -64  C 1267 -64 1638 141 1850 307  L 1888 307  z M 1856 1395  L 1856 550  C 1696 422 1536 320 1421 320  C 1146 320 1050 506 1050 704  C 1050 941 1069 1133 1523 1286  L 1856 1395  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-73" d="M 307 934  C 333 614 358 314 416 77  C 531 32 941 -64 1306 -64  C 1798 -64 2413 198 2413 762  C 2413 973 2355 1152 2214 1312  C 2029 1517 1766 1677 1472 1805  C 1216 1914 1126 2112 1126 2304  C 1126 2451 1248 2573 1434 2573  C 1658 2573 1875 2368 2035 1978  C 2150 1958 2221 1965 2285 2010  C 2285 2240 2259 2483 2202 2688  C 1997 2778 1837 2842 1485 2842  C 1146 2842 819 2714 621 2509  C 474 2355 403 2182 403 2010  C 403 1818 474 1664 602 1530  C 800 1312 1146 1082 1344 998  C 1600 883 1670 653 1670 499  C 1670 288 1466 186 1293 186  C 998 186 698 474 563 947  C 461 966 410 960 307 934  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-6c" d="M 640 813  C 640 282 538 224 147 205  C 109 166 109 26 147 -13  C 416 -6 698 0 1056 0  C 1408 0 1690 -6 1965 -13  C 2003 26 2003 166 1965 205  C 1574 224 1472 282 1472 813  L 1472 3731  C 1472 4147 1491 4384 1491 4384  C 1491 4442 1446 4467 1389 4467  C 1152 4390 640 4320 186 4301  C 166 4224 173 4154 205 4096  C 608 4064 640 4051 640 3616  L 640 813  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-6f" d="M 1664 2573  C 2099 2573 2394 2054 2394 1178  C 2394 403 2093 205 1862 205  C 1338 205 1133 992 1133 1466  C 1133 2054 1235 2573 1664 2573  z M 237 1325  C 237 486 896 -64 1760 -64  C 2208 -64 2586 64 2854 301  C 3174 589 3290 1024 3290 1382  C 3290 2214 2714 2842 1766 2842  C 1235 2842 838 2656 582 2368  C 339 2086 237 1702 237 1325  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-76" d="M 2189 2573  C 2534 2547 2573 2445 2432 2118  L 1926 947  C 1901 883 1875 934 1862 979  L 1453 2118  C 1344 2426 1254 2534 1658 2573  C 1696 2611 1696 2752 1658 2790  C 1421 2784 1165 2778 851 2778  C 627 2778 301 2784 64 2790  C 26 2752 26 2611 64 2573  C 429 2528 442 2400 576 2080  L 1414 58  C 1453 -38 1562 -77 1645 -77  C 1709 -77 1837 -64 1894 70  L 2771 2074  C 2899 2362 2982 2541 3322 2573  C 3360 2611 3360 2752 3322 2790  C 3181 2784 2976 2778 2835 2778  C 2598 2778 2362 2784 2189 2790  C 2150 2752 2150 2611 2189 2573  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-20" transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-6e" d="M 1459 781  L 1459 2054  L 1459 2067  C 1709 2240 1971 2368 2086 2368  C 2342 2368 2534 2253 2534 1888  L 2534 819  C 2534 282 2432 224 2170 205  C 2131 166 2131 26 2170 -13  C 2438 -6 2643 0 2950 0  C 3302 0 3584 -6 3859 -13  C 3898 26 3898 166 3859 205  C 3469 224 3366 282 3366 819  L 3366 1818  C 3366 2522 3066 2842 2515 2842  C 2253 2842 1798 2554 1446 2317  C 1434 2541 1408 2733 1408 2733  C 1402 2810 1350 2842 1261 2842  C 1024 2778 640 2688 198 2630  C 186 2592 198 2464 211 2426  C 557 2387 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1331 0 1517 -6 1792 -13  C 1830 26 1830 166 1792 205  C 1523 230 1459 250 1459 781  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-67" d="M 1856 1843  C 1856 1229 1677 1152 1510 1152  C 1114 1152 1062 1626 1062 1952  C 1062 2426 1178 2598 1427 2598  C 1728 2598 1856 2349 1856 1843  z M 1120 -160  C 1606 -160 2560 -179 2560 -518  C 2560 -755 2451 -1011 2246 -1133  C 2048 -1242 1722 -1254 1478 -1254  C 1056 -1254 768 -941 768 -614  C 768 -397 768 -250 838 -122  C 902 -147 986 -160 1120 -160  z M 2989 2522  C 3168 2522 3270 2598 3270 2835  C 3270 2957 3104 3142 2861 3142  C 2579 3142 2208 2931 2022 2765  C 1907 2829 1773 2842 1485 2842  C 1203 2842 941 2771 730 2637  C 467 2464 294 2221 294 1894  C 294 1581 480 1242 787 1069  C 589 902 282 563 282 435  C 282 307 301 237 365 141  C 422 51 499 0 627 -38  C 352 -205 70 -570 70 -678  C 70 -915 141 -1190 320 -1312  C 563 -1491 992 -1523 1299 -1523  C 2189 -1523 3206 -1056 3206 -352  C 3206 -218 3142 51 2886 230  C 2637 397 1670 442 1203 442  C 1088 442 915 454 915 710  C 915 813 973 902 1005 979  C 1139 915 1280 909 1478 909  C 1805 909 2099 986 2323 1184  C 2502 1344 2637 1574 2637 1862  C 2637 2221 2458 2458 2240 2637  C 2291 2701 2502 2816 2566 2816  C 2624 2816 2669 2778 2688 2739  C 2714 2656 2829 2522 2989 2522  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-65" d="M 1133 1760  C 1139 1984 1171 2221 1261 2355  C 1357 2502 1530 2573 1606 2573  C 1779 2573 2016 2406 2016 1894  C 2016 1856 2016 1773 2003 1760  L 1133 1760  z M 2758 826  C 2496 557 2150 486 1907 486  C 1408 486 1101 774 1101 1402  C 1101 1446 1107 1472 1107 1504  L 2643 1504  C 2797 1504 2829 1613 2829 1702  C 2829 2246 2618 2842 1677 2842  C 1005 2842 237 2246 237 1267  C 237 890 371 499 646 256  C 883 32 1197 -64 1658 -64  C 2099 -64 2534 160 2854 627  C 2854 710 2822 826 2758 826  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-74" d="M 403 2778  C 314 2771 211 2752 134 2682  L 134 2496  C 134 2464 141 2458 166 2458  L 582 2458  C 563 1811 563 992 563 672  C 563 448 614 230 755 115  C 896 -13 1133 -64 1286 -64  C 1638 -64 2029 115 2157 294  C 2157 371 2118 410 2042 474  C 1958 410 1798 384 1677 384  C 1536 384 1395 493 1395 813  C 1395 1133 1389 1818 1389 2458  L 2035 2458  C 2099 2458 2189 2483 2189 2541  L 2189 2739  C 2189 2765 2170 2778 2138 2778  L 1389 2778  L 1395 2995  C 1408 3418 1427 3718 1427 3718  C 1427 3757 1408 3770 1376 3770  C 1331 3770 1088 3699 992 3661  C 883 3616 691 3578 653 3520  C 608 3456 582 3283 582 2778  L 403 2778  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-3bb" d="M 3456 480  C 3430 538 3398 627 3328 646  C 3194 480 3066 448 2931 448  C 2726 448 2650 525 2400 1370  L 1715 3642  C 1491 4397 1030 4467 838 4467  C 589 4467 339 4192 218 3962  C 230 3878 275 3802 326 3789  C 442 3898 621 3949 781 3949  C 960 3949 1210 3942 1472 3059  L 1530 2874  L -51 0  L 173 -77  C 320 -38 736 -13 909 0  L 1747 2138  L 2150 806  C 2330 211 2586 -70 2906 -70  C 3091 -70 3373 70 3456 480  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-3d" d="M 3155 1267  L 378 1267  L 378 909  L 3155 909  L 3155 1267  z M 3155 2067  L 378 2067  L 378 1702  L 3155 1702  L 3155 2067  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-31" d="M 2349 781  L 2349 3091  C 2349 3430 2400 3795 2400 3795  C 2400 3878 2349 3904 2291 3904  C 2227 3904 2118 3878 1971 3808  C 1581 3629 1146 3475 589 3245  C 589 3136 640 3034 730 2970  C 1075 3117 1306 3130 1395 3130  C 1478 3130 1517 3104 1517 2784  L 1517 781  C 1517 250 1210 224 858 205  C 794 166 794 26 858 -13  C 858 -13 1683 0 1939 0  C 2195 0 2483 -6 3008 -13  C 3072 26 3072 166 3008 205  C 2656 224 2349 250 2349 781  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-2e" d="M 314 371  C 314 128 518 -64 774 -64  C 1030 -64 1248 141 1248 384  C 1248 634 1043 826 787 826  C 531 826 314 621 314 371  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-35" d="M 2067 1203  C 2067 576 1843 218 1491 218  C 1363 218 1242 346 1139 506  C 1056 634 896 755 659 755  C 429 755 333 595 333 454  C 333 339 422 198 589 115  C 832 -19 1222 -64 1530 -64  C 2381 -64 2938 634 2938 1402  C 2938 2042 2477 2522 1722 2522  C 1523 2522 1120 2477 966 2438  C 1011 2771 1050 3078 1088 3283  C 1293 3264 1747 3251 2016 3251  C 2246 3251 2362 3264 2752 3290  L 2874 3840  L 2726 3923  C 2259 3878 2022 3840 1638 3840  C 1376 3840 1171 3878 806 3904  L 550 1997  L 634 1946  C 1101 2118 1216 2163 1536 2163  C 1837 2163 2067 1843 2067 1203  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(399.299927 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-67" transform="translate(460.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(512.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(545.499893 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(594.399887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(619.399872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-74" transform="translate(669.999863 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(705.79985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3bb" transform="translate(730.799835 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(785.499832 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3d" transform="translate(810.499817 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(865.599808 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-31" transform="translate(890.599792 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-2e" transform="translate(941.999786 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-35" transform="translate(966.39978 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_94">
+   <g transform="translate(79.455953 37.714647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <defs>
+     <path id="anim_maslov_morse-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-50" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(54.099991 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(104.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(143.499969 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(170.59996 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(202.199951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(229.299942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(279.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(333.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-78" transform="translate(358.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(407.899902 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-3d" transform="translate(432.899887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(487.899872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(512.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-32" transform="translate(567.899841 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(614.399826 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-38" transform="translate(636.399811 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-33" transform="translate(682.899796 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_95">
+   <g transform="translate(302.247422 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <defs>
+     <path id="anim_maslov_morse-LinLibertineOB-69" d="M 1485 781  L 1485 2054  C 1485 2374 1510 2733 1510 2733  C 1510 2803 1453 2842 1363 2842  C 1178 2771 666 2720 224 2662  C 211 2624 224 2496 237 2458  C 582 2419 653 2374 653 2010  L 653 781  C 653 250 582 237 192 205  C 154 166 154 26 192 -13  C 461 -6 723 0 1069 0  C 1408 0 1670 -6 1946 -13  C 1984 26 1984 166 1946 205  C 1555 230 1485 250 1485 781  z M 621 3814  C 621 3603 774 3392 1030 3392  C 1318 3392 1485 3622 1485 3789  C 1485 3981 1338 4211 1069 4211  C 768 4211 621 4006 621 3814  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-64" d="M 2246 602  C 2112 493 1773 358 1702 358  C 1382 358 1133 717 1133 1466  C 1133 1805 1171 2099 1293 2298  C 1395 2470 1568 2573 1766 2573  C 1933 2573 2086 2554 2246 2342  L 2246 768  C 2246 710 2246 659 2246 602  z M 2266 307  C 2278 154 2298 45 2298 45  C 2298 -32 2355 -64 2445 -64  C 2682 0 3066 90 3507 147  C 3520 186 3507 314 3494 352  C 3142 384 3078 486 3078 851  L 3078 3731  C 3078 4147 3098 4384 3098 4384  C 3098 4442 3053 4467 2995 4467  C 2758 4390 2246 4320 1792 4301  C 1773 4224 1779 4141 1811 4083  C 2214 4051 2246 4045 2246 3603  L 2246 2765  C 2118 2810 1965 2842 1786 2842  C 960 2842 237 2118 237 1267  C 237 883 371 442 685 205  C 915 26 1075 -64 1434 -64  C 1606 -64 2080 218 2214 307  L 2266 307  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineOB-78" d="M 1171 467  L 1568 1024  C 1587 1056 1613 1069 1626 1037  L 1939 461  C 2048 250 1978 237 1760 205  C 1722 166 1722 26 1760 -13  C 1888 -6 2291 0 2630 0  C 2963 0 3360 -6 3488 -13  C 3526 26 3526 166 3488 205  C 3251 237 3034 320 2829 634  L 2266 1472  C 2227 1523 2234 1542 2253 1568  L 2822 2259  C 2995 2470 3232 2547 3430 2573  C 3469 2611 3469 2752 3430 2790  C 3302 2784 3098 2778 2893 2778  C 2643 2778 2381 2784 2253 2790  C 2214 2752 2214 2611 2253 2573  C 2483 2554 2534 2477 2406 2298  L 2061 1805  C 2035 1773 2003 1773 1978 1818  L 1696 2304  C 1562 2528 1645 2547 1888 2573  C 1926 2611 1926 2752 1888 2790  C 1760 2784 1338 2778 992 2778  C 672 2778 314 2784 186 2790  C 147 2752 147 2611 186 2573  C 474 2573 602 2394 781 2144  L 1350 1331  C 1370 1299 1363 1280 1331 1235  L 742 506  C 576 301 294 230 109 205  C 70 166 70 26 109 -13  C 237 -6 429 0 640 0  C 909 0 1216 -6 1344 -13  C 1382 26 1382 166 1344 205  C 1222 224 1024 262 1171 467  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-69" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(380.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-64" transform="translate(442.499924 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(498.599915 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-78" transform="translate(547.499908 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_96">
+   <g transform="translate(297.275141 37.714647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <defs>
+     <path id="anim_maslov_morse-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+     <path id="anim_maslov_morse-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-54" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-77" transform="translate(59.699997 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(134.399979 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(184.799973 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(209.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(248.799942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(300.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(345.399933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(388.199921 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(419.799911 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(456.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(502.699905 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(529.099899 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(554.099884 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(593.099869 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(635.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(681.599854 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(735.79985 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_97">
+   <g transform="translate(503.788711 16.7634) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(399.299927 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-67" transform="translate(460.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(512.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(545.499893 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(594.399887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(619.399872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-74" transform="translate(669.999863 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(705.79985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3bb" transform="translate(730.799835 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(785.499832 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3d" transform="translate(810.499817 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(865.599808 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-31" transform="translate(890.599792 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-2e" transform="translate(941.999786 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-35" transform="translate(966.39978 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_98">
+   <g transform="translate(529.455953 37.714647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-50" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(54.099991 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(104.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(143.499969 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(170.59996 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(202.199951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(229.299942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(279.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(333.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-78" transform="translate(358.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(407.899902 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-3d" transform="translate(432.899887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(487.899872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-2212" transform="translate(512.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(567.899841 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(614.399826 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-38" transform="translate(636.399811 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(682.899796 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_99">
+   <g transform="translate(752.247422 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-69" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(380.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-64" transform="translate(442.499924 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(498.599915 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-78" transform="translate(547.499908 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_100">
+   <g transform="translate(747.275141 37.714647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-54" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-77" transform="translate(59.699997 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(134.399979 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(184.799973 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(209.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(248.799942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(300.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(345.399933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(388.199921 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(419.799911 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(456.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(502.699905 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(529.099899 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(554.099884 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(593.099869 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(635.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(681.599854 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(735.79985 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_101">
+   <g transform="translate(53.788711 243.5634) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(399.299927 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-67" transform="translate(460.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(512.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(545.499893 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(594.399887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(619.399872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-74" transform="translate(669.999863 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(705.79985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3bb" transform="translate(730.799835 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(785.499832 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3d" transform="translate(810.499817 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(865.599808 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-31" transform="translate(890.599792 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-2e" transform="translate(941.999786 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-35" transform="translate(966.39978 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_102">
+   <g transform="translate(82.700953 264.514647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-50" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(54.099991 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(104.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(143.499969 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(170.59996 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(202.199951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(229.299942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(279.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(333.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-78" transform="translate(358.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(407.899902 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-3d" transform="translate(432.899887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(487.899872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(512.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(559.399841 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-38" transform="translate(581.399826 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-30" transform="translate(627.899811 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_103">
+   <g transform="translate(302.247422 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-69" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(380.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-64" transform="translate(442.499924 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(498.599915 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-78" transform="translate(547.499908 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_104">
+   <g transform="translate(297.275141 264.514647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-54" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-77" transform="translate(59.699997 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(134.399979 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(184.799973 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(209.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(248.799942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(300.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(345.399933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(388.199921 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(419.799911 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(456.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(502.699905 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(529.099899 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(554.099884 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(593.099869 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(635.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(681.599854 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(735.79985 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_105">
+   <g transform="translate(503.788711 243.5634) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(399.299927 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-67" transform="translate(460.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(512.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(545.499893 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(594.399887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(619.399872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-74" transform="translate(669.999863 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(705.79985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3bb" transform="translate(730.799835 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(785.499832 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-3d" transform="translate(810.499817 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(865.599808 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-31" transform="translate(890.599792 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-2e" transform="translate(941.999786 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-35" transform="translate(966.39978 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_106">
+   <g transform="translate(532.700953 264.514647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-50" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(54.099991 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(104.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(143.499969 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(170.59996 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-69" transform="translate(202.199951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(229.299942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(279.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(333.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-78" transform="translate(358.899918 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(407.899902 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-3d" transform="translate(432.899887 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(487.899872 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-33" transform="translate(512.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-2e" transform="translate(559.399841 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-32" transform="translate(581.399826 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-38" transform="translate(627.899811 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_107">
+   <g transform="translate(752.247422 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-4d" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-61" transform="translate(89.899994 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-73" transform="translate(140.499985 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6c" transform="translate(183.199982 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6f" transform="translate(215.699966 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-76" transform="translate(270.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-20" transform="translate(323.699951 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-69" transform="translate(348.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-6e" transform="translate(380.899933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-64" transform="translate(442.499924 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-65" transform="translate(498.599915 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineOB-78" transform="translate(547.499908 0)" />
+   </g>
+  </g>
+  <g id="anim_maslov_morse-text_108">
+   <g transform="translate(747.275141 264.514647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-54" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-77" transform="translate(59.699997 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6f" transform="translate(134.399979 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(184.799973 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(209.799957 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-70" transform="translate(248.799942 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-65" transform="translate(300.699936 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(345.399933 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-74" transform="translate(388.199921 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-72" transform="translate(419.799911 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(456.999908 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6c" transform="translate(502.699905 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-20" transform="translate(529.099899 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(554.099884 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-63" transform="translate(593.099869 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-61" transform="translate(635.899857 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-6e" transform="translate(681.599854 0)" />
+    <use xlink:href="#anim_maslov_morse-LinLibertineO-73" transform="translate(735.79985 0)" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="anim_maslov_morse-p419efaa540">
+   <rect x="58.419" y="53.802" width="128.142" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p2cfa128dc7">
+   <rect x="261.99" y="53.802" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p99923f610a">
+   <rect x="261.99" y="135.45" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p045f47b3a1">
+   <rect x="508.419" y="53.802" width="128.142" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p4ba05318eb">
+   <rect x="711.99" y="53.802" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p648a84ee53">
+   <rect x="711.99" y="135.45" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-pa5eb29a5cc">
+   <rect x="58.419" y="280.602" width="128.142" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p4671507f1b">
+   <rect x="261.99" y="280.602" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-pcd7835e340">
+   <rect x="261.99" y="362.25" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-pb8b3d65504">
+   <rect x="508.419" y="280.602" width="128.142" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p0c5ca21bff">
+   <rect x="711.99" y="280.602" width="162" height="46.494" />
+  </clipPath>
+  <clipPath id="anim_maslov_morse-p4da94ba2c7">
+   <rect x="711.99" y="362.25" width="162" height="46.494" />
+  </clipPath>
+ </defs>
+</svg>

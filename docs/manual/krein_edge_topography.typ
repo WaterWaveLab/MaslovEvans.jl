@@ -1,0 +1,60 @@
+// Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+#import "/WaterWaveDocs/manual.typ": *
+
+= Kapitula Krein index, edge bifurcations, and forced-KdV topography <krein-edge-topography>
+
+Counting negative eigenvalues of the second variation $L$ is only the first step toward spectral stability of a Hamiltonian solitary wave: conservation laws constrain the admissible perturbations, essential-spectrum branch points can release new discrete eigenvalues under small perturbations, and submerged topography breaks translational invariance while introducing Sturm–Liouville rotation ladders. This chapter unifies three tools that close these gaps: the Hamiltonian–Krein instability index of @Kapitula2004b, @Kapitula2005, and @Kapitula2013; uniformizing branch-point Evans continuation for edge bifurcations following @Kapitula2002; and forced-KdV two-bump table-top stability alongside regular $2n$-dimensional Sturm–Liouville shooting following @Chardard2011 and @Chardard2009a (Appendix G).
+
+== Kapitula–Kevrekidis–Sandstede Hamiltonian–Krein index
+
+Consider a canonical linear Hamiltonian spectral problem $J L u = lambda u$ with skew-adjoint $J$ and self-adjoint action Hessian $L$ having finite Morse index $n(L) = \#(sigma(L) inter (-infinity, 0))$ and a $k$-dimensional symmetry kernel spanned by $ker(L) = "span"\{psi_1, dots, psi_k\}$. Let $D in RR^(k times k)$ be the symmetric matrix of conserved-charge derivatives along the wave family (for a single travelling-wave symmetry, $D$ is the scalar momentum slope $d P / d c$ with sign fixed by the action convention; for general multi-parameter symmetries, $D_(i j) = chevron.l L^(-1) J^(-1) psi_i, J^(-1) psi_j chevron.r$). Counting all spectral multiplicities algebraically, denote by $n(D)$ the number of strictly negative eigenvalues of $D$, by $k_r$ the number of strictly positive real unstable eigenvalues of $J L$, by $k_c$ the number of complex-quartet unstable eigenvalues in the open first quadrant, and by $k_i^-$ the number of negative-Krein-signature eigenvalues on the open positive imaginary axis $i RR_+$ (so each conjugate pair $\{i omega, -i omega\}$ contributes $2$ to $2 k_i^-$).
+
+#theorem[Under the nondegeneracy assumptions of @Kapitula2004b and @Kapitula2013 (Theorem 7.1.5: invertible $D$ and no additional generalized kernel at zero), the exact Hamiltonian–Krein instability index identity holds:
+$ K_"Ham" := k_r + 2 k_c + 2 k_i^- = n(L) - n(D). $ <eq-hamiltonian-krein>
+Consequently:
+1. The number of strictly positive real eigenvalues satisfies $k_r lt.eq.slant max(0, K_"Ham")$ and shares the parity of $K_"Ham"$, so whenever $K_"Ham"$ is odd, at least one real unstable eigenvalue exists ($k_r gt.eq.slant 1$).
+2. Whenever $K_"Ham" = 0$, the wave is spectrally stable ($k_r = k_c = k_i^- = 0$).] <thm-hamiltonian-krein>
+
+#proof[
+  The index identity @eq-hamiltonian-krein is Theorem 7.1.5 of @Kapitula2013 (proved in @Kapitula2004b); we deduce its parity and spectral-stability consequences directly.
+
+  *Parity and upper bound.* Every term $2 k_c$ and $2 k_i^-$ in @eq-hamiltonian-krein is a non-negative even integer, while $k_r gt.eq.slant 0$. Taking @eq-hamiltonian-krein modulo $2$ immediately gives $k_r equiv K_"Ham" mod 2$. If $K_"Ham"$ is odd, then $k_r$ must be a positive odd integer, hence $k_r gt.eq.slant 1$. Because $2 k_c + 2 k_i^- gt.eq.slant 0$, @eq-hamiltonian-krein also gives $k_r = K_"Ham" - 2 k_c - 2 k_i^- lt.eq.slant K_"Ham"$.
+
+  *Spectral stability at zero index.* If $K_"Ham" = 0$, then the sum of three non-negative integers satisfies $k_r + 2 k_c + 2 k_i^- = 0$, which forces $k_r = 0$, $k_c = 0$, and $k_i^- = 0$. Since Hamiltonian eigenvalues with nonzero real part come in real pairs $\{lambda, -lambda\}$ or complex quartets $\{plus.minus lambda, plus.minus overline(lambda)\}$, $k_r = k_c = 0$ excludes every eigenvalue with $"Re"(lambda) > 0$.
+]
+
+Calling `hamiltonian_krein_index(n_L, D)` computes the eigenvalues of $D$ in generic floating-point precision, evaluates $n(D)$ and $K_"Ham"$, returns `:singular` whenever $D$ is rank-deficient, validates any supplied partial or complete $(k_r, k_c, k_i^-)$ counts against @eq-hamiltonian-krein (suppressing odd-instability and stability certificates whenever the supplied counts are inconsistent or infeasible), and returns a structured `KreinIndexVerdict`.
+
+== Edge bifurcations in uniformizing branch-point coordinates
+
+Near a fixed simple branch point $lambda_"branch"$ of the essential spectrum $sigma_"ess"$, a pair of asymptotic spatial eigenvalues merges as $mu_(plus.minus) (lambda) = mu_0 plus.minus c_0 sqrt(lambda - lambda_"branch")$, so the standard Evans function $D(lambda)$ has a square-root branch cut starting at $lambda_"branch"$. Introducing the uniformizing coordinate $gamma$ defined by
+$ lambda = lambda_"branch" plus.minus gamma^2 $ <eq-uniformizing-gamma>
+removes the branch cut and produces a locally analytic function $hat(E)(gamma, epsilon)$ of $(gamma, epsilon)$ in a neighborhood of $(0, 0)$ (@Kapitula2002; @Kapitula2013, Sections 9.5 and 10.4). With the physical sheet oriented so that $"Re"(gamma) > 0$ selects the decaying spatial modes, points with $"Re"(gamma) > 0$ correspond to genuine $L^2$ eigenfunctions whereas points with $"Re"(gamma) < 0$ correspond to exponentially growing resonances on the unphysical sheet.
+
+#proposition[Suppose $hat(E)(0, 0) = 0$ (an embedded resonance at the fixed simple branch point of the unperturbed system $epsilon = 0$) and $partial_gamma hat(E)(0, 0) != 0$ (a simple zero in $gamma$). By the holomorphic implicit function theorem, there exists a unique locally analytic branch $gamma(epsilon)$ solving $hat(E)(gamma(epsilon), epsilon) = 0$ near $epsilon = 0$ with leading expansion
+$ gamma(epsilon) = -(partial_epsilon hat(E)(0, 0)) / (partial_gamma hat(E)(0, 0)) epsilon + O(epsilon^2). $ <eq-edge-slope>
+Under the first-order nondegeneracy condition $"Re"(gamma'(0)) != 0$, a genuine discrete eigenvalue bifurcates out of the essential spectrum onto the physical sheet for small $epsilon > 0$ if and only if $"Re"(gamma'(0)) > 0$.] <prop-edge-bifurcation>
+
+#proof[
+  Since $hat(E)(gamma, epsilon)$ is jointly analytic in a neighborhood of $(0, 0)$ with $hat(E)(0, 0) = 0$ and nonvanishing Jacobian $partial_gamma hat(E)(0, 0) != 0$, the implicit function theorem guarantees a unique analytic solution $gamma(epsilon)$ in a disk $|epsilon| < epsilon_0$ satisfying $gamma(0) = 0$ and $hat(E)(gamma(epsilon), epsilon) equiv 0$. Differentiating the identity with respect to $epsilon$ at $epsilon = 0$ gives
+  $ partial_gamma hat(E)(0, 0) gamma'(0) + partial_epsilon hat(E)(0, 0) = 0, $
+  which rearranges immediately to @eq-edge-slope. Whenever $"Re"(gamma'(0)) != 0$, the leading term controls the sign of $"Re"(gamma(epsilon)) = epsilon "Re"(gamma'(0)) + O(epsilon^2)$ for all sufficiently small $epsilon > 0$; thus the root crosses onto the physical decaying sheet $"Re"(gamma) > 0$ precisely when $"Re"(gamma'(0)) > 0$ (whereas if $"Re"(gamma'(0)) = 0$, higher-order terms such as $gamma(epsilon) = epsilon^2$ decide the sheet).
+]
+
+On the perturbed Pöschl–Teller Schrödinger model $-u_(x x) + (1 - (2 + epsilon) "sech"^2 (x)) u = lambda u$ (`perturbed_nls_edge_system`, reflectionless specifically at $epsilon = 0$) around $lambda_"branch" = 1$ ($lambda = 1 - gamma^2$), the unperturbed potential has an edge resonance at $gamma = 0$ and exact depth $m(m + 1) = 2 + epsilon$ gives $gamma(epsilon) = m - 1 = (sqrt(9 + 4 epsilon) - 3) / 2 = epsilon / 3 - epsilon^2 / 27 + 2 epsilon^3 / 243 + O(epsilon^4)$, matching @eq-edge-slope to eleven digits and releasing a genuine bound state into $(-infinity, 1)$ for $epsilon > 0$ while pushing the resonance onto the unphysical sheet for $epsilon < 0$.
+
+== Forced-KdV table-top critical lengths and Sturm–Liouville shooting
+
+Supercritical steady flows ($F > 1$) past two bottom obstacles in the forced Korteweg–de Vries equation admit exact double-tanh table-top profiles (@Chardard2011, equation (6.1))
+$ eta_(beta, L) (x) = 2 / 3 (F - 1) (tanh(beta (x - L)) - tanh(beta (x + L))), quad beta < 0, quad L > 0. $ <eq-fkdv-tabletop>
+Linearizing the forced-KdV Hamiltonian around $eta_(beta, L)$ produces a two-dimensional Sturm–Liouville Hamiltonian system whose far-field symbol from @Chardard2011 (equation (2.5), p. 177) is $lambda = -(F - 1) - kappa^2 / 6$, placing the essential spectrum on $(-infinity, -(F - 1)]$ (see @rem-chardard-errata regarding the conflicting prose interval in @Chardard2011, p. 184). The number $n^+ (beta, L)$ of positive eigenvalues of the linearized Hamiltonian Hessian increases monotonically by $+1$ across a discrete sequence of critical half-spacings $0 < L_1 (beta) < L_2 (beta) < dots.c$ (`forced_kdv_critical_lengths`). On the flat central plateau where $eta_(beta, L) approx 4(F - 1) / 3$, the zero-eigenvalue equation reduces to $u_(x x) + 6(F - 1) u = 0$ with spatial half-wavelength $pi / sqrt(6(F - 1))$. Widening the plateau from $2 L$ to $2(L + Delta L)$ adds one half-oscillation whenever $2 Delta L = pi / sqrt(6(F - 1))$; controlling the fixed phase shifts across the two outer transitions $x approx plus.minus L$ turns this oscillation count into the asymptotic critical-length spacing (@Chardard2011, Section 6)
+$ L_(i+1) (beta) - L_i (beta) tilde.op pi / (2 sqrt(6(F - 1))) quad "as" i -> infinity. $ <eq-fkdv-spacing>
+For $F = 1.2$ and $beta = -0.3$, @eq-fkdv-spacing predicts $Delta L approx 1.43393$ ($1.43393430...$), matching nine of the ten critical lengths $L_1 (-0.3) = 2.36822$ through $L_(10) (-0.3) = 15.06456$ of @Chardard2011 (Table 1) within $5 times 10^(-5)$, while our shooting and independent Frobenius ODE integration locate $L_4 (-0.3) = 6.464043$ against the printed estimate $6.46378$ (see @rem-chardard-errata). Through the Hamiltonian–Krein relation $n^+ (beta, L) = N_"unst" + N_"imag"^+$ with $N_"imag"^+$ even (where $n^+$ counts Hessian positive directions and $N_"unst"$ counts temporal unstable modes), every odd-index window $L in (L_(2i+1), L_(2i+2))$ is guaranteed spectrally unstable, whereas even-index windows remain inconclusive from parity alone.
+
+Finally, for any regular $2n$-dimensional Hamiltonian Sturm–Liouville problem $J u_x = C(x, lambda) u$ on a compact interval $[a, b]$ with separated Lagrangian boundary subspaces $V_"left"$ and $V_"right"$ (`SturmLiouvilleProblem`), `sturm_liouville_evans` shoots $W(a, lambda) = V_"left"$ to $x = b$ by sixth-order Richardson-extrapolated Cayley-midpoint steps (`1, 2, 4` substeps) with periodic QR re-orthonormalization every eight steps and evaluates the shooting determinant $E_"SL" (lambda) = det[W(b, lambda), V_"right"]$ together with the compact-interval Maslov rotation count $m(lambda)$. Under monotone parameter dependence ($partial_lambda C succ.eq 0$ or $partial_lambda C prec.eq 0$) and a spatially resolved mesh, jumps in $m(lambda)$ bracket eigenvalues for safeguarded secant–bisection polishing in `sturm_liouville_eigenvalues` (@Chardard2009a, Appendix G; @Kapitula2013, Chapter 8); whenever high-frequency modes or non-monotone parameter dependence are possible, refine both the spatial step count and the spectral scan grid to confirm completeness.
+
+#drawing("krein_edge_fkdv", placement: none, caption: [Left: Kapitula–Sandstede edge bifurcation on `perturbed_nls_edge_system`, showing linear emergence $gamma(epsilon) tilde.op epsilon / 3$ across the embedded threshold $epsilon = 0$ ($"Re"(gamma) = 0$) and the quadratic eigenvalue trajectory $lambda(epsilon) = 1 - gamma(epsilon)^2$. Right: forced-KdV two-bump table-top critical half-spacings $L_1 (-0.3)$ through $L_(10) (-0.3)$ at $F = 1.2$ against the asymptotic slope @eq-fkdv-spacing anchored at $L_1$ (matching @Chardard2011, Table 1, except for the corrected fourth entry $L_4 = 6.464043$ versus printed $6.46378$).]) <fig-krein_edge_fkdv>
+
+In the summary table below, the two focusing NLS Krein-index rows fix the Maslov Morse count at $n(L_+) = 1$ and contrast the stable momentum slope $D = -2$ ($K_"Ham" = 0$) with the unstable slope $D = +2$ ($K_"Ham" = 1$).
+
+#numbers-table("kreinEdgeFkdvBenchmarks")

@@ -1,0 +1,1938 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 883.08 450.072" role="img" aria-label="The Kato Evans curves traverse the same spectral circle. The slow pulse winds once about zero and the faster pulse has net winding zero." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="anim_viscous_evans_kato-figure_1">
+  <g id="anim_viscous_evans_kato-patch_1">
+   <path d="M 0 450.072  L 883.08 450.072  L 883.08 0  L 0 0  L 0 450.072  z " fill="none" />
+  </g>
+  <g id="anim_viscous_evans_kato-axes_1">
+   <g id="anim_viscous_evans_kato-patch_2">
+    <path d="M 66.198388 181.944  L 178.781612 181.944  L 178.781612 53.802  L 66.198388 53.802  L 66.198388 181.944  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_1">
+    <path d="M 66.198388 117.873  L 178.781612 117.873  " clip-path="url(#anim_viscous_evans_kato-p2a2a874970)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_2">
+    <path d="M 102.275671 181.944  L 102.275671 53.802  " clip-path="url(#anim_viscous_evans_kato-p2a2a874970)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_1">
+    <g id="anim_viscous_evans_kato-xtick_1">
+     <g id="anim_viscous_evans_kato-line2d_3">
+      <defs>
+       <path id="anim_viscous_evans_kato-m24af6be14a" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="72.171762" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_1">
+      <g transform="translate(63.671762 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_viscous_evans_kato-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="anim_viscous_evans_kato-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="anim_viscous_evans_kato-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="anim_viscous_evans_kato-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_2">
+     <g id="anim_viscous_evans_kato-line2d_4">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="102.275671" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_2">
+      <g transform="translate(96.525671 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_3">
+     <g id="anim_viscous_evans_kato-line2d_5">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="132.37958" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_3">
+      <g transform="translate(126.62958 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_4">
+     <g id="anim_viscous_evans_kato-line2d_6">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="162.483489" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_4">
+      <g transform="translate(156.733489 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_viscous_evans_kato-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_5">
+     <g transform="translate(98.20875 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_viscous_evans_kato-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-207b" d="M 1747 3373  L 224 3373  L 224 3123  L 1747 3123  L 1747 3373  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-2074" d="M 1152 4077  L 1152 3187  L 525 3187  C 563 3296 896 3770 1152 4077  z M 1152 2816  C 1152 2554 1069 2534 813 2522  C 781 2470 787 2374 813 2336  C 1005 2342 1082 2342 1312 2342  C 1498 2342 1619 2342 1811 2336  C 1837 2381 1837 2470 1811 2522  C 1594 2534 1485 2554 1485 2816  L 1485 2970  L 1805 2970  L 1843 3187  L 1485 3187  L 1485 4339  C 1485 4390 1402 4403 1363 4403  C 1344 4403 1280 4397 1274 4390  C 1178 4333 1101 4262 1043 4198  C 819 3936 544 3597 326 3258  C 307 3219 288 3187 269 3149  C 250 3098 218 2970 390 2970  L 1152 2970  L 1152 2816  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_2">
+    <g id="anim_viscous_evans_kato-ytick_1">
+     <g id="anim_viscous_evans_kato-line2d_7">
+      <defs>
+       <path id="anim_viscous_evans_kato-m278d97f7d2" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="178.080818" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_6">
+      <g transform="translate(43.198388 181.570661) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_2">
+     <g id="anim_viscous_evans_kato-line2d_8">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="147.976909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_7">
+      <g transform="translate(43.198388 151.466753) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_3">
+     <g id="anim_viscous_evans_kato-line2d_9">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="117.873" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_8">
+      <g transform="translate(48.698388 121.362844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_4">
+     <g id="anim_viscous_evans_kato-line2d_10">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="87.769091" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_9">
+      <g transform="translate(48.698388 91.258935) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_5">
+     <g id="anim_viscous_evans_kato-line2d_11">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="57.665182" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_10">
+      <g transform="translate(48.698388 61.155026) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_11">
+     <g transform="translate(36.740732 142.432336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_viscous_evans_kato-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+       <path id="anim_viscous_evans_kato-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_12">
+    <path d="M 170.954595 117.873  L 170.792476 113.545378  L 170.307321 109.244715  L 169.502738 104.997746  L 168.384704 100.83077  L 166.961516 96.769428  L 165.243726 92.838493  L 163.244054 89.061668  L 160.977278 85.461386  L 158.46011 82.058623  L 155.711061 78.872724  L 152.750277 75.921235  L 149.599366 73.21976  L 146.281214 70.781822  L 142.819779 68.618749  L 139.23988 66.739579  L 135.566973 65.150978  L 131.826921 63.85719  L 128.045751 62.860001  L 124.249412 62.158731  L 120.463533 61.75025  L 116.713173 61.629016  L 113.022581 61.787148  L 109.414958 62.214513  L 105.91223 62.898845  L 102.534833 63.825894  L 99.301508 64.979587  L 96.229123 66.342226  L 93.332505 67.894695  L 90.624304 69.616698  L 88.11488 71.487003  L 85.812224 73.483707  L 83.721902 75.584507  L 81.847038 77.766982  L 80.188334 80.008868  L 78.744115 82.288338  L 77.510421 84.584274  L 76.481122 86.876518  L 75.648071 89.146117  L 75.001292 91.375537  L 74.529179 93.548852  L 74.218736 95.651905  L 74.05582 97.672432  L 74.025405 99.60015  L 74.111846 101.426806  L 74.299151 103.146191  L 74.571235 104.754111  L 74.912174 106.248323  L 75.30643 107.628444  L 75.739055 108.895821  L 76.195874 110.053387  L 76.663628 111.105496  L 77.130088 112.057744  L 77.584136 112.916791  L 78.015815 113.690185  L 78.416349 114.386188  L 78.778137 115.013624  L 79.09473 115.581741  L 79.360788 116.100095  L 79.572035 116.578452  L 79.725211 117.02672  L 79.818022 117.45489  L 79.849109 117.873  L 79.818022 118.29111  L 79.725211 118.71928  L 79.572035 119.167548  L 79.360788 119.645905  L 79.09473 120.164259  L 78.778137 120.732376  L 78.416349 121.359812  L 78.015815 122.055815  L 77.584136 122.829209  L 77.130088 123.688256  L 76.663628 124.640504  L 76.195874 125.692613  L 75.739055 126.850179  L 75.30643 128.117556  L 74.912174 129.497677  L 74.571235 130.991889  L 74.299151 132.599809  L 74.111846 134.319194  L 74.025405 136.14585  L 74.05582 138.073568  L 74.218736 140.094095  L 74.529179 142.197148  L 75.001292 144.370463  L 75.648071 146.599883  L 76.481122 148.869482  L 77.510421 151.161726  L 78.744115 153.457662  L 80.188334 155.737132  L 81.847038 157.979018  L 83.721902 160.161493  L 85.812224 162.262293  L 88.11488 164.258997  L 90.624304 166.129302  L 93.332505 167.851305  L 96.229123 169.403774  L 99.301508 170.766413  L 102.534833 171.920106  L 105.91223 172.847155  L 109.414958 173.531487  L 113.022581 173.958852  L 116.713173 174.116984  L 120.463533 173.99575  L 124.249412 173.587269  L 128.045751 172.885999  L 131.826921 171.88881  L 135.566973 170.595022  L 139.23988 169.006421  L 142.819779 167.127251  L 146.281214 164.964178  L 149.599366 162.52624  L 152.750277 159.824765  L 155.711061 156.873276  L 158.46011 153.687377  L 160.977278 150.284614  L 163.244054 146.684332  L 165.243726 142.907507  L 166.961516 138.976572  L 168.384704 134.91523  L 169.502738 130.748254  L 170.307321 126.501285  L 170.792476 122.200622  L 170.954595 117.873  " clip-path="url(#anim_viscous_evans_kato-p2a2a874970)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_13">
+    <path d="M 170.954595 117.873  L 170.792476 113.545378  L 170.307321 109.244715  L 169.502738 104.997746  L 168.384704 100.83077  L 166.961516 96.769428  L 165.243726 92.838493  L 163.244054 89.061668  L 160.977278 85.461386  L 158.46011 82.058623  L 155.711061 78.872724  L 152.750277 75.921235  L 149.599366 73.21976  L 146.281214 70.781822  L 142.819779 68.618749  L 139.23988 66.739579  L 135.566973 65.150978  L 131.826921 63.85719  L 128.045751 62.860001  L 124.249412 62.158731  L 120.463533 61.75025  " clip-path="url(#anim_viscous_evans_kato-p2a2a874970)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_14">
+    <defs>
+     <path id="anim_viscous_evans_kato-mf42e0c39d8" d="M -0 3.535534  L 3.535534 0  L 0 -3.535534  L -3.535534 -0  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#anim_viscous_evans_kato-p2a2a874970)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="170.954595" y="117.873" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_3">
+    <path d="M 66.198388 181.944  L 66.198388 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_4">
+    <path d="M 66.198388 181.944  L 178.781612 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_15">
+    <defs>
+     <path id="anim_viscous_evans_kato-m7fb442bd4b" d="M -5 0  L 5 0  M 0 5  L 0 -5  " stroke-width="1.8" />
+    </defs>
+    <g clip-path="url(#anim_viscous_evans_kato-p2a2a874970)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="102.275671" y="117.873" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_16">
+    <defs>
+     <path id="anim_viscous_evans_kato-mf98736cfbe" d="M 0 3.8  C 1.007772 3.8 1.974404 3.399608 2.687006 2.687006  C 3.399608 1.974404 3.8 1.007772 3.8 0  C 3.8 -1.007772 3.399608 -1.974404 2.687006 -2.687006  C 1.974404 -3.399608 1.007772 -3.8 0 -3.8  C -1.007772 -3.8 -1.974404 -3.399608 -2.687006 -2.687006  C -3.399608 -1.974404 -3.8 -1.007772 -3.8 0  C -3.8 1.007772 -3.399608 1.974404 -2.687006 2.687006  C -1.974404 3.399608 -1.007772 3.8 0 3.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anim_viscous_evans_kato-p2a2a874970)">
+     <use xlink:href="#anim_viscous_evans_kato-mf98736cfbe" x="120.463533" y="61.75025" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_2">
+   <g id="anim_viscous_evans_kato-patch_5">
+    <path d="M 275.337257 181.944  L 410.642743 181.944  L 410.642743 53.802  L 275.337257 53.802  L 275.337257 181.944  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_17">
+    <path d="M 275.337257 64.611488  L 410.642743 64.611488  " clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_18">
+    <path d="M 399.833255 181.944  L 399.833255 53.802  " clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_3">
+    <g id="anim_viscous_evans_kato-xtick_5">
+     <g id="anim_viscous_evans_kato-line2d_19">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="316.683345" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_12">
+      <g transform="translate(308.183345 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_6">
+     <g id="anim_viscous_evans_kato-line2d_20">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="358.2583" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_13">
+      <g transform="translate(349.7583 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_7">
+     <g id="anim_viscous_evans_kato-line2d_21">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="399.833255" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_14">
+      <g transform="translate(394.083255 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_15">
+     <g transform="translate(318.70875 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_viscous_evans_kato-LinLibertineO-b3" d="M 1190 3994  C 1190 3731 1018 3565 736 3526  C 717 3462 710 3392 749 3354  C 800 3360 832 3366 877 3366  C 1030 3366 1357 3341 1357 2976  C 1357 2566 1075 2483 890 2483  C 685 2483 627 2522 595 2598  C 557 2675 493 2707 403 2707  C 320 2707 243 2650 243 2560  C 243 2362 691 2291 864 2291  C 1376 2291 1754 2586 1754 3027  C 1754 3398 1453 3571 1242 3590  C 1427 3693 1568 3840 1568 4026  C 1568 4262 1357 4403 1024 4403  C 467 4403 294 4096 294 3987  C 294 3968 320 3872 442 3872  C 589 3872 582 3987 614 4058  C 659 4160 838 4211 947 4211  C 1050 4211 1190 4160 1190 3994  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_4">
+    <g id="anim_viscous_evans_kato-ytick_6">
+     <g id="anim_viscous_evans_kato-line2d_22">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="275.337257" y="147.761398" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_16">
+      <g transform="translate(252.337257 151.251242) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_7">
+     <g id="anim_viscous_evans_kato-line2d_23">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="275.337257" y="106.186443" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_17">
+      <g transform="translate(252.337257 109.676287) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_8">
+     <g id="anim_viscous_evans_kato-line2d_24">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="275.337257" y="64.611488" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_18">
+      <g transform="translate(257.837257 68.101332) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_19">
+     <g transform="translate(245.879601 142.432336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_25">
+    <path d="M 298.420536 154.895323  L 300.357896 156.948413  L 302.410496 158.885297  L 304.570853 160.699091  L 306.831041 162.383423  L 309.182737 163.932465  L 311.617249 165.340963  L 314.125563 166.604252  L 316.698382 167.718289  L 319.326171 168.679662  L 321.999199 169.485615  L 324.707587 170.134053  L 327.441355 170.623557  L 330.19047 170.95339  L 332.944895 171.123497  L 335.694639 171.134512  L 338.429804 170.987744  L 341.140641 170.685179  L 343.817593 170.229463  L 346.45135 169.623888  L 349.032894 168.872373  L 351.553548 167.979441  L 354.005021 166.950192  L 356.379456 165.790268  L 358.669468 164.505825  L 360.868184 163.103485  L 362.969282 161.590299  L 364.967024 159.9737  L 366.856282 158.261449  L 368.632568 156.461585  L 370.292049 154.582369  L 371.831568 152.632226  L 373.248648 150.619681  L 374.541502 148.553303  L 375.709027 146.441637  L 376.750798 144.293144  L 377.667051 142.11614  L 378.458663 139.91873  L 379.127126 137.708752  L 379.67451 135.493723  L 380.103421 133.280777  L 380.416959 131.076625  L 380.618661 128.887509  L 380.712445 126.719161  L 380.702548 124.576776  L 380.593461 122.464985  L 380.389858 120.387841  L 380.096527 118.348814  L 379.718298 116.350787  L 379.259972 114.396071  L 378.726251 112.486421  L 378.121672 110.62307  L 377.450542 108.806759  L 376.716885 107.037788  L 375.924385 105.316069  L 375.076345 103.641179  L 374.175655 102.012436  L 373.22476 100.428959  L 372.225651 98.889747  L 371.179854 97.393751  L 370.088439 95.939947  L 368.952036 94.527415  L 367.77086 93.155403  L 366.54475 91.823394  L 365.273211 90.531168  L 363.955472 89.278852  L 362.590545 88.066965  L 361.177289 86.896451  L 359.714487 85.768705  L 358.200913 84.685589  L 356.635411 83.649429  L 355.016965 82.663016  L 353.344777 81.729584  L 351.618331 80.852781  L 349.837459 80.036637  L 348.0024 79.285519  L 346.113853 78.604073  L 344.173017 77.997174  L 342.181633 77.469859  L 340.142005 77.027258  L 338.057024 76.674529  L 335.930177 76.416783  L 333.765543 76.259017  L 331.567793 76.206041  L 329.342167 76.262409  L 327.094454 76.432359  L 324.830962 76.719743  L 322.558477 77.127978  L 320.284225 77.65999  L 318.015817 78.318165  L 315.761205 79.104315  L 313.52862 80.019636  L 311.326516 81.064685  L 309.163508 82.239355  L 307.048313 83.542861  L 304.989688 84.973732  L 302.996366 86.529806  L 301.076993 88.208231  L 299.240077 90.00548  L 297.493919 91.917359  L 295.846566 93.939026  L 294.305753 96.065018  L 292.878854 98.289276  L 291.572836 100.605176  L 290.394215 103.005566  L 289.349014 105.482802  L 288.44273 108.028789  L 287.6803 110.635022  L 287.066072 113.292635  L 286.603779 115.992441  L 286.29652 118.724986  L 286.146745 121.480592  L 286.156236 124.249406  L 286.326102 127.021454  L 286.65677 129.786683  L 287.147987 132.535018  L 287.798817 135.256403  L 288.607644 137.940854  L 289.572186 140.578504  L 290.689501 143.159651  L 291.956 145.674802  L 293.367469 148.114716  L 294.919082 150.47045  L 296.605429 152.733396  L 298.420536 154.895323  " clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_26">
+    <path d="M 298.420536 154.895323  L 300.357896 156.948413  L 302.410496 158.885297  L 304.570853 160.699091  L 306.831041 162.383423  L 309.182737 163.932465  L 311.617249 165.340963  L 314.125563 166.604252  L 316.698382 167.718289  L 319.326171 168.679662  L 321.999199 169.485615  L 324.707587 170.134053  L 327.441355 170.623557  L 330.19047 170.95339  L 332.944895 171.123497  L 335.694639 171.134512  L 338.429804 170.987744  L 341.140641 170.685179  L 343.817593 170.229463  L 346.45135 169.623888  L 349.032894 168.872373  " clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_27">
+    <g clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="298.420536" y="154.895323" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_6">
+    <path d="M 275.337257 181.944  L 275.337257 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_7">
+    <path d="M 275.337257 181.944  L 410.642743 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_28">
+    <g clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="399.833255" y="64.611488" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_29">
+    <defs>
+     <path id="anim_viscous_evans_kato-m2cf8fa9b89" d="M 0 3.8  C 1.007772 3.8 1.974404 3.399608 2.687006 2.687006  C 3.399608 1.974404 3.8 1.007772 3.8 0  C 3.8 -1.007772 3.399608 -1.974404 2.687006 -2.687006  C 1.974404 -3.399608 1.007772 -3.8 0 -3.8  C -1.007772 -3.8 -1.974404 -3.399608 -2.687006 -2.687006  C -3.399608 -1.974404 -3.8 -1.007772 -3.8 0  C -3.8 1.007772 -3.399608 1.974404 -2.687006 2.687006  C -1.974404 3.399608 -1.007772 3.8 0 3.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anim_viscous_evans_kato-p67f8c2817e)">
+     <use xlink:href="#anim_viscous_evans_kato-m2cf8fa9b89" x="349.032894" y="168.872373" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_3">
+   <g id="anim_viscous_evans_kato-patch_8">
+    <path d="M 516.198388 181.944  L 628.781612 181.944  L 628.781612 53.802  L 516.198388 53.802  L 516.198388 181.944  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_30">
+    <path d="M 516.198388 117.873  L 628.781612 117.873  " clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_31">
+    <path d="M 552.275671 181.944  L 552.275671 53.802  " clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_5">
+    <g id="anim_viscous_evans_kato-xtick_8">
+     <g id="anim_viscous_evans_kato-line2d_32">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="522.171762" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_20">
+      <g transform="translate(513.671762 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_9">
+     <g id="anim_viscous_evans_kato-line2d_33">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="552.275671" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_21">
+      <g transform="translate(546.525671 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_10">
+     <g id="anim_viscous_evans_kato-line2d_34">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="582.37958" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_22">
+      <g transform="translate(576.62958 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_11">
+     <g id="anim_viscous_evans_kato-line2d_35">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="612.483489" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_23">
+      <g transform="translate(606.733489 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_24">
+     <g transform="translate(548.20875 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_6">
+    <g id="anim_viscous_evans_kato-ytick_9">
+     <g id="anim_viscous_evans_kato-line2d_36">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="178.080818" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_25">
+      <g transform="translate(493.198388 181.570661) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_10">
+     <g id="anim_viscous_evans_kato-line2d_37">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="147.976909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_26">
+      <g transform="translate(493.198388 151.466753) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_11">
+     <g id="anim_viscous_evans_kato-line2d_38">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="117.873" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_27">
+      <g transform="translate(498.698388 121.362844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_12">
+     <g id="anim_viscous_evans_kato-line2d_39">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="87.769091" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_28">
+      <g transform="translate(498.698388 91.258935) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_13">
+     <g id="anim_viscous_evans_kato-line2d_40">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="57.665182" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_29">
+      <g transform="translate(498.698388 61.155026) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_30">
+     <g transform="translate(486.740732 142.432336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_41">
+    <path d="M 620.954595 117.873  L 620.792476 113.545378  L 620.307321 109.244715  L 619.502738 104.997746  L 618.384704 100.83077  L 616.961516 96.769428  L 615.243726 92.838493  L 613.244054 89.061668  L 610.977278 85.461386  L 608.46011 82.058623  L 605.711061 78.872724  L 602.750277 75.921235  L 599.599366 73.21976  L 596.281214 70.781822  L 592.819779 68.618749  L 589.23988 66.739579  L 585.566973 65.150978  L 581.826921 63.85719  L 578.045751 62.860001  L 574.249412 62.158731  L 570.463533 61.75025  L 566.713173 61.629016  L 563.022581 61.787148  L 559.414958 62.214513  L 555.91223 62.898845  L 552.534833 63.825894  L 549.301508 64.979587  L 546.229123 66.342226  L 543.332505 67.894695  L 540.624304 69.616698  L 538.11488 71.487003  L 535.812224 73.483707  L 533.721902 75.584507  L 531.847038 77.766982  L 530.188334 80.008868  L 528.744115 82.288338  L 527.510421 84.584274  L 526.481122 86.876518  L 525.648071 89.146117  L 525.001292 91.375537  L 524.529179 93.548852  L 524.218736 95.651905  L 524.05582 97.672432  L 524.025405 99.60015  L 524.111846 101.426806  L 524.299151 103.146191  L 524.571235 104.754111  L 524.912174 106.248323  L 525.30643 107.628444  L 525.739055 108.895821  L 526.195874 110.053387  L 526.663628 111.105496  L 527.130088 112.057744  L 527.584136 112.916791  L 528.015815 113.690185  L 528.416349 114.386188  L 528.778137 115.013624  L 529.09473 115.581741  L 529.360788 116.100095  L 529.572035 116.578452  L 529.725211 117.02672  L 529.818022 117.45489  L 529.849109 117.873  L 529.818022 118.29111  L 529.725211 118.71928  L 529.572035 119.167548  L 529.360788 119.645905  L 529.09473 120.164259  L 528.778137 120.732376  L 528.416349 121.359812  L 528.015815 122.055815  L 527.584136 122.829209  L 527.130088 123.688256  L 526.663628 124.640504  L 526.195874 125.692613  L 525.739055 126.850179  L 525.30643 128.117556  L 524.912174 129.497677  L 524.571235 130.991889  L 524.299151 132.599809  L 524.111846 134.319194  L 524.025405 136.14585  L 524.05582 138.073568  L 524.218736 140.094095  L 524.529179 142.197148  L 525.001292 144.370463  L 525.648071 146.599883  L 526.481122 148.869482  L 527.510421 151.161726  L 528.744115 153.457662  L 530.188334 155.737132  L 531.847038 157.979018  L 533.721902 160.161493  L 535.812224 162.262293  L 538.11488 164.258997  L 540.624304 166.129302  L 543.332505 167.851305  L 546.229123 169.403774  L 549.301508 170.766413  L 552.534833 171.920106  L 555.91223 172.847155  L 559.414958 173.531487  L 563.022581 173.958852  L 566.713173 174.116984  L 570.463533 173.99575  L 574.249412 173.587269  L 578.045751 172.885999  L 581.826921 171.88881  L 585.566973 170.595022  L 589.23988 169.006421  L 592.819779 167.127251  L 596.281214 164.964178  L 599.599366 162.52624  L 602.750277 159.824765  L 605.711061 156.873276  L 608.46011 153.687377  L 610.977278 150.284614  L 613.244054 146.684332  L 615.243726 142.907507  L 616.961516 138.976572  L 618.384704 134.91523  L 619.502738 130.748254  L 620.307321 126.501285  L 620.792476 122.200622  L 620.954595 117.873  " clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_42">
+    <path d="M 620.954595 117.873  L 620.792476 113.545378  L 620.307321 109.244715  L 619.502738 104.997746  L 618.384704 100.83077  L 616.961516 96.769428  L 615.243726 92.838493  L 613.244054 89.061668  L 610.977278 85.461386  L 608.46011 82.058623  L 605.711061 78.872724  L 602.750277 75.921235  L 599.599366 73.21976  L 596.281214 70.781822  L 592.819779 68.618749  L 589.23988 66.739579  L 585.566973 65.150978  L 581.826921 63.85719  L 578.045751 62.860001  L 574.249412 62.158731  L 570.463533 61.75025  L 566.713173 61.629016  L 563.022581 61.787148  L 559.414958 62.214513  L 555.91223 62.898845  L 552.534833 63.825894  L 549.301508 64.979587  L 546.229123 66.342226  L 543.332505 67.894695  L 540.624304 69.616698  L 538.11488 71.487003  L 535.812224 73.483707  L 533.721902 75.584507  L 531.847038 77.766982  L 530.188334 80.008868  L 528.744115 82.288338  L 527.510421 84.584274  L 526.481122 86.876518  L 525.648071 89.146117  L 525.001292 91.375537  L 524.529179 93.548852  L 524.218736 95.651905  L 524.05582 97.672432  L 524.025405 99.60015  L 524.111846 101.426806  L 524.299151 103.146191  L 524.571235 104.754111  L 524.912174 106.248323  L 525.30643 107.628444  " clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_43">
+    <g clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="620.954595" y="117.873" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_9">
+    <path d="M 516.198388 181.944  L 516.198388 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_10">
+    <path d="M 516.198388 181.944  L 628.781612 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_44">
+    <g clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="552.275671" y="117.873" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_45">
+    <g clip-path="url(#anim_viscous_evans_kato-p03b4cf411a)">
+     <use xlink:href="#anim_viscous_evans_kato-mf98736cfbe" x="525.30643" y="107.628444" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_4">
+   <g id="anim_viscous_evans_kato-patch_11">
+    <path d="M 725.337257 181.944  L 860.642743 181.944  L 860.642743 53.802  L 725.337257 53.802  L 725.337257 181.944  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_46">
+    <path d="M 725.337257 64.611488  L 860.642743 64.611488  " clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_47">
+    <path d="M 849.833255 181.944  L 849.833255 53.802  " clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_7">
+    <g id="anim_viscous_evans_kato-xtick_12">
+     <g id="anim_viscous_evans_kato-line2d_48">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="766.683345" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_31">
+      <g transform="translate(758.183345 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_13">
+     <g id="anim_viscous_evans_kato-line2d_49">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="808.2583" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_32">
+      <g transform="translate(799.7583 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_14">
+     <g id="anim_viscous_evans_kato-line2d_50">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="849.833255" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_33">
+      <g transform="translate(844.083255 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_34">
+     <g transform="translate(768.70875 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_8">
+    <g id="anim_viscous_evans_kato-ytick_14">
+     <g id="anim_viscous_evans_kato-line2d_51">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="725.337257" y="147.761398" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_35">
+      <g transform="translate(702.337257 151.251242) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_15">
+     <g id="anim_viscous_evans_kato-line2d_52">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="725.337257" y="106.186443" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_36">
+      <g transform="translate(702.337257 109.676287) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_16">
+     <g id="anim_viscous_evans_kato-line2d_53">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="725.337257" y="64.611488" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_37">
+      <g transform="translate(707.837257 68.101332) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_38">
+     <g transform="translate(695.879601 142.432336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_54">
+    <path d="M 748.420536 154.895323  L 750.357896 156.948413  L 752.410496 158.885297  L 754.570853 160.699091  L 756.831041 162.383423  L 759.182737 163.932465  L 761.617249 165.340963  L 764.125563 166.604252  L 766.698382 167.718289  L 769.326171 168.679662  L 771.999199 169.485615  L 774.707587 170.134053  L 777.441355 170.623557  L 780.19047 170.95339  L 782.944895 171.123497  L 785.694639 171.134512  L 788.429804 170.987744  L 791.140641 170.685179  L 793.817593 170.229463  L 796.45135 169.623888  L 799.032894 168.872373  L 801.553548 167.979441  L 804.005021 166.950192  L 806.379456 165.790268  L 808.669468 164.505825  L 810.868184 163.103485  L 812.969282 161.590299  L 814.967024 159.9737  L 816.856282 158.261449  L 818.632568 156.461585  L 820.292049 154.582369  L 821.831568 152.632226  L 823.248648 150.619681  L 824.541502 148.553303  L 825.709027 146.441637  L 826.750798 144.293144  L 827.667051 142.11614  L 828.458663 139.91873  L 829.127126 137.708752  L 829.67451 135.493723  L 830.103421 133.280777  L 830.416959 131.076625  L 830.618661 128.887509  L 830.712445 126.719161  L 830.702548 124.576776  L 830.593461 122.464985  L 830.389858 120.387841  L 830.096527 118.348814  L 829.718298 116.350787  L 829.259972 114.396071  L 828.726251 112.486421  L 828.121672 110.62307  L 827.450542 108.806759  L 826.716885 107.037788  L 825.924385 105.316069  L 825.076345 103.641179  L 824.175655 102.012436  L 823.22476 100.428959  L 822.225651 98.889747  L 821.179854 97.393751  L 820.088439 95.939947  L 818.952036 94.527415  L 817.77086 93.155403  L 816.54475 91.823394  L 815.273211 90.531168  L 813.955472 89.278852  L 812.590545 88.066965  L 811.177289 86.896451  L 809.714487 85.768705  L 808.200913 84.685589  L 806.635411 83.649429  L 805.016965 82.663016  L 803.344777 81.729584  L 801.618331 80.852781  L 799.837459 80.036637  L 798.0024 79.285519  L 796.113853 78.604073  L 794.173017 77.997174  L 792.181633 77.469859  L 790.142005 77.027258  L 788.057024 76.674529  L 785.930177 76.416783  L 783.765543 76.259017  L 781.567793 76.206041  L 779.342167 76.262409  L 777.094454 76.432359  L 774.830962 76.719743  L 772.558477 77.127978  L 770.284225 77.65999  L 768.015817 78.318165  L 765.761205 79.104315  L 763.52862 80.019636  L 761.326516 81.064685  L 759.163508 82.239355  L 757.048313 83.542861  L 754.989688 84.973732  L 752.996366 86.529806  L 751.076993 88.208231  L 749.240077 90.00548  L 747.493919 91.917359  L 745.846566 93.939026  L 744.305753 96.065018  L 742.878854 98.289276  L 741.572836 100.605176  L 740.394215 103.005566  L 739.349014 105.482802  L 738.44273 108.028789  L 737.6803 110.635022  L 737.066072 113.292635  L 736.603779 115.992441  L 736.29652 118.724986  L 736.146745 121.480592  L 736.156236 124.249406  L 736.326102 127.021454  L 736.65677 129.786683  L 737.147987 132.535018  L 737.798817 135.256403  L 738.607644 137.940854  L 739.572186 140.578504  L 740.689501 143.159651  L 741.956 145.674802  L 743.367469 148.114716  L 744.919082 150.47045  L 746.605429 152.733396  L 748.420536 154.895323  " clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_55">
+    <path d="M 748.420536 154.895323  L 750.357896 156.948413  L 752.410496 158.885297  L 754.570853 160.699091  L 756.831041 162.383423  L 759.182737 163.932465  L 761.617249 165.340963  L 764.125563 166.604252  L 766.698382 167.718289  L 769.326171 168.679662  L 771.999199 169.485615  L 774.707587 170.134053  L 777.441355 170.623557  L 780.19047 170.95339  L 782.944895 171.123497  L 785.694639 171.134512  L 788.429804 170.987744  L 791.140641 170.685179  L 793.817593 170.229463  L 796.45135 169.623888  L 799.032894 168.872373  L 801.553548 167.979441  L 804.005021 166.950192  L 806.379456 165.790268  L 808.669468 164.505825  L 810.868184 163.103485  L 812.969282 161.590299  L 814.967024 159.9737  L 816.856282 158.261449  L 818.632568 156.461585  L 820.292049 154.582369  L 821.831568 152.632226  L 823.248648 150.619681  L 824.541502 148.553303  L 825.709027 146.441637  L 826.750798 144.293144  L 827.667051 142.11614  L 828.458663 139.91873  L 829.127126 137.708752  L 829.67451 135.493723  L 830.103421 133.280777  L 830.416959 131.076625  L 830.618661 128.887509  L 830.712445 126.719161  L 830.702548 124.576776  L 830.593461 122.464985  L 830.389858 120.387841  L 830.096527 118.348814  L 829.718298 116.350787  " clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_56">
+    <g clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="748.420536" y="154.895323" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_12">
+    <path d="M 725.337257 181.944  L 725.337257 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_13">
+    <path d="M 725.337257 181.944  L 860.642743 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_57">
+    <g clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="849.833255" y="64.611488" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_58">
+    <g clip-path="url(#anim_viscous_evans_kato-p98aaa5c605)">
+     <use xlink:href="#anim_viscous_evans_kato-m2cf8fa9b89" x="829.718298" y="116.350787" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_5">
+   <g id="anim_viscous_evans_kato-patch_14">
+    <path d="M 66.198388 408.744  L 178.781612 408.744  L 178.781612 280.602  L 66.198388 280.602  L 66.198388 408.744  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_59">
+    <path d="M 66.198388 344.673  L 178.781612 344.673  " clip-path="url(#anim_viscous_evans_kato-pc3c7904593)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_60">
+    <path d="M 102.275671 408.744  L 102.275671 280.602  " clip-path="url(#anim_viscous_evans_kato-pc3c7904593)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_9">
+    <g id="anim_viscous_evans_kato-xtick_15">
+     <g id="anim_viscous_evans_kato-line2d_61">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="72.171762" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_39">
+      <g transform="translate(63.671762 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_16">
+     <g id="anim_viscous_evans_kato-line2d_62">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="102.275671" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_40">
+      <g transform="translate(96.525671 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_17">
+     <g id="anim_viscous_evans_kato-line2d_63">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="132.37958" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_41">
+      <g transform="translate(126.62958 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_18">
+     <g id="anim_viscous_evans_kato-line2d_64">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="162.483489" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_42">
+      <g transform="translate(156.733489 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_43">
+     <g transform="translate(98.20875 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_10">
+    <g id="anim_viscous_evans_kato-ytick_17">
+     <g id="anim_viscous_evans_kato-line2d_65">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="404.880818" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_44">
+      <g transform="translate(43.198388 408.370661) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_18">
+     <g id="anim_viscous_evans_kato-line2d_66">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="374.776909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_45">
+      <g transform="translate(43.198388 378.266753) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_19">
+     <g id="anim_viscous_evans_kato-line2d_67">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="344.673" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_46">
+      <g transform="translate(48.698388 348.162844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_20">
+     <g id="anim_viscous_evans_kato-line2d_68">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="314.569091" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_47">
+      <g transform="translate(48.698388 318.058935) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_21">
+     <g id="anim_viscous_evans_kato-line2d_69">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="66.198388" y="284.465182" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_48">
+      <g transform="translate(48.698388 287.955026) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_49">
+     <g transform="translate(36.740732 369.232336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_70">
+    <path d="M 170.954595 344.673  L 170.792476 340.345378  L 170.307321 336.044715  L 169.502738 331.797746  L 168.384704 327.63077  L 166.961516 323.569428  L 165.243726 319.638493  L 163.244054 315.861668  L 160.977278 312.261386  L 158.46011 308.858623  L 155.711061 305.672724  L 152.750277 302.721235  L 149.599366 300.01976  L 146.281214 297.581822  L 142.819779 295.418749  L 139.23988 293.539579  L 135.566973 291.950978  L 131.826921 290.65719  L 128.045751 289.660001  L 124.249412 288.958731  L 120.463533 288.55025  L 116.713173 288.429016  L 113.022581 288.587148  L 109.414958 289.014513  L 105.91223 289.698845  L 102.534833 290.625894  L 99.301508 291.779587  L 96.229123 293.142226  L 93.332505 294.694695  L 90.624304 296.416698  L 88.11488 298.287003  L 85.812224 300.283707  L 83.721902 302.384507  L 81.847038 304.566982  L 80.188334 306.808868  L 78.744115 309.088338  L 77.510421 311.384274  L 76.481122 313.676518  L 75.648071 315.946117  L 75.001292 318.175537  L 74.529179 320.348852  L 74.218736 322.451905  L 74.05582 324.472432  L 74.025405 326.40015  L 74.111846 328.226806  L 74.299151 329.946191  L 74.571235 331.554111  L 74.912174 333.048323  L 75.30643 334.428444  L 75.739055 335.695821  L 76.195874 336.853387  L 76.663628 337.905496  L 77.130088 338.857744  L 77.584136 339.716791  L 78.015815 340.490185  L 78.416349 341.186188  L 78.778137 341.813624  L 79.09473 342.381741  L 79.360788 342.900095  L 79.572035 343.378452  L 79.725211 343.82672  L 79.818022 344.25489  L 79.849109 344.673  L 79.818022 345.09111  L 79.725211 345.51928  L 79.572035 345.967548  L 79.360788 346.445905  L 79.09473 346.964259  L 78.778137 347.532376  L 78.416349 348.159812  L 78.015815 348.855815  L 77.584136 349.629209  L 77.130088 350.488256  L 76.663628 351.440504  L 76.195874 352.492613  L 75.739055 353.650179  L 75.30643 354.917556  L 74.912174 356.297677  L 74.571235 357.791889  L 74.299151 359.399809  L 74.111846 361.119194  L 74.025405 362.94585  L 74.05582 364.873568  L 74.218736 366.894095  L 74.529179 368.997148  L 75.001292 371.170463  L 75.648071 373.399883  L 76.481122 375.669482  L 77.510421 377.961726  L 78.744115 380.257662  L 80.188334 382.537132  L 81.847038 384.779018  L 83.721902 386.961493  L 85.812224 389.062293  L 88.11488 391.058997  L 90.624304 392.929302  L 93.332505 394.651305  L 96.229123 396.203774  L 99.301508 397.566413  L 102.534833 398.720106  L 105.91223 399.647155  L 109.414958 400.331487  L 113.022581 400.758852  L 116.713173 400.916984  L 120.463533 400.79575  L 124.249412 400.387269  L 128.045751 399.685999  L 131.826921 398.68881  L 135.566973 397.395022  L 139.23988 395.806421  L 142.819779 393.927251  L 146.281214 391.764178  L 149.599366 389.32624  L 152.750277 386.624765  L 155.711061 383.673276  L 158.46011 380.487377  L 160.977278 377.084614  L 163.244054 373.484332  L 165.243726 369.707507  L 166.961516 365.776572  L 168.384704 361.71523  L 169.502738 357.548254  L 170.307321 353.301285  L 170.792476 349.000622  L 170.954595 344.673  " clip-path="url(#anim_viscous_evans_kato-pc3c7904593)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_71">
+    <path d="M 170.954595 344.673  L 170.792476 340.345378  L 170.307321 336.044715  L 169.502738 331.797746  L 168.384704 327.63077  L 166.961516 323.569428  L 165.243726 319.638493  L 163.244054 315.861668  L 160.977278 312.261386  L 158.46011 308.858623  L 155.711061 305.672724  L 152.750277 302.721235  L 149.599366 300.01976  L 146.281214 297.581822  L 142.819779 295.418749  L 139.23988 293.539579  L 135.566973 291.950978  L 131.826921 290.65719  L 128.045751 289.660001  L 124.249412 288.958731  L 120.463533 288.55025  L 116.713173 288.429016  L 113.022581 288.587148  L 109.414958 289.014513  L 105.91223 289.698845  L 102.534833 290.625894  L 99.301508 291.779587  L 96.229123 293.142226  L 93.332505 294.694695  L 90.624304 296.416698  L 88.11488 298.287003  L 85.812224 300.283707  L 83.721902 302.384507  L 81.847038 304.566982  L 80.188334 306.808868  L 78.744115 309.088338  L 77.510421 311.384274  L 76.481122 313.676518  L 75.648071 315.946117  L 75.001292 318.175537  L 74.529179 320.348852  L 74.218736 322.451905  L 74.05582 324.472432  L 74.025405 326.40015  L 74.111846 328.226806  L 74.299151 329.946191  L 74.571235 331.554111  L 74.912174 333.048323  L 75.30643 334.428444  L 75.739055 335.695821  L 76.195874 336.853387  L 76.663628 337.905496  L 77.130088 338.857744  L 77.584136 339.716791  L 78.015815 340.490185  L 78.416349 341.186188  L 78.778137 341.813624  L 79.09473 342.381741  L 79.360788 342.900095  L 79.572035 343.378452  L 79.725211 343.82672  L 79.818022 344.25489  L 79.849109 344.673  L 79.818022 345.09111  L 79.725211 345.51928  L 79.572035 345.967548  L 79.360788 346.445905  L 79.09473 346.964259  L 78.778137 347.532376  L 78.416349 348.159812  L 78.015815 348.855815  L 77.584136 349.629209  L 77.130088 350.488256  L 76.663628 351.440504  L 76.195874 352.492613  L 75.739055 353.650179  L 75.30643 354.917556  L 74.912174 356.297677  L 74.571235 357.791889  L 74.299151 359.399809  L 74.111846 361.119194  L 74.025405 362.94585  L 74.05582 364.873568  L 74.218736 366.894095  L 74.529179 368.997148  " clip-path="url(#anim_viscous_evans_kato-pc3c7904593)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_72">
+    <g clip-path="url(#anim_viscous_evans_kato-pc3c7904593)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="170.954595" y="344.673" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_15">
+    <path d="M 66.198388 408.744  L 66.198388 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_16">
+    <path d="M 66.198388 408.744  L 178.781612 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_73">
+    <g clip-path="url(#anim_viscous_evans_kato-pc3c7904593)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="102.275671" y="344.673" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_74">
+    <g clip-path="url(#anim_viscous_evans_kato-pc3c7904593)">
+     <use xlink:href="#anim_viscous_evans_kato-mf98736cfbe" x="74.529179" y="368.997148" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_6">
+   <g id="anim_viscous_evans_kato-patch_17">
+    <path d="M 275.337257 408.744  L 410.642743 408.744  L 410.642743 280.602  L 275.337257 280.602  L 275.337257 408.744  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_75">
+    <path d="M 275.337257 291.411488  L 410.642743 291.411488  " clip-path="url(#anim_viscous_evans_kato-p97d55c6232)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_76">
+    <path d="M 399.833255 408.744  L 399.833255 280.602  " clip-path="url(#anim_viscous_evans_kato-p97d55c6232)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_11">
+    <g id="anim_viscous_evans_kato-xtick_19">
+     <g id="anim_viscous_evans_kato-line2d_77">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="316.683345" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_50">
+      <g transform="translate(308.183345 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_20">
+     <g id="anim_viscous_evans_kato-line2d_78">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="358.2583" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_51">
+      <g transform="translate(349.7583 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_21">
+     <g id="anim_viscous_evans_kato-line2d_79">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="399.833255" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_52">
+      <g transform="translate(394.083255 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_53">
+     <g transform="translate(318.70875 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_12">
+    <g id="anim_viscous_evans_kato-ytick_22">
+     <g id="anim_viscous_evans_kato-line2d_80">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="275.337257" y="374.561398" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_54">
+      <g transform="translate(252.337257 378.051242) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_23">
+     <g id="anim_viscous_evans_kato-line2d_81">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="275.337257" y="332.986443" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_55">
+      <g transform="translate(252.337257 336.476287) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_24">
+     <g id="anim_viscous_evans_kato-line2d_82">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="275.337257" y="291.411488" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_56">
+      <g transform="translate(257.837257 294.901332) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_57">
+     <g transform="translate(245.879601 369.232336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_83">
+    <path d="M 298.420536 381.695323  L 300.357896 383.748413  L 302.410496 385.685297  L 304.570853 387.499091  L 306.831041 389.183423  L 309.182737 390.732465  L 311.617249 392.140963  L 314.125563 393.404252  L 316.698382 394.518289  L 319.326171 395.479662  L 321.999199 396.285615  L 324.707587 396.934053  L 327.441355 397.423557  L 330.19047 397.75339  L 332.944895 397.923497  L 335.694639 397.934512  L 338.429804 397.787744  L 341.140641 397.485179  L 343.817593 397.029463  L 346.45135 396.423888  L 349.032894 395.672373  L 351.553548 394.779441  L 354.005021 393.750192  L 356.379456 392.590268  L 358.669468 391.305825  L 360.868184 389.903485  L 362.969282 388.390299  L 364.967024 386.7737  L 366.856282 385.061449  L 368.632568 383.261585  L 370.292049 381.382369  L 371.831568 379.432226  L 373.248648 377.419681  L 374.541502 375.353303  L 375.709027 373.241637  L 376.750798 371.093144  L 377.667051 368.91614  L 378.458663 366.71873  L 379.127126 364.508752  L 379.67451 362.293723  L 380.103421 360.080777  L 380.416959 357.876625  L 380.618661 355.687509  L 380.712445 353.519161  L 380.702548 351.376776  L 380.593461 349.264985  L 380.389858 347.187841  L 380.096527 345.148814  L 379.718298 343.150787  L 379.259972 341.196071  L 378.726251 339.286421  L 378.121672 337.42307  L 377.450542 335.606759  L 376.716885 333.837788  L 375.924385 332.116069  L 375.076345 330.441179  L 374.175655 328.812436  L 373.22476 327.228959  L 372.225651 325.689747  L 371.179854 324.193751  L 370.088439 322.739947  L 368.952036 321.327415  L 367.77086 319.955403  L 366.54475 318.623394  L 365.273211 317.331168  L 363.955472 316.078852  L 362.590545 314.866965  L 361.177289 313.696451  L 359.714487 312.568705  L 358.200913 311.485589  L 356.635411 310.449429  L 355.016965 309.463016  L 353.344777 308.529584  L 351.618331 307.652781  L 349.837459 306.836637  L 348.0024 306.085519  L 346.113853 305.404073  L 344.173017 304.797174  L 342.181633 304.269859  L 340.142005 303.827258  L 338.057024 303.474529  L 335.930177 303.216783  L 333.765543 303.059017  L 331.567793 303.006041  L 329.342167 303.062409  L 327.094454 303.232359  L 324.830962 303.519743  L 322.558477 303.927978  L 320.284225 304.45999  L 318.015817 305.118165  L 315.761205 305.904315  L 313.52862 306.819636  L 311.326516 307.864685  L 309.163508 309.039355  L 307.048313 310.342861  L 304.989688 311.773732  L 302.996366 313.329806  L 301.076993 315.008231  L 299.240077 316.80548  L 297.493919 318.717359  L 295.846566 320.739026  L 294.305753 322.865018  L 292.878854 325.089276  L 291.572836 327.405176  L 290.394215 329.805566  L 289.349014 332.282802  L 288.44273 334.828789  L 287.6803 337.435022  L 287.066072 340.092635  L 286.603779 342.792441  L 286.29652 345.524986  L 286.146745 348.280592  L 286.156236 351.049406  L 286.326102 353.821454  L 286.65677 356.586683  L 287.147987 359.335018  L 287.798817 362.056403  L 288.607644 364.740854  L 289.572186 367.378504  L 290.689501 369.959651  L 291.956 372.474802  L 293.367469 374.914716  L 294.919082 377.27045  L 296.605429 379.533396  L 298.420536 381.695323  " clip-path="url(#anim_viscous_evans_kato-p97d55c6232)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_84">
+    <path d="M 298.420536 381.695323  L 300.357896 383.748413  L 302.410496 385.685297  L 304.570853 387.499091  L 306.831041 389.183423  L 309.182737 390.732465  L 311.617249 392.140963  L 314.125563 393.404252  L 316.698382 394.518289  L 319.326171 395.479662  L 321.999199 396.285615  L 324.707587 396.934053  L 327.441355 397.423557  L 330.19047 397.75339  L 332.944895 397.923497  L 335.694639 397.934512  L 338.429804 397.787744  L 341.140641 397.485179  L 343.817593 397.029463  L 346.45135 396.423888  L 349.032894 395.672373  L 351.553548 394.779441  L 354.005021 393.750192  L 356.379456 392.590268  L 358.669468 391.305825  L 360.868184 389.903485  L 362.969282 388.390299  L 364.967024 386.7737  L 366.856282 385.061449  L 368.632568 383.261585  L 370.292049 381.382369  L 371.831568 379.432226  L 373.248648 377.419681  L 374.541502 375.353303  L 375.709027 373.241637  L 376.750798 371.093144  L 377.667051 368.91614  L 378.458663 366.71873  L 379.127126 364.508752  L 379.67451 362.293723  L 380.103421 360.080777  L 380.416959 357.876625  L 380.618661 355.687509  L 380.712445 353.519161  L 380.702548 351.376776  L 380.593461 349.264985  L 380.389858 347.187841  L 380.096527 345.148814  L 379.718298 343.150787  L 379.259972 341.196071  L 378.726251 339.286421  L 378.121672 337.42307  L 377.450542 335.606759  L 376.716885 333.837788  L 375.924385 332.116069  L 375.076345 330.441179  L 374.175655 328.812436  L 373.22476 327.228959  L 372.225651 325.689747  L 371.179854 324.193751  L 370.088439 322.739947  L 368.952036 321.327415  L 367.77086 319.955403  L 366.54475 318.623394  L 365.273211 317.331168  L 363.955472 316.078852  L 362.590545 314.866965  L 361.177289 313.696451  L 359.714487 312.568705  L 358.200913 311.485589  L 356.635411 310.449429  L 355.016965 309.463016  L 353.344777 308.529584  L 351.618331 307.652781  L 349.837459 306.836637  L 348.0024 306.085519  L 346.113853 305.404073  L 344.173017 304.797174  L 342.181633 304.269859  L 340.142005 303.827258  L 338.057024 303.474529  L 335.930177 303.216783  L 333.765543 303.059017  L 331.567793 303.006041  L 329.342167 303.062409  " clip-path="url(#anim_viscous_evans_kato-p97d55c6232)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_85">
+    <g clip-path="url(#anim_viscous_evans_kato-p97d55c6232)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="298.420536" y="381.695323" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_18">
+    <path d="M 275.337257 408.744  L 275.337257 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_19">
+    <path d="M 275.337257 408.744  L 410.642743 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_86">
+    <g clip-path="url(#anim_viscous_evans_kato-p97d55c6232)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="399.833255" y="291.411488" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_87">
+    <g clip-path="url(#anim_viscous_evans_kato-p97d55c6232)">
+     <use xlink:href="#anim_viscous_evans_kato-m2cf8fa9b89" x="329.342167" y="303.062409" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_7">
+   <g id="anim_viscous_evans_kato-patch_20">
+    <path d="M 516.198388 408.744  L 628.781612 408.744  L 628.781612 280.602  L 516.198388 280.602  L 516.198388 408.744  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_88">
+    <path d="M 516.198388 344.673  L 628.781612 344.673  " clip-path="url(#anim_viscous_evans_kato-p3488148a2a)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_89">
+    <path d="M 552.275671 408.744  L 552.275671 280.602  " clip-path="url(#anim_viscous_evans_kato-p3488148a2a)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_13">
+    <g id="anim_viscous_evans_kato-xtick_22">
+     <g id="anim_viscous_evans_kato-line2d_90">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="522.171762" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_58">
+      <g transform="translate(513.671762 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_23">
+     <g id="anim_viscous_evans_kato-line2d_91">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="552.275671" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_59">
+      <g transform="translate(546.525671 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_24">
+     <g id="anim_viscous_evans_kato-line2d_92">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="582.37958" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_60">
+      <g transform="translate(576.62958 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_25">
+     <g id="anim_viscous_evans_kato-line2d_93">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="612.483489" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_61">
+      <g transform="translate(606.733489 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_62">
+     <g transform="translate(548.20875 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_14">
+    <g id="anim_viscous_evans_kato-ytick_25">
+     <g id="anim_viscous_evans_kato-line2d_94">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="404.880818" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_63">
+      <g transform="translate(493.198388 408.370661) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_26">
+     <g id="anim_viscous_evans_kato-line2d_95">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="374.776909" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_64">
+      <g transform="translate(493.198388 378.266753) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_27">
+     <g id="anim_viscous_evans_kato-line2d_96">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="344.673" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_65">
+      <g transform="translate(498.698388 348.162844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_28">
+     <g id="anim_viscous_evans_kato-line2d_97">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="314.569091" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_66">
+      <g transform="translate(498.698388 318.058935) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_29">
+     <g id="anim_viscous_evans_kato-line2d_98">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="516.198388" y="284.465182" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_67">
+      <g transform="translate(498.698388 287.955026) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_68">
+     <g transform="translate(486.740732 369.232336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2074" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_99">
+    <path d="M 620.954595 344.673  L 620.792476 340.345378  L 620.307321 336.044715  L 619.502738 331.797746  L 618.384704 327.63077  L 616.961516 323.569428  L 615.243726 319.638493  L 613.244054 315.861668  L 610.977278 312.261386  L 608.46011 308.858623  L 605.711061 305.672724  L 602.750277 302.721235  L 599.599366 300.01976  L 596.281214 297.581822  L 592.819779 295.418749  L 589.23988 293.539579  L 585.566973 291.950978  L 581.826921 290.65719  L 578.045751 289.660001  L 574.249412 288.958731  L 570.463533 288.55025  L 566.713173 288.429016  L 563.022581 288.587148  L 559.414958 289.014513  L 555.91223 289.698845  L 552.534833 290.625894  L 549.301508 291.779587  L 546.229123 293.142226  L 543.332505 294.694695  L 540.624304 296.416698  L 538.11488 298.287003  L 535.812224 300.283707  L 533.721902 302.384507  L 531.847038 304.566982  L 530.188334 306.808868  L 528.744115 309.088338  L 527.510421 311.384274  L 526.481122 313.676518  L 525.648071 315.946117  L 525.001292 318.175537  L 524.529179 320.348852  L 524.218736 322.451905  L 524.05582 324.472432  L 524.025405 326.40015  L 524.111846 328.226806  L 524.299151 329.946191  L 524.571235 331.554111  L 524.912174 333.048323  L 525.30643 334.428444  L 525.739055 335.695821  L 526.195874 336.853387  L 526.663628 337.905496  L 527.130088 338.857744  L 527.584136 339.716791  L 528.015815 340.490185  L 528.416349 341.186188  L 528.778137 341.813624  L 529.09473 342.381741  L 529.360788 342.900095  L 529.572035 343.378452  L 529.725211 343.82672  L 529.818022 344.25489  L 529.849109 344.673  L 529.818022 345.09111  L 529.725211 345.51928  L 529.572035 345.967548  L 529.360788 346.445905  L 529.09473 346.964259  L 528.778137 347.532376  L 528.416349 348.159812  L 528.015815 348.855815  L 527.584136 349.629209  L 527.130088 350.488256  L 526.663628 351.440504  L 526.195874 352.492613  L 525.739055 353.650179  L 525.30643 354.917556  L 524.912174 356.297677  L 524.571235 357.791889  L 524.299151 359.399809  L 524.111846 361.119194  L 524.025405 362.94585  L 524.05582 364.873568  L 524.218736 366.894095  L 524.529179 368.997148  L 525.001292 371.170463  L 525.648071 373.399883  L 526.481122 375.669482  L 527.510421 377.961726  L 528.744115 380.257662  L 530.188334 382.537132  L 531.847038 384.779018  L 533.721902 386.961493  L 535.812224 389.062293  L 538.11488 391.058997  L 540.624304 392.929302  L 543.332505 394.651305  L 546.229123 396.203774  L 549.301508 397.566413  L 552.534833 398.720106  L 555.91223 399.647155  L 559.414958 400.331487  L 563.022581 400.758852  L 566.713173 400.916984  L 570.463533 400.79575  L 574.249412 400.387269  L 578.045751 399.685999  L 581.826921 398.68881  L 585.566973 397.395022  L 589.23988 395.806421  L 592.819779 393.927251  L 596.281214 391.764178  L 599.599366 389.32624  L 602.750277 386.624765  L 605.711061 383.673276  L 608.46011 380.487377  L 610.977278 377.084614  L 613.244054 373.484332  L 615.243726 369.707507  L 616.961516 365.776572  L 618.384704 361.71523  L 619.502738 357.548254  L 620.307321 353.301285  L 620.792476 349.000622  L 620.954595 344.673  " clip-path="url(#anim_viscous_evans_kato-p3488148a2a)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_100">
+    <path d="M 620.954595 344.673  L 620.792476 340.345378  L 620.307321 336.044715  L 619.502738 331.797746  L 618.384704 327.63077  L 616.961516 323.569428  L 615.243726 319.638493  L 613.244054 315.861668  L 610.977278 312.261386  L 608.46011 308.858623  L 605.711061 305.672724  L 602.750277 302.721235  L 599.599366 300.01976  L 596.281214 297.581822  L 592.819779 295.418749  L 589.23988 293.539579  L 585.566973 291.950978  L 581.826921 290.65719  L 578.045751 289.660001  L 574.249412 288.958731  L 570.463533 288.55025  L 566.713173 288.429016  L 563.022581 288.587148  L 559.414958 289.014513  L 555.91223 289.698845  L 552.534833 290.625894  L 549.301508 291.779587  L 546.229123 293.142226  L 543.332505 294.694695  L 540.624304 296.416698  L 538.11488 298.287003  L 535.812224 300.283707  L 533.721902 302.384507  L 531.847038 304.566982  L 530.188334 306.808868  L 528.744115 309.088338  L 527.510421 311.384274  L 526.481122 313.676518  L 525.648071 315.946117  L 525.001292 318.175537  L 524.529179 320.348852  L 524.218736 322.451905  L 524.05582 324.472432  L 524.025405 326.40015  L 524.111846 328.226806  L 524.299151 329.946191  L 524.571235 331.554111  L 524.912174 333.048323  L 525.30643 334.428444  L 525.739055 335.695821  L 526.195874 336.853387  L 526.663628 337.905496  L 527.130088 338.857744  L 527.584136 339.716791  L 528.015815 340.490185  L 528.416349 341.186188  L 528.778137 341.813624  L 529.09473 342.381741  L 529.360788 342.900095  L 529.572035 343.378452  L 529.725211 343.82672  L 529.818022 344.25489  L 529.849109 344.673  L 529.818022 345.09111  L 529.725211 345.51928  L 529.572035 345.967548  L 529.360788 346.445905  L 529.09473 346.964259  L 528.778137 347.532376  L 528.416349 348.159812  L 528.015815 348.855815  L 527.584136 349.629209  L 527.130088 350.488256  L 526.663628 351.440504  L 526.195874 352.492613  L 525.739055 353.650179  L 525.30643 354.917556  L 524.912174 356.297677  L 524.571235 357.791889  L 524.299151 359.399809  L 524.111846 361.119194  L 524.025405 362.94585  L 524.05582 364.873568  L 524.218736 366.894095  L 524.529179 368.997148  L 525.001292 371.170463  L 525.648071 373.399883  L 526.481122 375.669482  L 527.510421 377.961726  L 528.744115 380.257662  L 530.188334 382.537132  L 531.847038 384.779018  L 533.721902 386.961493  L 535.812224 389.062293  L 538.11488 391.058997  L 540.624304 392.929302  L 543.332505 394.651305  L 546.229123 396.203774  L 549.301508 397.566413  L 552.534833 398.720106  L 555.91223 399.647155  L 559.414958 400.331487  L 563.022581 400.758852  L 566.713173 400.916984  L 570.463533 400.79575  L 574.249412 400.387269  L 578.045751 399.685999  L 581.826921 398.68881  L 585.566973 397.395022  L 589.23988 395.806421  L 592.819779 393.927251  L 596.281214 391.764178  L 599.599366 389.32624  L 602.750277 386.624765  L 605.711061 383.673276  L 608.46011 380.487377  L 610.977278 377.084614  L 613.244054 373.484332  L 615.243726 369.707507  L 616.961516 365.776572  L 618.384704 361.71523  L 619.502738 357.548254  L 620.307321 353.301285  L 620.792476 349.000622  L 620.954595 344.673  " clip-path="url(#anim_viscous_evans_kato-p3488148a2a)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_101">
+    <g clip-path="url(#anim_viscous_evans_kato-p3488148a2a)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="620.954595" y="344.673" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_21">
+    <path d="M 516.198388 408.744  L 516.198388 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_22">
+    <path d="M 516.198388 408.744  L 628.781612 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_102">
+    <g clip-path="url(#anim_viscous_evans_kato-p3488148a2a)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="552.275671" y="344.673" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_103">
+    <g clip-path="url(#anim_viscous_evans_kato-p3488148a2a)">
+     <use xlink:href="#anim_viscous_evans_kato-mf98736cfbe" x="620.954595" y="344.673" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-axes_8">
+   <g id="anim_viscous_evans_kato-patch_23">
+    <path d="M 725.337257 408.744  L 860.642743 408.744  L 860.642743 280.602  L 725.337257 280.602  L 725.337257 408.744  z " fill="none" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_104">
+    <path d="M 725.337257 291.411488  L 860.642743 291.411488  " clip-path="url(#anim_viscous_evans_kato-p3973412b64)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_105">
+    <path d="M 849.833255 408.744  L 849.833255 280.602  " clip-path="url(#anim_viscous_evans_kato-p3973412b64)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_15">
+    <g id="anim_viscous_evans_kato-xtick_26">
+     <g id="anim_viscous_evans_kato-line2d_106">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="766.683345" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_69">
+      <g transform="translate(758.183345 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_27">
+     <g id="anim_viscous_evans_kato-line2d_107">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="808.2583" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_70">
+      <g transform="translate(799.7583 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-xtick_28">
+     <g id="anim_viscous_evans_kato-line2d_108">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m24af6be14a" x="849.833255" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_71">
+      <g transform="translate(844.083255 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_72">
+     <g transform="translate(768.70875 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-52" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(103.399994 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(128.399979 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(198.499969 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(223.499954 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(248.499939 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(278.299927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(324.799911 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(371.299896 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(401.999893 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(432.69989 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-matplotlib.axis_16">
+    <g id="anim_viscous_evans_kato-ytick_30">
+     <g id="anim_viscous_evans_kato-line2d_109">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="725.337257" y="374.561398" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_73">
+      <g transform="translate(702.337257 378.051242) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_31">
+     <g id="anim_viscous_evans_kato-line2d_110">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="725.337257" y="332.986443" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_74">
+      <g transform="translate(702.337257 336.476287) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-ytick_32">
+     <g id="anim_viscous_evans_kato-line2d_111">
+      <g>
+       <use xlink:href="#anim_viscous_evans_kato-m278d97f7d2" x="725.337257" y="291.411488" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_viscous_evans_kato-text_75">
+      <g transform="translate(707.837257 294.901332) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_viscous_evans_kato-text_76">
+     <g transform="translate(695.879601 369.232336) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-49" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6d" transform="translate(29.699997 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(108.699982 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-44" transform="translate(133.699966 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(203.799957 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(228.799942 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-28" transform="translate(253.799927 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(283.599915 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(330.099899 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-207b" transform="translate(376.599884 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-b3" transform="translate(407.299881 0)" />
+      <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-29" transform="translate(437.999878 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_112">
+    <path d="M 748.420536 381.695323  L 750.357896 383.748413  L 752.410496 385.685297  L 754.570853 387.499091  L 756.831041 389.183423  L 759.182737 390.732465  L 761.617249 392.140963  L 764.125563 393.404252  L 766.698382 394.518289  L 769.326171 395.479662  L 771.999199 396.285615  L 774.707587 396.934053  L 777.441355 397.423557  L 780.19047 397.75339  L 782.944895 397.923497  L 785.694639 397.934512  L 788.429804 397.787744  L 791.140641 397.485179  L 793.817593 397.029463  L 796.45135 396.423888  L 799.032894 395.672373  L 801.553548 394.779441  L 804.005021 393.750192  L 806.379456 392.590268  L 808.669468 391.305825  L 810.868184 389.903485  L 812.969282 388.390299  L 814.967024 386.7737  L 816.856282 385.061449  L 818.632568 383.261585  L 820.292049 381.382369  L 821.831568 379.432226  L 823.248648 377.419681  L 824.541502 375.353303  L 825.709027 373.241637  L 826.750798 371.093144  L 827.667051 368.91614  L 828.458663 366.71873  L 829.127126 364.508752  L 829.67451 362.293723  L 830.103421 360.080777  L 830.416959 357.876625  L 830.618661 355.687509  L 830.712445 353.519161  L 830.702548 351.376776  L 830.593461 349.264985  L 830.389858 347.187841  L 830.096527 345.148814  L 829.718298 343.150787  L 829.259972 341.196071  L 828.726251 339.286421  L 828.121672 337.42307  L 827.450542 335.606759  L 826.716885 333.837788  L 825.924385 332.116069  L 825.076345 330.441179  L 824.175655 328.812436  L 823.22476 327.228959  L 822.225651 325.689747  L 821.179854 324.193751  L 820.088439 322.739947  L 818.952036 321.327415  L 817.77086 319.955403  L 816.54475 318.623394  L 815.273211 317.331168  L 813.955472 316.078852  L 812.590545 314.866965  L 811.177289 313.696451  L 809.714487 312.568705  L 808.200913 311.485589  L 806.635411 310.449429  L 805.016965 309.463016  L 803.344777 308.529584  L 801.618331 307.652781  L 799.837459 306.836637  L 798.0024 306.085519  L 796.113853 305.404073  L 794.173017 304.797174  L 792.181633 304.269859  L 790.142005 303.827258  L 788.057024 303.474529  L 785.930177 303.216783  L 783.765543 303.059017  L 781.567793 303.006041  L 779.342167 303.062409  L 777.094454 303.232359  L 774.830962 303.519743  L 772.558477 303.927978  L 770.284225 304.45999  L 768.015817 305.118165  L 765.761205 305.904315  L 763.52862 306.819636  L 761.326516 307.864685  L 759.163508 309.039355  L 757.048313 310.342861  L 754.989688 311.773732  L 752.996366 313.329806  L 751.076993 315.008231  L 749.240077 316.80548  L 747.493919 318.717359  L 745.846566 320.739026  L 744.305753 322.865018  L 742.878854 325.089276  L 741.572836 327.405176  L 740.394215 329.805566  L 739.349014 332.282802  L 738.44273 334.828789  L 737.6803 337.435022  L 737.066072 340.092635  L 736.603779 342.792441  L 736.29652 345.524986  L 736.146745 348.280592  L 736.156236 351.049406  L 736.326102 353.821454  L 736.65677 356.586683  L 737.147987 359.335018  L 737.798817 362.056403  L 738.607644 364.740854  L 739.572186 367.378504  L 740.689501 369.959651  L 741.956 372.474802  L 743.367469 374.914716  L 744.919082 377.27045  L 746.605429 379.533396  L 748.420536 381.695323  " clip-path="url(#anim_viscous_evans_kato-p3973412b64)" fill="none" stroke-dasharray="6.25,2.5" stroke-dashoffset="0" stroke="#8e2a3f" stroke-opacity="0.21" stroke-width="1.25" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_113">
+    <path d="M 748.420536 381.695323  L 750.357896 383.748413  L 752.410496 385.685297  L 754.570853 387.499091  L 756.831041 389.183423  L 759.182737 390.732465  L 761.617249 392.140963  L 764.125563 393.404252  L 766.698382 394.518289  L 769.326171 395.479662  L 771.999199 396.285615  L 774.707587 396.934053  L 777.441355 397.423557  L 780.19047 397.75339  L 782.944895 397.923497  L 785.694639 397.934512  L 788.429804 397.787744  L 791.140641 397.485179  L 793.817593 397.029463  L 796.45135 396.423888  L 799.032894 395.672373  L 801.553548 394.779441  L 804.005021 393.750192  L 806.379456 392.590268  L 808.669468 391.305825  L 810.868184 389.903485  L 812.969282 388.390299  L 814.967024 386.7737  L 816.856282 385.061449  L 818.632568 383.261585  L 820.292049 381.382369  L 821.831568 379.432226  L 823.248648 377.419681  L 824.541502 375.353303  L 825.709027 373.241637  L 826.750798 371.093144  L 827.667051 368.91614  L 828.458663 366.71873  L 829.127126 364.508752  L 829.67451 362.293723  L 830.103421 360.080777  L 830.416959 357.876625  L 830.618661 355.687509  L 830.712445 353.519161  L 830.702548 351.376776  L 830.593461 349.264985  L 830.389858 347.187841  L 830.096527 345.148814  L 829.718298 343.150787  L 829.259972 341.196071  L 828.726251 339.286421  L 828.121672 337.42307  L 827.450542 335.606759  L 826.716885 333.837788  L 825.924385 332.116069  L 825.076345 330.441179  L 824.175655 328.812436  L 823.22476 327.228959  L 822.225651 325.689747  L 821.179854 324.193751  L 820.088439 322.739947  L 818.952036 321.327415  L 817.77086 319.955403  L 816.54475 318.623394  L 815.273211 317.331168  L 813.955472 316.078852  L 812.590545 314.866965  L 811.177289 313.696451  L 809.714487 312.568705  L 808.200913 311.485589  L 806.635411 310.449429  L 805.016965 309.463016  L 803.344777 308.529584  L 801.618331 307.652781  L 799.837459 306.836637  L 798.0024 306.085519  L 796.113853 305.404073  L 794.173017 304.797174  L 792.181633 304.269859  L 790.142005 303.827258  L 788.057024 303.474529  L 785.930177 303.216783  L 783.765543 303.059017  L 781.567793 303.006041  L 779.342167 303.062409  L 777.094454 303.232359  L 774.830962 303.519743  L 772.558477 303.927978  L 770.284225 304.45999  L 768.015817 305.118165  L 765.761205 305.904315  L 763.52862 306.819636  L 761.326516 307.864685  L 759.163508 309.039355  L 757.048313 310.342861  L 754.989688 311.773732  L 752.996366 313.329806  L 751.076993 315.008231  L 749.240077 316.80548  L 747.493919 318.717359  L 745.846566 320.739026  L 744.305753 322.865018  L 742.878854 325.089276  L 741.572836 327.405176  L 740.394215 329.805566  L 739.349014 332.282802  L 738.44273 334.828789  L 737.6803 337.435022  L 737.066072 340.092635  L 736.603779 342.792441  L 736.29652 345.524986  L 736.146745 348.280592  L 736.156236 351.049406  L 736.326102 353.821454  L 736.65677 356.586683  L 737.147987 359.335018  L 737.798817 362.056403  L 738.607644 364.740854  L 739.572186 367.378504  L 740.689501 369.959651  L 741.956 372.474802  L 743.367469 374.914716  L 744.919082 377.27045  L 746.605429 379.533396  L 748.420536 381.695323  " clip-path="url(#anim_viscous_evans_kato-p3973412b64)" fill="none" stroke-dasharray="9,3.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.8" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_114">
+    <g clip-path="url(#anim_viscous_evans_kato-p3973412b64)">
+     <use xlink:href="#anim_viscous_evans_kato-mf42e0c39d8" x="748.420536" y="381.695323" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-patch_24">
+    <path d="M 725.337257 408.744  L 725.337257 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-patch_25">
+    <path d="M 725.337257 408.744  L 860.642743 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_115">
+    <g clip-path="url(#anim_viscous_evans_kato-p3973412b64)">
+     <use xlink:href="#anim_viscous_evans_kato-m7fb442bd4b" x="849.833255" y="291.411488" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="1.8" />
+    </g>
+   </g>
+   <g id="anim_viscous_evans_kato-line2d_116">
+    <g clip-path="url(#anim_viscous_evans_kato-p3973412b64)">
+     <use xlink:href="#anim_viscous_evans_kato-m2cf8fa9b89" x="748.420536" y="381.695323" fill="#8e2a3f" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-line2d_117">
+   <path d="M 441.54 445.032  L 441.54 5.04  " fill="none" stroke="#9c86c8" stroke-opacity="0.6" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g id="anim_viscous_evans_kato-line2d_118">
+   <path d="M 5.04 225.036  L 878.04 225.036  " fill="none" stroke="#9c86c8" stroke-opacity="0.6" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g id="anim_viscous_evans_kato-text_77">
+   <g transform="translate(64.546523 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineOB-42" d="M 1549 3597  C 1549 3782 1581 3872 1997 3872  C 2291 3872 2650 3757 2650 3130  C 2650 2618 2362 2406 1907 2406  L 1549 2406  L 1549 3597  z M 1549 2138  L 2003 2138  C 2662 2138 2950 1747 2950 1197  C 2950 813 2816 256 1971 256  C 1587 256 1549 352 1549 538  L 1549 2138  z M 1107 4128  C 851 4128 122 4141 122 4141  C 58 4102 58 3962 122 3923  C 474 3904 653 3878 653 3347  L 653 781  C 653 250 474 224 122 205  C 58 166 58 26 122 -13  C 122 -13 851 0 1107 0  C 1363 0 1773 -13 2157 -13  C 3469 -13 3891 538 3891 1190  C 3891 1754 3610 2118 2931 2298  L 2931 2310  C 3277 2464 3546 2816 3546 3142  C 3546 3584 3302 4141 2016 4141  C 1696 4141 1306 4128 1107 4128  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-6f" d="M 1664 2573  C 2099 2573 2394 2054 2394 1178  C 2394 403 2093 205 1862 205  C 1338 205 1133 992 1133 1466  C 1133 2054 1235 2573 1664 2573  z M 237 1325  C 237 486 896 -64 1760 -64  C 2208 -64 2586 64 2854 301  C 3174 589 3290 1024 3290 1382  C 3290 2214 2714 2842 1766 2842  C 1235 2842 838 2656 582 2368  C 339 2086 237 1702 237 1325  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-75" d="M 3264 851  L 3264 1958  C 3264 2496 3277 2419 3277 2573  C 3277 2682 3251 2752 3213 2790  C 3098 2784 2970 2778 2848 2778  C 2669 2778 2253 2784 2003 2790  C 1965 2752 1965 2611 2003 2573  C 2330 2541 2432 2496 2432 1958  L 2432 768  C 2432 710 2432 646 2432 582  C 2176 416 1958 410 1850 410  C 1594 410 1402 435 1402 890  L 1402 1958  C 1402 2496 1414 2419 1414 2573  C 1414 2682 1389 2752 1350 2790  C 1235 2784 1101 2778 986 2778  C 653 2778 416 2784 141 2790  C 102 2752 102 2611 141 2573  C 435 2560 570 2496 570 1958  L 570 960  C 570 275 838 -64 1389 -64  C 1619 -64 2086 115 2451 326  C 2464 160 2483 45 2483 45  C 2483 -32 2541 -64 2630 -64  C 2867 0 3251 90 3693 147  C 3706 186 3693 314 3680 352  C 3328 384 3264 486 3264 851  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-73" d="M 307 934  C 333 614 358 314 416 77  C 531 32 941 -64 1306 -64  C 1798 -64 2413 198 2413 762  C 2413 973 2355 1152 2214 1312  C 2029 1517 1766 1677 1472 1805  C 1216 1914 1126 2112 1126 2304  C 1126 2451 1248 2573 1434 2573  C 1658 2573 1875 2368 2035 1978  C 2150 1958 2221 1965 2285 2010  C 2285 2240 2259 2483 2202 2688  C 1997 2778 1837 2842 1485 2842  C 1146 2842 819 2714 621 2509  C 474 2355 403 2182 403 2010  C 403 1818 474 1664 602 1530  C 800 1312 1146 1082 1344 998  C 1600 883 1670 653 1670 499  C 1670 288 1466 186 1293 186  C 998 186 698 474 563 947  C 461 966 410 960 307 934  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-69" d="M 1485 781  L 1485 2054  C 1485 2374 1510 2733 1510 2733  C 1510 2803 1453 2842 1363 2842  C 1178 2771 666 2720 224 2662  C 211 2624 224 2496 237 2458  C 582 2419 653 2374 653 2010  L 653 781  C 653 250 582 237 192 205  C 154 166 154 26 192 -13  C 461 -6 723 0 1069 0  C 1408 0 1670 -6 1946 -13  C 1984 26 1984 166 1946 205  C 1555 230 1485 250 1485 781  z M 621 3814  C 621 3603 774 3392 1030 3392  C 1318 3392 1485 3622 1485 3789  C 1485 3981 1338 4211 1069 4211  C 768 4211 621 4006 621 3814  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-6e" d="M 1459 781  L 1459 2054  L 1459 2067  C 1709 2240 1971 2368 2086 2368  C 2342 2368 2534 2253 2534 1888  L 2534 819  C 2534 282 2432 224 2170 205  C 2131 166 2131 26 2170 -13  C 2438 -6 2643 0 2950 0  C 3302 0 3584 -6 3859 -13  C 3898 26 3898 166 3859 205  C 3469 224 3366 282 3366 819  L 3366 1818  C 3366 2522 3066 2842 2515 2842  C 2253 2842 1798 2554 1446 2317  C 1434 2541 1408 2733 1408 2733  C 1402 2810 1350 2842 1261 2842  C 1024 2778 640 2688 198 2630  C 186 2592 198 2464 211 2426  C 557 2387 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1331 0 1517 -6 1792 -13  C 1830 26 1830 166 1792 205  C 1523 230 1459 250 1459 781  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-65" d="M 1133 1760  C 1139 1984 1171 2221 1261 2355  C 1357 2502 1530 2573 1606 2573  C 1779 2573 2016 2406 2016 1894  C 2016 1856 2016 1773 2003 1760  L 1133 1760  z M 2758 826  C 2496 557 2150 486 1907 486  C 1408 486 1101 774 1101 1402  C 1101 1446 1107 1472 1107 1504  L 2643 1504  C 2797 1504 2829 1613 2829 1702  C 2829 2246 2618 2842 1677 2842  C 1005 2842 237 2246 237 1267  C 237 890 371 499 646 256  C 883 32 1197 -64 1658 -64  C 2099 -64 2534 160 2854 627  C 2854 710 2822 826 2758 826  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-71" d="M 3091 -704  L 3091 2054  C 3091 2374 3117 2733 3117 2733  C 3117 2803 3059 2842 2970 2842  C 2880 2842 2650 2733 2502 2605  C 2368 2707 2144 2842 1843 2842  C 992 2842 230 2182 230 1331  C 230 947 339 461 742 179  C 966 13 1184 -64 1542 -64  C 1715 -64 2118 128 2227 179  L 2259 179  L 2259 -704  C 2259 -1235 2189 -1248 1798 -1280  C 1760 -1318 1760 -1459 1798 -1498  C 2067 -1491 2336 -1485 2675 -1485  C 3014 -1485 3277 -1491 3552 -1498  C 3590 -1459 3590 -1318 3552 -1280  C 3162 -1254 3091 -1235 3091 -704  z M 2259 454  C 2138 358 1920 294 1843 294  C 1523 294 1126 525 1126 1466  C 1126 2106 1408 2573 1824 2573  C 1971 2573 2118 2509 2259 2336  L 2259 454  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-20" transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-3d" d="M 3155 1267  L 378 1267  L 378 909  L 3155 909  L 3155 1267  z M 3155 2067  L 378 2067  L 378 1702  L 3155 1702  L 3155 2067  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-30" d="M 1664 3635  C 1907 3635 2189 3219 2189 2093  C 2189 550 1894 205 1638 205  C 1107 205 1107 1293 1107 1837  C 1107 3392 1408 3635 1664 3635  z M 1632 -64  C 2266 -64 3098 442 3098 1965  C 3098 3469 2304 3904 1664 3904  C 838 3904 192 3187 192 1907  C 192 858 698 -64 1632 -64  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-2e" d="M 314 371  C 314 128 518 -64 774 -64  C 1030 -64 1248 141 1248 384  C 1248 634 1043 826 787 826  C 531 826 314 621 314 371  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineOB-34" d="M 1670 3206  L 1670 1338  L 493 1338  C 813 1869 1331 2746 1670 3206  z M 3091 1338  L 2464 1338  L 2464 3904  L 1888 3904  C 1395 3322 710 2214 186 1427  C 166 1402 141 1363 141 1344  C 141 1318 192 1267 230 1197  L 326 1082  C 358 1050 384 1037 538 1037  L 1670 1037  L 1670 781  C 1670 250 1427 224 1075 205  C 1011 166 1011 26 1075 -13  C 1075 -13 1818 0 2074 0  C 2330 0 2534 -6 3059 -13  C 3123 26 3123 166 3059 205  C 2707 224 2464 250 2464 781  L 2464 1037  L 3002 1037  C 3091 1037 3187 1158 3187 1235  C 3187 1299 3162 1338 3091 1338  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-34" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_78">
+   <g transform="translate(85.744984 37.714647) scale(0.118 -0.118)" fill="#17365d">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+     <path id="anim_viscous_evans_kato-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-32" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_79">
+   <g transform="translate(285.046523 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineOB-36" d="M 1094 1850  C 1338 1997 1453 2016 1568 2016  C 1939 2016 2195 1568 2195 1190  C 2195 499 1990 186 1760 186  C 1440 186 1088 435 1088 1549  C 1088 1619 1088 1779 1094 1850  z M 2880 3642  C 2899 3718 2886 3840 2842 3904  C 1939 3872 1459 3699 973 3283  C 480 2861 282 2189 282 1574  C 282 205 1037 -64 1683 -64  C 2682 -64 3053 736 3053 1306  C 3053 1619 2829 2310 1786 2336  C 1632 2317 1357 2234 1126 2112  C 1178 2573 1389 3008 1696 3258  C 2074 3565 2515 3622 2880 3642  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-36" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_80">
+   <g transform="translate(306.244984 37.714647) scale(0.118 -0.118)" fill="#8e2a3f">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-36" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_81">
+   <g transform="translate(514.546523 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-34" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_82">
+   <g transform="translate(535.744984 37.714647) scale(0.118 -0.118)" fill="#17365d">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-34" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-34" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_83">
+   <g transform="translate(735.046523 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-36" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_84">
+   <g transform="translate(756.244984 37.714647) scale(0.118 -0.118)" fill="#8e2a3f">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-38" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_85">
+   <g transform="translate(64.546523 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-34" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_86">
+   <g transform="translate(85.744984 264.514647) scale(0.118 -0.118)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-36" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_87">
+   <g transform="translate(285.046523 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-36" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_88">
+   <g transform="translate(302.999984 264.514647) scale(0.118 -0.118)" fill="#8e2a3f">
+    <defs>
+     <path id="anim_viscous_evans_kato-LinLibertineO-39" d="M 2144 1869  C 1939 1728 1728 1722 1619 1722  C 992 1722 851 2336 851 2656  C 851 3360 1120 3680 1434 3680  C 1837 3680 2202 3462 2202 2368  C 2202 2221 2182 2048 2144 1869  z M 2086 1632  C 1914 1050 1510 403 659 90  C 659 13 685 -45 736 -77  C 1382 115 1779 384 2138 800  C 2534 1261 2733 1843 2733 2349  C 2733 3648 1997 3904 1504 3904  C 666 3904 320 3091 320 2541  C 320 1990 614 1498 1485 1498  C 1651 1498 1894 1549 2086 1632  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2212" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(516.299866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(562.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(584.799835 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-39" transform="translate(631.29982 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_89">
+   <g transform="translate(514.546523 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-34" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_90">
+   <g transform="translate(535.744984 264.514647) scale(0.118 -0.118)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-31" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_91">
+   <g transform="translate(735.046523 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-42" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6f" transform="translate(65.399994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-75" transform="translate(120.499985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(180.299973 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(222.999969 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-69" transform="translate(265.699966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-6e" transform="translate(297.899963 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-65" transform="translate(359.499954 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(408.399948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-71" transform="translate(451.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(508.399933 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(533.399918 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(558.399902 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-73" transform="translate(583.399887 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(626.099884 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-3d" transform="translate(651.099869 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-20" transform="translate(706.19986 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-30" transform="translate(731.199844 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-2e" transform="translate(782.599838 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineOB-36" transform="translate(806.999832 0)" />
+   </g>
+  </g>
+  <g id="anim_viscous_evans_kato-text_92">
+   <g transform="translate(756.244984 264.514647) scale(0.118 -0.118)" fill="#8e2a3f">
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-4e" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-65" transform="translate(69.899994 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(114.599991 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(146.199982 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-74" transform="translate(171.199966 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-75" transform="translate(202.799957 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-72" transform="translate(255.899948 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-6e" transform="translate(293.099945 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-73" transform="translate(347.299942 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(386.299927 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(411.299911 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-20" transform="translate(436.299896 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(461.299881 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-2e" transform="translate(507.799866 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(529.79985 0)" />
+    <use xlink:href="#anim_viscous_evans_kato-LinLibertineO-30" transform="translate(576.299835 0)" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="anim_viscous_evans_kato-p2a2a874970">
+   <rect x="66.198388" y="53.802" width="112.583223" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-p67f8c2817e">
+   <rect x="275.337257" y="53.802" width="135.305486" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-p03b4cf411a">
+   <rect x="516.198388" y="53.802" width="112.583223" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-p98aaa5c605">
+   <rect x="725.337257" y="53.802" width="135.305486" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-pc3c7904593">
+   <rect x="66.198388" y="280.602" width="112.583223" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-p97d55c6232">
+   <rect x="275.337257" y="280.602" width="135.305486" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-p3488148a2a">
+   <rect x="516.198388" y="280.602" width="112.583223" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_viscous_evans_kato-p3973412b64">
+   <rect x="725.337257" y="280.602" width="135.305486" height="128.142" />
+  </clipPath>
+ </defs>
+</svg>

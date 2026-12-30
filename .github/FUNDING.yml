@@ -1,0 +1,11 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+# Shared GitHub voluntary funding configuration (.github/FUNDING.yml).
+# Place this file in the GitHub organization's `.github` repository once live
+# voluntary support links (modeled on LibrePrints.org) are configured.
+# GitHub permits up to four custom URLs in the `custom` list alongside github/liberapay/ko_fi.
+
+# github: dutykh
+# ko_fi: ...
+# liberapay: ...
+custom:
+  - "https://waterwavelab.org/"

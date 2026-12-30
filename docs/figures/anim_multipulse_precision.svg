@@ -1,0 +1,1780 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 883.08 450.072" role="img" aria-label="The reaction–diffusion determinant changes sign three times. A separate spatial scan traces the stationary three-pulse Kawahara wave." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="anim_multipulse_precision-figure_1">
+  <g id="anim_multipulse_precision-patch_1">
+   <path d="M 0 450.072  L 883.08 450.072  L 883.08 0  L 0 0  L 0 450.072  z " fill="none" />
+  </g>
+  <g id="anim_multipulse_precision-axes_1">
+   <g id="anim_multipulse_precision-patch_2">
+    <path d="M 41.49 181.944  L 203.49 181.944  L 203.49 53.802  L 41.49 53.802  L 41.49 181.944  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_1">
+    <path d="M 41.49 101.262  L 203.49 101.262  " clip-path="url(#anim_multipulse_precision-pdec8d015eb)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_1">
+    <g id="anim_multipulse_precision-xtick_1">
+     <g id="anim_multipulse_precision-line2d_2">
+      <defs>
+       <path id="anim_multipulse_precision-m24af6be14a" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="59.829623" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_1">
+      <g transform="translate(51.329623 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_multipulse_precision-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="anim_multipulse_precision-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="anim_multipulse_precision-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="anim_multipulse_precision-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_2">
+     <g id="anim_multipulse_precision-line2d_3">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="105.678679" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_2">
+      <g transform="translate(99.928679 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_multipulse_precision-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_3">
+     <g id="anim_multipulse_precision-line2d_4">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="182.093774" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_3">
+      <g transform="translate(176.343774 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_multipulse_precision-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_4">
+     <g transform="translate(98.623008 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_multipulse_precision-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-20" transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-43" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(64.599991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-75" transform="translate(114.999985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(168.099976 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(219.999969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(246.399963 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(273.499954 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-67" transform="translate(327.699951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(377.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(402.699921 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_2">
+    <g id="anim_multipulse_precision-ytick_1">
+     <g id="anim_multipulse_precision-line2d_5">
+      <defs>
+       <path id="anim_multipulse_precision-m278d97f7d2" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="172.452" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_5">
+      <g transform="translate(25.29 175.941844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <defs>
+        <path id="anim_multipulse_precision-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_2">
+     <g id="anim_multipulse_precision-line2d_6">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="148.722" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_6">
+      <g transform="translate(25.29 152.211844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_3">
+     <g id="anim_multipulse_precision-line2d_7">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="124.992" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_7">
+      <g transform="translate(25.29 128.481844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_4">
+     <g id="anim_multipulse_precision-line2d_8">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="101.262" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_8">
+      <g transform="translate(30.79 104.751844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_5">
+     <g id="anim_multipulse_precision-line2d_9">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="77.532" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_9">
+      <g transform="translate(30.79 81.021844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_6">
+     <g id="anim_multipulse_precision-line2d_10">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="53.802" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_10">
+      <g transform="translate(30.79 57.291844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_11">
+     <g transform="translate(18.832344 121.007414) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_multipulse_precision-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-54" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_11">
+    <path d="M 47.603208 96.214847  L 49.131509 96.055392  L 50.659811 96.305702  L 52.188113 96.824716  L 53.716415 97.528905  L 55.244717 98.361736  L 56.773019 99.281777  L 58.301321 100.257053  L 59.829623 101.262  L 61.357925 102.27567  L 62.886226 103.280592  L 64.414528 104.26201  L 65.94283 105.207356  L 67.471132 106.105866  L 68.999434 106.948295  L 70.527736 107.7267  L 72.056038 108.43427  L 73.58434 109.06519  L 75.112642 109.614534  L 76.640943 110.078176  L 78.169245 110.452713  L 79.697547 110.735407  L 81.225849 110.924128  L 82.754151 111.01731  L 84.282453 111.013914  L 85.810755 110.913391  L 87.339057 110.715653  L 88.867358 110.421048  L 90.39566 110.030334  L 91.923962 109.544661  L 93.452264 108.965549  L 94.980566 108.294875  L 96.508868 107.534854  L 98.03717 106.688027  L 99.565472 105.757247  L 101.093774 104.74567  L 102.622075 103.65674  L 104.150377 102.494184  L 105.678679 101.262  L 107.206981 99.964448  L 108.735283 98.606043  L 110.263585 97.191549  L 111.791887 95.725972  L 113.320189 94.21455  L 114.848491 92.66275  L 116.376792 91.076265  L 117.905094 89.461003  L 119.433396 87.823084  L 120.961698 86.168839  L 122.49 84.5048  L 124.018302 82.837699  L 125.546604 81.174464  L 127.074906 79.522212  L 128.603208 77.888251  L 130.131509 76.280072  L 131.659811 74.705346  L 133.188113 73.171923  L 134.716415 71.687828  L 136.244717 70.261258  L 137.773019 68.900578  L 139.301321 67.614321  L 140.829623 66.411184  L 142.357925 65.300024  L 143.886226 64.289859  L 145.414528 63.389864  L 146.94283 62.609368  L 148.471132 61.957853  L 149.999434 61.444952  L 151.527736 61.080446  L 153.056038 60.874263  L 154.58434 60.836478  L 156.112642 60.977308  L 157.640943 61.307109  L 159.169245 61.836383  L 160.697547 62.575764  L 162.225849 63.536027  L 163.754151 64.72808  L 165.282453 66.162968  L 166.810755 67.851865  L 168.339057 69.806077  L 169.867358 72.037041  L 171.39566 74.556322  L 172.923962 77.375611  L 174.452264 80.506727  L 175.980566 83.961612  L 177.508868 87.752332  L 179.03717 91.891077  L 180.565472 96.390156  L 182.093774 101.262  L 183.622075 106.519159  L 185.150377 112.174301  L 186.678679 118.24021  L 188.206981 124.729789  L 189.735283 131.656054  L 191.263585 139.032137  L 192.791887 146.871281  L 194.320189 155.186845  L 195.848491 163.992296  L 197.376792 173.301215  " clip-path="url(#anim_multipulse_precision-pdec8d015eb)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_12">
+    <path d="M 47.603208 96.214847  L 49.131509 96.055392  L 50.659811 96.305702  L 52.188113 96.824716  " clip-path="url(#anim_multipulse_precision-pdec8d015eb)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_13">
+    <defs>
+     <path id="anim_multipulse_precision-m75ef6e52f7" d="M -2.3 2.3  L 2.3 2.3  L 2.3 -2.3  L -2.3 -2.3  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#anim_multipulse_precision-pdec8d015eb)">
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="59.829623" y="101.262" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="105.678679" y="101.262" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="182.093774" y="101.262" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-patch_3">
+    <path d="M 41.49 181.944  L 41.49 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_4">
+    <path d="M 41.49 181.944  L 203.49 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_14">
+    <defs>
+     <path id="anim_multipulse_precision-mf98736cfbe" d="M 0 3.8  C 1.007772 3.8 1.974404 3.399608 2.687006 2.687006  C 3.399608 1.974404 3.8 1.007772 3.8 0  C 3.8 -1.007772 3.399608 -1.974404 2.687006 -2.687006  C 1.974404 -3.399608 1.007772 -3.8 0 -3.8  C -1.007772 -3.8 -1.974404 -3.399608 -2.687006 -2.687006  C -3.399608 -1.974404 -3.8 -1.007772 -3.8 0  C -3.8 1.007772 -3.399608 1.974404 -2.687006 2.687006  C -1.974404 3.399608 -1.007772 3.8 0 3.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anim_multipulse_precision-pdec8d015eb)">
+     <use xlink:href="#anim_multipulse_precision-mf98736cfbe" x="52.188113" y="96.824716" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_2">
+   <g id="anim_multipulse_precision-patch_5">
+    <path d="M 261.99 181.944  L 423.99 181.944  L 423.99 53.802  L 261.99 53.802  L 261.99 181.944  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_15">
+    <path d="M 261.99 142.7895  L 423.99 142.7895  " clip-path="url(#anim_multipulse_precision-p3aa1b19d72)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_3">
+    <g id="anim_multipulse_precision-xtick_4">
+     <g id="anim_multipulse_precision-line2d_16">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="269.353636" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_12">
+      <g transform="translate(261.953636 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_5">
+     <g id="anim_multipulse_precision-line2d_17">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="342.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_13">
+      <g transform="translate(340.64 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_6">
+     <g id="anim_multipulse_precision-line2d_18">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="416.626364" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_14">
+      <g transform="translate(411.976364 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_15">
+     <g transform="translate(321.575742 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_multipulse_precision-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(358.899918 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_4">
+    <g id="anim_multipulse_precision-ytick_7">
+     <g id="anim_multipulse_precision-line2d_19">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="178.3845" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_16">
+      <g transform="translate(238.99 181.874344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_8">
+     <g id="anim_multipulse_precision-line2d_20">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="142.7895" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_17">
+      <g transform="translate(244.49 146.279344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_9">
+     <g id="anim_multipulse_precision-line2d_21">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="107.1945" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_18">
+      <g transform="translate(244.49 110.684344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_10">
+     <g id="anim_multipulse_precision-line2d_22">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="71.5995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_19">
+      <g transform="translate(244.49 75.089344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_20">
+     <g transform="translate(232.532344 132.095578) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="anim_multipulse_precision-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="anim_multipulse_precision-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(91.299988 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-66" transform="translate(141.699982 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(172.699966 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(199.799957 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(226.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_23">
+    <path d="M 239.899091 142.784399  L 252.049091 142.801007  L 261.253636 142.924419  L 264.935455 142.709369  L 271.562727 142.246307  L 273.771818 142.36079  L 275.980909 142.721199  L 278.558182 143.410268  L 281.871818 144.33123  L 283.344545 144.538872  L 284.817273 144.493017  L 285.921818 144.245413  L 287.026364 143.791739  L 288.130909 143.127883  L 289.603636 141.94692  L 291.812727 139.781749  L 293.653636 138.053589  L 294.758182 137.287154  L 295.494545 136.967198  L 296.230909 136.842744  L 296.967273 136.946986  L 297.703636 137.308091  L 298.44 137.947369  L 299.176364 138.877517  L 299.912727 140.100977  L 301.017273 142.462363  L 302.121818 145.373057  L 303.962727 150.980673  L 305.803636 156.453556  L 306.908182 158.981359  L 307.644545 160.090609  L 308.012727 160.422824  L 308.380909 160.584764  L 308.749091 160.560326  L 309.117273 160.333984  L 309.485455 159.89102  L 309.853636 159.217785  L 310.59 157.132874  L 311.326364 154.001956  L 312.062727 149.783086  L 312.799091 144.478885  L 313.903636 134.624662  L 315.376364 118.703067  L 318.321818 85.159742  L 319.426364 75.398136  L 320.162727 70.574269  L 320.899091 67.328926  L 321.267273 66.331308  L 321.635455 65.754954  L 322.003636 65.594735  L 322.371818 65.838662  L 322.74 66.468051  L 323.108182 67.457829  L 323.844545 70.389118  L 324.949091 76.554258  L 327.526364 92.37897  L 328.262727 95.558532  L 328.999091 97.601889  L 329.367273 98.144069  L 329.735455 98.35078  L 330.103636 98.218485  L 330.471818 97.750394  L 330.84 96.956409  L 331.576364 94.462763  L 332.312727 90.941863  L 333.417273 84.387949  L 335.258182 73.230474  L 335.994545 69.858938  L 336.730909 67.656577  L 337.099091 67.08319  L 337.467273 66.898359  L 337.835455 67.12185  L 338.203636 67.766819  L 338.571818 68.839642  L 339.308182 72.260439  L 340.044545 77.302314  L 340.780909 83.787885  L 341.885455 95.649308  L 344.094545 122.997674  L 345.567273 140.358953  L 346.671818 151.411378  L 347.776364 160.136204  L 348.512727 164.492607  L 349.249091 167.620319  L 349.985455 169.500571  L 350.353636 169.973119  L 350.721818 170.136261  L 351.09 169.992878  L 351.458182 169.546671  L 351.826364 168.802131  L 352.562727 166.440069  L 353.299091 162.959781  L 354.035455 158.431384  L 355.14 149.881599  L 356.612727 135.908331  L 360.294545 98.58079  L 361.399091 90.383698  L 362.135455 86.486803  L 362.871818 84.047516  L 363.24 83.408366  L 363.608182 83.164927  L 363.976364 83.317591  L 364.344545 83.861787  L 364.712727 84.78806  L 365.449091 87.725762  L 366.185455 91.966404  L 367.29 100.272636  L 368.762727 113.538872  L 370.971818 133.587723  L 372.076364 141.993663  L 373.180909 148.664597  L 373.917273 152.042664  L 374.653636 154.554195  L 375.39 156.230058  L 376.126364 157.129448  L 376.494545 157.312448  L 376.862727 157.33275  L 377.230909 157.202595  L 377.967273 156.542253  L 378.703636 155.436506  L 379.808182 153.173176  L 381.649091 148.606121  L 383.49 144.150754  L 384.594545 141.91696  L 385.699091 140.159053  L 386.803636 138.929236  L 387.54 138.405202  L 388.276364 138.106862  L 389.012727 138.016797  L 389.749091 138.112071  L 390.853636 138.542796  L 391.958182 139.229116  L 394.167273 140.964502  L 396.376364 142.61332  L 397.849091 143.434317  L 399.321818 143.961355  L 400.794545 144.194998  L 402.267273 144.176191  L 404.108182 143.898501  L 411.471818 142.445547  L 414.049091 142.353462  L 417.362727 142.508974  L 424.358182 142.906002  L 429.144545 142.887136  L 440.558182 142.754413  L 446.080909 142.789487  L 446.080909 142.789487  " clip-path="url(#anim_multipulse_precision-p3aa1b19d72)" fill="none" stroke="#007f86" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_24">
+    <path d="M 239.899091 142.784399  L 240.267273 142.781589  L 240.635455 142.778655  L 241.003636 142.775618  L 241.371818 142.772502  L 241.74 142.769334  L 242.108182 142.766142  L 242.476364 142.762959  L 242.844545 142.759817  L 243.212727 142.756752  L 243.580909 142.753801  L 243.949091 142.751004  L 244.317273 142.748401  L 244.685455 142.746032  L 245.053636 142.74394  L 245.421818 142.742166  L 245.79 142.740752  L 246.158182 142.739739  L 246.526364 142.739166  L 246.894545 142.739073  L 247.262727 142.739496  L 247.630909 142.740466  L 247.999091 142.742015  L 248.367273 142.74417  L 248.735455 142.746951  L 249.103636 142.750376  L 249.471818 142.754457  L 249.84 142.759199  L 250.208182 142.764603  L 250.576364 142.77066  L 250.944545 142.777355  L 251.312727 142.784667  L 251.680909 142.792564  L 252.049091 142.801007  L 252.417273 142.80995  L 252.785455 142.819336  L 253.153636 142.829101  L 253.521818 142.83917  L 253.89 142.849463  L 254.258182 142.859889  L 254.626364 142.87035  L 254.994545 142.88074  L 255.362727 142.890946  L 255.730909 142.90085  L 256.099091 142.910326  L 256.467273 142.919245  L 256.835455 142.927474  L 257.203636 142.934877  L 257.571818 142.941316  L 257.94 142.946655  L 258.308182 142.950757  L 258.676364 142.95349  L 259.044545 142.954723  L 259.412727 142.954335  L 259.780909 142.952211  L 260.149091 142.948244  L 260.517273 142.942342  L 260.885455 142.934422  L 261.253636 142.924419  L 261.621818 142.912285  L 261.99 142.897987  L 262.358182 142.881515  L 262.726364 142.862881  L 263.094545 142.842119  L 263.462727 142.819287  L 263.830909 142.794471  L 264.199091 142.767782  L 264.567273 142.739359  L 264.935455 142.709369  L 265.303636 142.678008  L 265.671818 142.645501  L 266.04 142.6121  L 266.408182 142.578085  L 266.776364 142.543763  L 267.144545 142.509469  L 267.512727 142.475558  L 267.880909 142.442409  L 268.249091 142.410422  L 268.617273 142.380013  L 268.985455 142.351611  L 269.353636 142.325657  L 269.721818 142.302598  L 270.09 142.282884  L 270.458182 142.266963  L 270.826364 142.255276  L 271.194545 142.248253  L 271.562727 142.246307  L 271.930909 142.249827  L 272.299091 142.259176  L 272.667273 142.274682  L 273.035455 142.296633  L 273.403636 142.325272  L 273.771818 142.36079  L 274.14 142.403321  " clip-path="url(#anim_multipulse_precision-p3aa1b19d72)" fill="none" stroke="#007f86" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_6">
+    <path d="M 261.99 181.944  L 261.99 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_7">
+    <path d="M 261.99 181.944  L 423.99 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_25">
+    <defs>
+     <path id="anim_multipulse_precision-m09ffad83bf" d="M 0 3.8  C 1.007772 3.8 1.974404 3.399608 2.687006 2.687006  C 3.399608 1.974404 3.8 1.007772 3.8 0  C 3.8 -1.007772 3.399608 -1.974404 2.687006 -2.687006  C 1.974404 -3.399608 1.007772 -3.8 0 -3.8  C -1.007772 -3.8 -1.974404 -3.399608 -2.687006 -2.687006  C -3.399608 -1.974404 -3.8 -1.007772 -3.8 0  C -3.8 1.007772 -3.399608 1.974404 -2.687006 2.687006  C -1.974404 3.399608 -1.007772 3.8 0 3.8  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anim_multipulse_precision-p3aa1b19d72)">
+     <use xlink:href="#anim_multipulse_precision-m09ffad83bf" x="274.14" y="142.403321" fill="#007f86" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_3">
+   <g id="anim_multipulse_precision-patch_8">
+    <path d="M 491.49 181.944  L 653.49 181.944  L 653.49 53.802  L 491.49 53.802  L 491.49 181.944  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_26">
+    <path d="M 491.49 101.262  L 653.49 101.262  " clip-path="url(#anim_multipulse_precision-p37a81a30a0)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_5">
+    <g id="anim_multipulse_precision-xtick_7">
+     <g id="anim_multipulse_precision-line2d_27">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="509.829623" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_21">
+      <g transform="translate(501.329623 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_8">
+     <g id="anim_multipulse_precision-line2d_28">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="555.678679" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_22">
+      <g transform="translate(549.928679 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_9">
+     <g id="anim_multipulse_precision-line2d_29">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="632.093774" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_23">
+      <g transform="translate(626.343774 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_24">
+     <g transform="translate(548.623008 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-43" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(64.599991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-75" transform="translate(114.999985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(168.099976 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(219.999969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(246.399963 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(273.499954 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-67" transform="translate(327.699951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(377.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(402.699921 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_6">
+    <g id="anim_multipulse_precision-ytick_11">
+     <g id="anim_multipulse_precision-line2d_30">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="172.452" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_25">
+      <g transform="translate(475.29 175.941844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_12">
+     <g id="anim_multipulse_precision-line2d_31">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="148.722" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_26">
+      <g transform="translate(475.29 152.211844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_13">
+     <g id="anim_multipulse_precision-line2d_32">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="124.992" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_27">
+      <g transform="translate(475.29 128.481844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_14">
+     <g id="anim_multipulse_precision-line2d_33">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="101.262" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_28">
+      <g transform="translate(480.79 104.751844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_15">
+     <g id="anim_multipulse_precision-line2d_34">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="77.532" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_29">
+      <g transform="translate(480.79 81.021844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_16">
+     <g id="anim_multipulse_precision-line2d_35">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="53.802" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_30">
+      <g transform="translate(480.79 57.291844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_31">
+     <g transform="translate(468.832344 121.007414) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-54" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_36">
+    <path d="M 497.603208 96.214847  L 499.131509 96.055392  L 500.659811 96.305702  L 502.188113 96.824716  L 503.716415 97.528905  L 505.244717 98.361736  L 506.773019 99.281777  L 508.301321 100.257053  L 509.829623 101.262  L 511.357925 102.27567  L 512.886226 103.280592  L 514.414528 104.26201  L 515.94283 105.207356  L 517.471132 106.105866  L 518.999434 106.948295  L 520.527736 107.7267  L 522.056038 108.43427  L 523.58434 109.06519  L 525.112642 109.614534  L 526.640943 110.078176  L 528.169245 110.452713  L 529.697547 110.735407  L 531.225849 110.924128  L 532.754151 111.01731  L 534.282453 111.013914  L 535.810755 110.913391  L 537.339057 110.715653  L 538.867358 110.421048  L 540.39566 110.030334  L 541.923962 109.544661  L 543.452264 108.965549  L 544.980566 108.294875  L 546.508868 107.534854  L 548.03717 106.688027  L 549.565472 105.757247  L 551.093774 104.74567  L 552.622075 103.65674  L 554.150377 102.494184  L 555.678679 101.262  L 557.206981 99.964448  L 558.735283 98.606043  L 560.263585 97.191549  L 561.791887 95.725972  L 563.320189 94.21455  L 564.848491 92.66275  L 566.376792 91.076265  L 567.905094 89.461003  L 569.433396 87.823084  L 570.961698 86.168839  L 572.49 84.5048  L 574.018302 82.837699  L 575.546604 81.174464  L 577.074906 79.522212  L 578.603208 77.888251  L 580.131509 76.280072  L 581.659811 74.705346  L 583.188113 73.171923  L 584.716415 71.687828  L 586.244717 70.261258  L 587.773019 68.900578  L 589.301321 67.614321  L 590.829623 66.411184  L 592.357925 65.300024  L 593.886226 64.289859  L 595.414528 63.389864  L 596.94283 62.609368  L 598.471132 61.957853  L 599.999434 61.444952  L 601.527736 61.080446  L 603.056038 60.874263  L 604.58434 60.836478  L 606.112642 60.977308  L 607.640943 61.307109  L 609.169245 61.836383  L 610.697547 62.575764  L 612.225849 63.536027  L 613.754151 64.72808  L 615.282453 66.162968  L 616.810755 67.851865  L 618.339057 69.806077  L 619.867358 72.037041  L 621.39566 74.556322  L 622.923962 77.375611  L 624.452264 80.506727  L 625.980566 83.961612  L 627.508868 87.752332  L 629.03717 91.891077  L 630.565472 96.390156  L 632.093774 101.262  L 633.622075 106.519159  L 635.150377 112.174301  L 636.678679 118.24021  L 638.206981 124.729789  L 639.735283 131.656054  L 641.263585 139.032137  L 642.791887 146.871281  L 644.320189 155.186845  L 645.848491 163.992296  L 647.376792 173.301215  " clip-path="url(#anim_multipulse_precision-p37a81a30a0)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_37">
+    <path d="M 497.603208 96.214847  L 499.131509 96.055392  L 500.659811 96.305702  L 502.188113 96.824716  L 503.716415 97.528905  L 505.244717 98.361736  L 506.773019 99.281777  L 508.301321 100.257053  L 509.829623 101.262  L 511.357925 102.27567  L 512.886226 103.280592  L 514.414528 104.26201  L 515.94283 105.207356  L 517.471132 106.105866  L 518.999434 106.948295  L 520.527736 107.7267  L 522.056038 108.43427  L 523.58434 109.06519  L 525.112642 109.614534  L 526.640943 110.078176  L 528.169245 110.452713  L 529.697547 110.735407  L 531.225849 110.924128  L 532.754151 111.01731  L 534.282453 111.013914  L 535.810755 110.913391  L 537.339057 110.715653  L 538.867358 110.421048  L 540.39566 110.030334  " clip-path="url(#anim_multipulse_precision-p37a81a30a0)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_38">
+    <g clip-path="url(#anim_multipulse_precision-p37a81a30a0)">
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="509.829623" y="101.262" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="555.678679" y="101.262" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="632.093774" y="101.262" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-patch_9">
+    <path d="M 491.49 181.944  L 491.49 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_10">
+    <path d="M 491.49 181.944  L 653.49 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_39">
+    <g clip-path="url(#anim_multipulse_precision-p37a81a30a0)">
+     <use xlink:href="#anim_multipulse_precision-mf98736cfbe" x="540.39566" y="110.030334" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_4">
+   <g id="anim_multipulse_precision-patch_11">
+    <path d="M 711.99 181.944  L 873.99 181.944  L 873.99 53.802  L 711.99 53.802  L 711.99 181.944  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_40">
+    <path d="M 711.99 142.7895  L 873.99 142.7895  " clip-path="url(#anim_multipulse_precision-pd8334c966e)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_7">
+    <g id="anim_multipulse_precision-xtick_10">
+     <g id="anim_multipulse_precision-line2d_41">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="719.353636" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_32">
+      <g transform="translate(711.953636 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_11">
+     <g id="anim_multipulse_precision-line2d_42">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="792.99" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_33">
+      <g transform="translate(790.64 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_12">
+     <g id="anim_multipulse_precision-line2d_43">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="866.626364" y="181.944" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_34">
+      <g transform="translate(861.976364 194.923687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_35">
+     <g transform="translate(771.575742 208.592984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(358.899918 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_8">
+    <g id="anim_multipulse_precision-ytick_17">
+     <g id="anim_multipulse_precision-line2d_44">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="178.3845" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_36">
+      <g transform="translate(688.99 181.874344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_18">
+     <g id="anim_multipulse_precision-line2d_45">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="142.7895" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_37">
+      <g transform="translate(694.49 146.279344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_19">
+     <g id="anim_multipulse_precision-line2d_46">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="107.1945" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_38">
+      <g transform="translate(694.49 110.684344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_20">
+     <g id="anim_multipulse_precision-line2d_47">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="71.5995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_39">
+      <g transform="translate(694.49 75.089344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_40">
+     <g transform="translate(682.532344 132.095578) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(91.299988 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-66" transform="translate(141.699982 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(172.699966 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(199.799957 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(226.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_48">
+    <path d="M 689.899091 142.784399  L 702.049091 142.801007  L 711.253636 142.924419  L 714.935455 142.709369  L 721.562727 142.246307  L 723.771818 142.36079  L 725.980909 142.721199  L 728.558182 143.410268  L 731.871818 144.33123  L 733.344545 144.538872  L 734.817273 144.493017  L 735.921818 144.245413  L 737.026364 143.791739  L 738.130909 143.127883  L 739.603636 141.94692  L 741.812727 139.781749  L 743.653636 138.053589  L 744.758182 137.287154  L 745.494545 136.967198  L 746.230909 136.842744  L 746.967273 136.946986  L 747.703636 137.308091  L 748.44 137.947369  L 749.176364 138.877517  L 749.912727 140.100977  L 751.017273 142.462363  L 752.121818 145.373057  L 753.962727 150.980673  L 755.803636 156.453556  L 756.908182 158.981359  L 757.644545 160.090609  L 758.012727 160.422824  L 758.380909 160.584764  L 758.749091 160.560326  L 759.117273 160.333984  L 759.485455 159.89102  L 759.853636 159.217785  L 760.59 157.132874  L 761.326364 154.001956  L 762.062727 149.783086  L 762.799091 144.478885  L 763.903636 134.624662  L 765.376364 118.703067  L 768.321818 85.159742  L 769.426364 75.398136  L 770.162727 70.574269  L 770.899091 67.328926  L 771.267273 66.331308  L 771.635455 65.754954  L 772.003636 65.594735  L 772.371818 65.838662  L 772.74 66.468051  L 773.108182 67.457829  L 773.844545 70.389118  L 774.949091 76.554258  L 777.526364 92.37897  L 778.262727 95.558532  L 778.999091 97.601889  L 779.367273 98.144069  L 779.735455 98.35078  L 780.103636 98.218485  L 780.471818 97.750394  L 780.84 96.956409  L 781.576364 94.462763  L 782.312727 90.941863  L 783.417273 84.387949  L 785.258182 73.230474  L 785.994545 69.858938  L 786.730909 67.656577  L 787.099091 67.08319  L 787.467273 66.898359  L 787.835455 67.12185  L 788.203636 67.766819  L 788.571818 68.839642  L 789.308182 72.260439  L 790.044545 77.302314  L 790.780909 83.787885  L 791.885455 95.649308  L 794.094545 122.997674  L 795.567273 140.358953  L 796.671818 151.411378  L 797.776364 160.136204  L 798.512727 164.492607  L 799.249091 167.620319  L 799.985455 169.500571  L 800.353636 169.973119  L 800.721818 170.136261  L 801.09 169.992878  L 801.458182 169.546671  L 801.826364 168.802131  L 802.562727 166.440069  L 803.299091 162.959781  L 804.035455 158.431384  L 805.14 149.881599  L 806.612727 135.908331  L 810.294545 98.58079  L 811.399091 90.383698  L 812.135455 86.486803  L 812.871818 84.047516  L 813.24 83.408366  L 813.608182 83.164927  L 813.976364 83.317591  L 814.344545 83.861787  L 814.712727 84.78806  L 815.449091 87.725762  L 816.185455 91.966404  L 817.29 100.272636  L 818.762727 113.538872  L 820.971818 133.587723  L 822.076364 141.993663  L 823.180909 148.664597  L 823.917273 152.042664  L 824.653636 154.554195  L 825.39 156.230058  L 826.126364 157.129448  L 826.494545 157.312448  L 826.862727 157.33275  L 827.230909 157.202595  L 827.967273 156.542253  L 828.703636 155.436506  L 829.808182 153.173176  L 831.649091 148.606121  L 833.49 144.150754  L 834.594545 141.91696  L 835.699091 140.159053  L 836.803636 138.929236  L 837.54 138.405202  L 838.276364 138.106862  L 839.012727 138.016797  L 839.749091 138.112071  L 840.853636 138.542796  L 841.958182 139.229116  L 844.167273 140.964502  L 846.376364 142.61332  L 847.849091 143.434317  L 849.321818 143.961355  L 850.794545 144.194998  L 852.267273 144.176191  L 854.108182 143.898501  L 861.471818 142.445547  L 864.049091 142.353462  L 867.362727 142.508974  L 874.358182 142.906002  L 879.144545 142.887136  L 884.08 142.78345  L 884.08 142.78345  " clip-path="url(#anim_multipulse_precision-pd8334c966e)" fill="none" stroke="#007f86" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_49">
+    <path d="M 689.899091 142.784399  L 702.049091 142.801007  L 711.253636 142.924419  L 714.935455 142.709369  L 721.562727 142.246307  L 723.771818 142.36079  L 725.980909 142.721199  L 728.558182 143.410268  L 731.871818 144.33123  L 733.344545 144.538872  L 734.817273 144.493017  L 735.921818 144.245413  L 737.026364 143.791739  L 738.130909 143.127883  L 739.603636 141.94692  L 741.812727 139.781749  L 743.653636 138.053589  L 744.758182 137.287154  L 745.494545 136.967198  L 746.230909 136.842744  L 746.967273 136.946986  L 747.703636 137.308091  L 748.44 137.947369  L 749.176364 138.877517  L 749.912727 140.100977  L 751.017273 142.462363  L 752.121818 145.373057  L 753.962727 150.980673  L 755.803636 156.453556  L 756.908182 158.981359  L 757.644545 160.090609  L 758.012727 160.422824  L 758.380909 160.584764  L 758.749091 160.560326  L 759.117273 160.333984  L 759.485455 159.89102  L 759.853636 159.217785  L 760.59 157.132874  L 761.326364 154.001956  L 762.062727 149.783086  L 762.062727 149.783086  " clip-path="url(#anim_multipulse_precision-pd8334c966e)" fill="none" stroke="#007f86" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_12">
+    <path d="M 711.99 181.944  L 711.99 53.802  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_13">
+    <path d="M 711.99 181.944  L 873.99 181.944  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_50">
+    <g clip-path="url(#anim_multipulse_precision-pd8334c966e)">
+     <use xlink:href="#anim_multipulse_precision-m09ffad83bf" x="762.062727" y="149.783086" fill="#007f86" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_5">
+   <g id="anim_multipulse_precision-patch_14">
+    <path d="M 41.49 408.744  L 203.49 408.744  L 203.49 280.602  L 41.49 280.602  L 41.49 408.744  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_51">
+    <path d="M 41.49 328.062  L 203.49 328.062  " clip-path="url(#anim_multipulse_precision-p72f58bbead)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_9">
+    <g id="anim_multipulse_precision-xtick_13">
+     <g id="anim_multipulse_precision-line2d_52">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="59.829623" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_41">
+      <g transform="translate(51.329623 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_14">
+     <g id="anim_multipulse_precision-line2d_53">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="105.678679" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_42">
+      <g transform="translate(99.928679 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_15">
+     <g id="anim_multipulse_precision-line2d_54">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="182.093774" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_43">
+      <g transform="translate(176.343774 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_44">
+     <g transform="translate(98.623008 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-43" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(64.599991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-75" transform="translate(114.999985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(168.099976 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(219.999969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(246.399963 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(273.499954 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-67" transform="translate(327.699951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(377.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(402.699921 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_10">
+    <g id="anim_multipulse_precision-ytick_21">
+     <g id="anim_multipulse_precision-line2d_55">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="399.252" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_45">
+      <g transform="translate(25.29 402.741844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_22">
+     <g id="anim_multipulse_precision-line2d_56">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="375.522" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_46">
+      <g transform="translate(25.29 379.011844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_23">
+     <g id="anim_multipulse_precision-line2d_57">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="351.792" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_47">
+      <g transform="translate(25.29 355.281844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_24">
+     <g id="anim_multipulse_precision-line2d_58">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="328.062" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_48">
+      <g transform="translate(30.79 331.551844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_25">
+     <g id="anim_multipulse_precision-line2d_59">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="304.332" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_49">
+      <g transform="translate(30.79 307.821844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_26">
+     <g id="anim_multipulse_precision-line2d_60">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="41.49" y="280.602" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_50">
+      <g transform="translate(30.79 284.091844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_51">
+     <g transform="translate(18.832344 347.807414) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-54" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_61">
+    <path d="M 47.603208 323.014847  L 49.131509 322.855392  L 50.659811 323.105702  L 52.188113 323.624716  L 53.716415 324.328905  L 55.244717 325.161736  L 56.773019 326.081777  L 58.301321 327.057053  L 59.829623 328.062  L 61.357925 329.07567  L 62.886226 330.080592  L 64.414528 331.06201  L 65.94283 332.007356  L 67.471132 332.905866  L 68.999434 333.748295  L 70.527736 334.5267  L 72.056038 335.23427  L 73.58434 335.86519  L 75.112642 336.414534  L 76.640943 336.878176  L 78.169245 337.252713  L 79.697547 337.535407  L 81.225849 337.724128  L 82.754151 337.81731  L 84.282453 337.813914  L 85.810755 337.713391  L 87.339057 337.515653  L 88.867358 337.221048  L 90.39566 336.830334  L 91.923962 336.344661  L 93.452264 335.765549  L 94.980566 335.094875  L 96.508868 334.334854  L 98.03717 333.488027  L 99.565472 332.557247  L 101.093774 331.54567  L 102.622075 330.45674  L 104.150377 329.294184  L 105.678679 328.062  L 107.206981 326.764448  L 108.735283 325.406043  L 110.263585 323.991549  L 111.791887 322.525972  L 113.320189 321.01455  L 114.848491 319.46275  L 116.376792 317.876265  L 117.905094 316.261003  L 119.433396 314.623084  L 120.961698 312.968839  L 122.49 311.3048  L 124.018302 309.637699  L 125.546604 307.974464  L 127.074906 306.322212  L 128.603208 304.688251  L 130.131509 303.080072  L 131.659811 301.505346  L 133.188113 299.971923  L 134.716415 298.487828  L 136.244717 297.061258  L 137.773019 295.700578  L 139.301321 294.414321  L 140.829623 293.211184  L 142.357925 292.100024  L 143.886226 291.089859  L 145.414528 290.189864  L 146.94283 289.409368  L 148.471132 288.757853  L 149.999434 288.244952  L 151.527736 287.880446  L 153.056038 287.674263  L 154.58434 287.636478  L 156.112642 287.777308  L 157.640943 288.107109  L 159.169245 288.636383  L 160.697547 289.375764  L 162.225849 290.336027  L 163.754151 291.52808  L 165.282453 292.962968  L 166.810755 294.651865  L 168.339057 296.606077  L 169.867358 298.837041  L 171.39566 301.356322  L 172.923962 304.175611  L 174.452264 307.306727  L 175.980566 310.761612  L 177.508868 314.552332  L 179.03717 318.691077  L 180.565472 323.190156  L 182.093774 328.062  L 183.622075 333.319159  L 185.150377 338.974301  L 186.678679 345.04021  L 188.206981 351.529789  L 189.735283 358.456054  L 191.263585 365.832137  L 192.791887 373.671281  L 194.320189 381.986845  L 195.848491 390.792296  L 197.376792 400.101215  " clip-path="url(#anim_multipulse_precision-p72f58bbead)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_62">
+    <path d="M 47.603208 323.014847  L 49.131509 322.855392  L 50.659811 323.105702  L 52.188113 323.624716  L 53.716415 324.328905  L 55.244717 325.161736  L 56.773019 326.081777  L 58.301321 327.057053  L 59.829623 328.062  L 61.357925 329.07567  L 62.886226 330.080592  L 64.414528 331.06201  L 65.94283 332.007356  L 67.471132 332.905866  L 68.999434 333.748295  L 70.527736 334.5267  L 72.056038 335.23427  L 73.58434 335.86519  L 75.112642 336.414534  L 76.640943 336.878176  L 78.169245 337.252713  L 79.697547 337.535407  L 81.225849 337.724128  L 82.754151 337.81731  L 84.282453 337.813914  L 85.810755 337.713391  L 87.339057 337.515653  L 88.867358 337.221048  L 90.39566 336.830334  L 91.923962 336.344661  L 93.452264 335.765549  L 94.980566 335.094875  L 96.508868 334.334854  L 98.03717 333.488027  L 99.565472 332.557247  L 101.093774 331.54567  L 102.622075 330.45674  L 104.150377 329.294184  L 105.678679 328.062  L 107.206981 326.764448  L 108.735283 325.406043  L 110.263585 323.991549  L 111.791887 322.525972  L 113.320189 321.01455  L 114.848491 319.46275  L 116.376792 317.876265  L 117.905094 316.261003  L 119.433396 314.623084  L 120.961698 312.968839  L 122.49 311.3048  L 124.018302 309.637699  L 125.546604 307.974464  L 127.074906 306.322212  L 128.603208 304.688251  L 130.131509 303.080072  L 131.659811 301.505346  L 133.188113 299.971923  L 134.716415 298.487828  L 136.244717 297.061258  L 137.773019 295.700578  L 139.301321 294.414321  L 140.829623 293.211184  L 142.357925 292.100024  L 143.886226 291.089859  " clip-path="url(#anim_multipulse_precision-p72f58bbead)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_63">
+    <g clip-path="url(#anim_multipulse_precision-p72f58bbead)">
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="59.829623" y="328.062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="105.678679" y="328.062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="182.093774" y="328.062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-patch_15">
+    <path d="M 41.49 408.744  L 41.49 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_16">
+    <path d="M 41.49 408.744  L 203.49 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_64">
+    <g clip-path="url(#anim_multipulse_precision-p72f58bbead)">
+     <use xlink:href="#anim_multipulse_precision-mf98736cfbe" x="143.886226" y="291.089859" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_6">
+   <g id="anim_multipulse_precision-patch_17">
+    <path d="M 261.99 408.744  L 423.99 408.744  L 423.99 280.602  L 261.99 280.602  L 261.99 408.744  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_65">
+    <path d="M 261.99 369.5895  L 423.99 369.5895  " clip-path="url(#anim_multipulse_precision-p846d2c756c)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_11">
+    <g id="anim_multipulse_precision-xtick_16">
+     <g id="anim_multipulse_precision-line2d_66">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="269.353636" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_52">
+      <g transform="translate(261.953636 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_17">
+     <g id="anim_multipulse_precision-line2d_67">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="342.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_53">
+      <g transform="translate(340.64 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_18">
+     <g id="anim_multipulse_precision-line2d_68">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="416.626364" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_54">
+      <g transform="translate(411.976364 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_55">
+     <g transform="translate(321.575742 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(358.899918 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_12">
+    <g id="anim_multipulse_precision-ytick_27">
+     <g id="anim_multipulse_precision-line2d_69">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="405.1845" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_56">
+      <g transform="translate(238.99 408.674344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_28">
+     <g id="anim_multipulse_precision-line2d_70">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="369.5895" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_57">
+      <g transform="translate(244.49 373.079344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_29">
+     <g id="anim_multipulse_precision-line2d_71">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="333.9945" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_58">
+      <g transform="translate(244.49 337.484344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_30">
+     <g id="anim_multipulse_precision-line2d_72">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="261.99" y="298.3995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_59">
+      <g transform="translate(244.49 301.889344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_60">
+     <g transform="translate(232.532344 358.895578) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(91.299988 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-66" transform="translate(141.699982 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(172.699966 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(199.799957 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(226.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_73">
+    <path d="M 239.899091 369.584399  L 252.049091 369.601007  L 261.253636 369.724419  L 264.935455 369.509369  L 271.562727 369.046307  L 273.771818 369.16079  L 275.980909 369.521199  L 278.558182 370.210268  L 281.871818 371.13123  L 283.344545 371.338872  L 284.817273 371.293017  L 285.921818 371.045413  L 287.026364 370.591739  L 288.130909 369.927883  L 289.603636 368.74692  L 291.812727 366.581749  L 293.653636 364.853589  L 294.758182 364.087154  L 295.494545 363.767198  L 296.230909 363.642744  L 296.967273 363.746986  L 297.703636 364.108091  L 298.44 364.747369  L 299.176364 365.677517  L 299.912727 366.900977  L 301.017273 369.262363  L 302.121818 372.173057  L 303.962727 377.780673  L 305.803636 383.253556  L 306.908182 385.781359  L 307.644545 386.890609  L 308.012727 387.222824  L 308.380909 387.384764  L 308.749091 387.360326  L 309.117273 387.133984  L 309.485455 386.69102  L 309.853636 386.017785  L 310.59 383.932874  L 311.326364 380.801956  L 312.062727 376.583086  L 312.799091 371.278885  L 313.903636 361.424662  L 315.376364 345.503067  L 318.321818 311.959742  L 319.426364 302.198136  L 320.162727 297.374269  L 320.899091 294.128926  L 321.267273 293.131308  L 321.635455 292.554954  L 322.003636 292.394735  L 322.371818 292.638662  L 322.74 293.268051  L 323.108182 294.257829  L 323.844545 297.189118  L 324.949091 303.354258  L 327.526364 319.17897  L 328.262727 322.358532  L 328.999091 324.401889  L 329.367273 324.944069  L 329.735455 325.15078  L 330.103636 325.018485  L 330.471818 324.550394  L 330.84 323.756409  L 331.576364 321.262763  L 332.312727 317.741863  L 333.417273 311.187949  L 335.258182 300.030474  L 335.994545 296.658938  L 336.730909 294.456577  L 337.099091 293.88319  L 337.467273 293.698359  L 337.835455 293.92185  L 338.203636 294.566819  L 338.571818 295.639642  L 339.308182 299.060439  L 340.044545 304.102314  L 340.780909 310.587885  L 341.885455 322.449308  L 344.094545 349.797674  L 345.567273 367.158953  L 346.671818 378.211378  L 347.776364 386.936204  L 348.512727 391.292607  L 349.249091 394.420319  L 349.985455 396.300571  L 350.353636 396.773119  L 350.721818 396.936261  L 351.09 396.792878  L 351.458182 396.346671  L 351.826364 395.602131  L 352.562727 393.240069  L 353.299091 389.759781  L 354.035455 385.231384  L 355.14 376.681599  L 356.612727 362.708331  L 360.294545 325.38079  L 361.399091 317.183698  L 362.135455 313.286803  L 362.871818 310.847516  L 363.24 310.208366  L 363.608182 309.964927  L 363.976364 310.117591  L 364.344545 310.661787  L 364.712727 311.58806  L 365.449091 314.525762  L 366.185455 318.766404  L 367.29 327.072636  L 368.762727 340.338872  L 370.971818 360.387723  L 372.076364 368.793663  L 373.180909 375.464597  L 373.917273 378.842664  L 374.653636 381.354195  L 375.39 383.030058  L 376.126364 383.929448  L 376.494545 384.112448  L 376.862727 384.13275  L 377.230909 384.002595  L 377.967273 383.342253  L 378.703636 382.236506  L 379.808182 379.973176  L 381.649091 375.406121  L 383.49 370.950754  L 384.594545 368.71696  L 385.699091 366.959053  L 386.803636 365.729236  L 387.54 365.205202  L 388.276364 364.906862  L 389.012727 364.816797  L 389.749091 364.912071  L 390.853636 365.342796  L 391.958182 366.029116  L 394.167273 367.764502  L 396.376364 369.41332  L 397.849091 370.234317  L 399.321818 370.761355  L 400.794545 370.994998  L 402.267273 370.976191  L 404.108182 370.698501  L 411.471818 369.245547  L 414.049091 369.153462  L 417.362727 369.308974  L 424.358182 369.706002  L 429.144545 369.687136  L 440.558182 369.554413  L 446.080909 369.589487  L 446.080909 369.589487  " clip-path="url(#anim_multipulse_precision-p846d2c756c)" fill="none" stroke="#007f86" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_74">
+    <path d="M 239.899091 369.584399  L 252.049091 369.601007  L 261.253636 369.724419  L 264.935455 369.509369  L 271.562727 369.046307  L 273.771818 369.16079  L 275.980909 369.521199  L 278.558182 370.210268  L 281.871818 371.13123  L 283.344545 371.338872  L 284.817273 371.293017  L 285.921818 371.045413  L 287.026364 370.591739  L 288.130909 369.927883  L 289.603636 368.74692  L 291.812727 366.581749  L 293.653636 364.853589  L 294.758182 364.087154  L 295.494545 363.767198  L 296.230909 363.642744  L 296.967273 363.746986  L 297.703636 364.108091  L 298.44 364.747369  L 299.176364 365.677517  L 299.912727 366.900977  L 301.017273 369.262363  L 302.121818 372.173057  L 303.962727 377.780673  L 305.803636 383.253556  L 306.908182 385.781359  L 307.644545 386.890609  L 308.012727 387.222824  L 308.380909 387.384764  L 308.749091 387.360326  L 309.117273 387.133984  L 309.485455 386.69102  L 309.853636 386.017785  L 310.59 383.932874  L 311.326364 380.801956  L 312.062727 376.583086  L 312.799091 371.278885  L 313.903636 361.424662  L 315.376364 345.503067  L 318.321818 311.959742  L 319.426364 302.198136  L 320.162727 297.374269  L 320.899091 294.128926  L 321.267273 293.131308  L 321.635455 292.554954  L 322.003636 292.394735  L 322.371818 292.638662  L 322.74 293.268051  L 323.108182 294.257829  L 323.844545 297.189118  L 324.949091 303.354258  L 327.526364 319.17897  L 328.262727 322.358532  L 328.999091 324.401889  L 329.367273 324.944069  L 329.735455 325.15078  L 330.103636 325.018485  L 330.471818 324.550394  L 330.84 323.756409  L 331.576364 321.262763  L 332.312727 317.741863  L 333.417273 311.187949  L 335.258182 300.030474  L 335.994545 296.658938  L 336.730909 294.456577  L 337.099091 293.88319  L 337.467273 293.698359  L 337.835455 293.92185  L 338.203636 294.566819  L 338.571818 295.639642  L 339.308182 299.060439  L 340.044545 304.102314  L 340.780909 310.587885  L 341.885455 322.449308  L 344.094545 349.797674  L 345.567273 367.158953  L 346.671818 378.211378  L 347.776364 386.936204  L 348.512727 391.292607  L 349.249091 394.420319  L 349.985455 396.300571  L 350.353636 396.773119  L 350.721818 396.936261  L 351.09 396.792878  L 351.458182 396.346671  L 351.826364 395.602131  L 352.562727 393.240069  L 353.299091 389.759781  L 354.035455 385.231384  L 355.14 376.681599  L 356.612727 362.708331  L 360.294545 325.38079  L 361.399091 317.183698  L 362.135455 313.286803  L 362.871818 310.847516  L 363.24 310.208366  L 363.608182 309.964927  L 363.976364 310.117591  L 364.344545 310.661787  L 364.344545 310.661787  " clip-path="url(#anim_multipulse_precision-p846d2c756c)" fill="none" stroke="#007f86" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_18">
+    <path d="M 261.99 408.744  L 261.99 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_19">
+    <path d="M 261.99 408.744  L 423.99 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_75">
+    <g clip-path="url(#anim_multipulse_precision-p846d2c756c)">
+     <use xlink:href="#anim_multipulse_precision-m09ffad83bf" x="364.344545" y="310.661787" fill="#007f86" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_7">
+   <g id="anim_multipulse_precision-patch_20">
+    <path d="M 491.49 408.744  L 653.49 408.744  L 653.49 280.602  L 491.49 280.602  L 491.49 408.744  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_76">
+    <path d="M 491.49 328.062  L 653.49 328.062  " clip-path="url(#anim_multipulse_precision-p007faddadc)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_13">
+    <g id="anim_multipulse_precision-xtick_19">
+     <g id="anim_multipulse_precision-line2d_77">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="509.829623" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_61">
+      <g transform="translate(501.329623 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_20">
+     <g id="anim_multipulse_precision-line2d_78">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="555.678679" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_62">
+      <g transform="translate(549.928679 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_21">
+     <g id="anim_multipulse_precision-line2d_79">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="632.093774" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_63">
+      <g transform="translate(626.343774 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_64">
+     <g transform="translate(548.623008 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-43" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(64.599991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-75" transform="translate(114.999985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(168.099976 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(219.999969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(246.399963 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(273.499954 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-67" transform="translate(327.699951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(377.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" transform="translate(402.699921 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_14">
+    <g id="anim_multipulse_precision-ytick_31">
+     <g id="anim_multipulse_precision-line2d_80">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="399.252" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_65">
+      <g transform="translate(475.29 402.741844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_32">
+     <g id="anim_multipulse_precision-line2d_81">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="375.522" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_66">
+      <g transform="translate(475.29 379.011844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_33">
+     <g id="anim_multipulse_precision-line2d_82">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="351.792" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_67">
+      <g transform="translate(475.29 355.281844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_34">
+     <g id="anim_multipulse_precision-line2d_83">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="328.062" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_68">
+      <g transform="translate(480.79 331.551844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_35">
+     <g id="anim_multipulse_precision-line2d_84">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="304.332" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_69">
+      <g transform="translate(480.79 307.821844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_36">
+     <g id="anim_multipulse_precision-line2d_85">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="491.49" y="280.602" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_70">
+      <g transform="translate(480.79 284.091844) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_71">
+     <g transform="translate(468.832344 347.807414) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-54" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_86">
+    <path d="M 497.603208 323.014847  L 499.131509 322.855392  L 500.659811 323.105702  L 502.188113 323.624716  L 503.716415 324.328905  L 505.244717 325.161736  L 506.773019 326.081777  L 508.301321 327.057053  L 509.829623 328.062  L 511.357925 329.07567  L 512.886226 330.080592  L 514.414528 331.06201  L 515.94283 332.007356  L 517.471132 332.905866  L 518.999434 333.748295  L 520.527736 334.5267  L 522.056038 335.23427  L 523.58434 335.86519  L 525.112642 336.414534  L 526.640943 336.878176  L 528.169245 337.252713  L 529.697547 337.535407  L 531.225849 337.724128  L 532.754151 337.81731  L 534.282453 337.813914  L 535.810755 337.713391  L 537.339057 337.515653  L 538.867358 337.221048  L 540.39566 336.830334  L 541.923962 336.344661  L 543.452264 335.765549  L 544.980566 335.094875  L 546.508868 334.334854  L 548.03717 333.488027  L 549.565472 332.557247  L 551.093774 331.54567  L 552.622075 330.45674  L 554.150377 329.294184  L 555.678679 328.062  L 557.206981 326.764448  L 558.735283 325.406043  L 560.263585 323.991549  L 561.791887 322.525972  L 563.320189 321.01455  L 564.848491 319.46275  L 566.376792 317.876265  L 567.905094 316.261003  L 569.433396 314.623084  L 570.961698 312.968839  L 572.49 311.3048  L 574.018302 309.637699  L 575.546604 307.974464  L 577.074906 306.322212  L 578.603208 304.688251  L 580.131509 303.080072  L 581.659811 301.505346  L 583.188113 299.971923  L 584.716415 298.487828  L 586.244717 297.061258  L 587.773019 295.700578  L 589.301321 294.414321  L 590.829623 293.211184  L 592.357925 292.100024  L 593.886226 291.089859  L 595.414528 290.189864  L 596.94283 289.409368  L 598.471132 288.757853  L 599.999434 288.244952  L 601.527736 287.880446  L 603.056038 287.674263  L 604.58434 287.636478  L 606.112642 287.777308  L 607.640943 288.107109  L 609.169245 288.636383  L 610.697547 289.375764  L 612.225849 290.336027  L 613.754151 291.52808  L 615.282453 292.962968  L 616.810755 294.651865  L 618.339057 296.606077  L 619.867358 298.837041  L 621.39566 301.356322  L 622.923962 304.175611  L 624.452264 307.306727  L 625.980566 310.761612  L 627.508868 314.552332  L 629.03717 318.691077  L 630.565472 323.190156  L 632.093774 328.062  L 633.622075 333.319159  L 635.150377 338.974301  L 636.678679 345.04021  L 638.206981 351.529789  L 639.735283 358.456054  L 641.263585 365.832137  L 642.791887 373.671281  L 644.320189 381.986845  L 645.848491 390.792296  L 647.376792 400.101215  " clip-path="url(#anim_multipulse_precision-p007faddadc)" fill="none" stroke="#17365d" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_87">
+    <path d="M 497.603208 323.014847  L 499.131509 322.855392  L 500.659811 323.105702  L 502.188113 323.624716  L 503.716415 324.328905  L 505.244717 325.161736  L 506.773019 326.081777  L 508.301321 327.057053  L 509.829623 328.062  L 511.357925 329.07567  L 512.886226 330.080592  L 514.414528 331.06201  L 515.94283 332.007356  L 517.471132 332.905866  L 518.999434 333.748295  L 520.527736 334.5267  L 522.056038 335.23427  L 523.58434 335.86519  L 525.112642 336.414534  L 526.640943 336.878176  L 528.169245 337.252713  L 529.697547 337.535407  L 531.225849 337.724128  L 532.754151 337.81731  L 534.282453 337.813914  L 535.810755 337.713391  L 537.339057 337.515653  L 538.867358 337.221048  L 540.39566 336.830334  L 541.923962 336.344661  L 543.452264 335.765549  L 544.980566 335.094875  L 546.508868 334.334854  L 548.03717 333.488027  L 549.565472 332.557247  L 551.093774 331.54567  L 552.622075 330.45674  L 554.150377 329.294184  L 555.678679 328.062  L 557.206981 326.764448  L 558.735283 325.406043  L 560.263585 323.991549  L 561.791887 322.525972  L 563.320189 321.01455  L 564.848491 319.46275  L 566.376792 317.876265  L 567.905094 316.261003  L 569.433396 314.623084  L 570.961698 312.968839  L 572.49 311.3048  L 574.018302 309.637699  L 575.546604 307.974464  L 577.074906 306.322212  L 578.603208 304.688251  L 580.131509 303.080072  L 581.659811 301.505346  L 583.188113 299.971923  L 584.716415 298.487828  L 586.244717 297.061258  L 587.773019 295.700578  L 589.301321 294.414321  L 590.829623 293.211184  L 592.357925 292.100024  L 593.886226 291.089859  L 595.414528 290.189864  L 596.94283 289.409368  L 598.471132 288.757853  L 599.999434 288.244952  L 601.527736 287.880446  L 603.056038 287.674263  L 604.58434 287.636478  L 606.112642 287.777308  L 607.640943 288.107109  L 609.169245 288.636383  L 610.697547 289.375764  L 612.225849 290.336027  L 613.754151 291.52808  L 615.282453 292.962968  L 616.810755 294.651865  L 618.339057 296.606077  L 619.867358 298.837041  L 621.39566 301.356322  L 622.923962 304.175611  L 624.452264 307.306727  L 625.980566 310.761612  L 627.508868 314.552332  L 629.03717 318.691077  L 630.565472 323.190156  L 632.093774 328.062  L 633.622075 333.319159  L 635.150377 338.974301  L 636.678679 345.04021  L 638.206981 351.529789  L 639.735283 358.456054  L 641.263585 365.832137  L 642.791887 373.671281  " clip-path="url(#anim_multipulse_precision-p007faddadc)" fill="none" stroke="#17365d" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_88">
+    <g clip-path="url(#anim_multipulse_precision-p007faddadc)">
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="509.829623" y="328.062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="555.678679" y="328.062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#anim_multipulse_precision-m75ef6e52f7" x="632.093774" y="328.062" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-patch_21">
+    <path d="M 491.49 408.744  L 491.49 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_22">
+    <path d="M 491.49 408.744  L 653.49 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_89">
+    <g clip-path="url(#anim_multipulse_precision-p007faddadc)">
+     <use xlink:href="#anim_multipulse_precision-mf98736cfbe" x="642.791887" y="373.671281" fill="#17365d" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-axes_8">
+   <g id="anim_multipulse_precision-patch_23">
+    <path d="M 711.99 408.744  L 873.99 408.744  L 873.99 280.602  L 711.99 280.602  L 711.99 408.744  z " fill="none" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_90">
+    <path d="M 711.99 369.5895  L 873.99 369.5895  " clip-path="url(#anim_multipulse_precision-p60d9c80b4f)" fill="none" stroke-dasharray="2.96,1.28" stroke-dashoffset="0" stroke="#9c86c8" stroke-width="0.8" />
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_15">
+    <g id="anim_multipulse_precision-xtick_22">
+     <g id="anim_multipulse_precision-line2d_91">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="719.353636" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_72">
+      <g transform="translate(711.953636 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(101.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_23">
+     <g id="anim_multipulse_precision-line2d_92">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="792.99" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_73">
+      <g transform="translate(790.64 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-xtick_24">
+     <g id="anim_multipulse_precision-line2d_93">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m24af6be14a" x="866.626364" y="408.744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_74">
+      <g transform="translate(861.976364 421.723687) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_75">
+     <g transform="translate(771.575742 435.392984) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(358.899918 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-matplotlib.axis_16">
+    <g id="anim_multipulse_precision-ytick_37">
+     <g id="anim_multipulse_precision-line2d_94">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="405.1845" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_76">
+      <g transform="translate(688.99 408.674344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_38">
+     <g id="anim_multipulse_precision-line2d_95">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="369.5895" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_77">
+      <g transform="translate(694.49 373.079344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_39">
+     <g id="anim_multipulse_precision-line2d_96">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="333.9945" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_78">
+      <g transform="translate(694.49 337.484344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-ytick_40">
+     <g id="anim_multipulse_precision-line2d_97">
+      <g>
+       <use xlink:href="#anim_multipulse_precision-m278d97f7d2" x="711.99" y="298.3995" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anim_multipulse_precision-text_79">
+      <g transform="translate(694.49 301.889344) scale(0.1 -0.1)" fill="#1c1c1c">
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anim_multipulse_precision-text_80">
+     <g transform="translate(682.532344 358.895578) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(54.099991 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(91.299988 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-66" transform="translate(141.699982 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(172.699966 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(199.799957 0)" />
+      <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(226.199951 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="anim_multipulse_precision-line2d_98">
+    <path d="M 689.899091 369.584399  L 702.049091 369.601007  L 711.253636 369.724419  L 714.935455 369.509369  L 721.562727 369.046307  L 723.771818 369.16079  L 725.980909 369.521199  L 728.558182 370.210268  L 731.871818 371.13123  L 733.344545 371.338872  L 734.817273 371.293017  L 735.921818 371.045413  L 737.026364 370.591739  L 738.130909 369.927883  L 739.603636 368.74692  L 741.812727 366.581749  L 743.653636 364.853589  L 744.758182 364.087154  L 745.494545 363.767198  L 746.230909 363.642744  L 746.967273 363.746986  L 747.703636 364.108091  L 748.44 364.747369  L 749.176364 365.677517  L 749.912727 366.900977  L 751.017273 369.262363  L 752.121818 372.173057  L 753.962727 377.780673  L 755.803636 383.253556  L 756.908182 385.781359  L 757.644545 386.890609  L 758.012727 387.222824  L 758.380909 387.384764  L 758.749091 387.360326  L 759.117273 387.133984  L 759.485455 386.69102  L 759.853636 386.017785  L 760.59 383.932874  L 761.326364 380.801956  L 762.062727 376.583086  L 762.799091 371.278885  L 763.903636 361.424662  L 765.376364 345.503067  L 768.321818 311.959742  L 769.426364 302.198136  L 770.162727 297.374269  L 770.899091 294.128926  L 771.267273 293.131308  L 771.635455 292.554954  L 772.003636 292.394735  L 772.371818 292.638662  L 772.74 293.268051  L 773.108182 294.257829  L 773.844545 297.189118  L 774.949091 303.354258  L 777.526364 319.17897  L 778.262727 322.358532  L 778.999091 324.401889  L 779.367273 324.944069  L 779.735455 325.15078  L 780.103636 325.018485  L 780.471818 324.550394  L 780.84 323.756409  L 781.576364 321.262763  L 782.312727 317.741863  L 783.417273 311.187949  L 785.258182 300.030474  L 785.994545 296.658938  L 786.730909 294.456577  L 787.099091 293.88319  L 787.467273 293.698359  L 787.835455 293.92185  L 788.203636 294.566819  L 788.571818 295.639642  L 789.308182 299.060439  L 790.044545 304.102314  L 790.780909 310.587885  L 791.885455 322.449308  L 794.094545 349.797674  L 795.567273 367.158953  L 796.671818 378.211378  L 797.776364 386.936204  L 798.512727 391.292607  L 799.249091 394.420319  L 799.985455 396.300571  L 800.353636 396.773119  L 800.721818 396.936261  L 801.09 396.792878  L 801.458182 396.346671  L 801.826364 395.602131  L 802.562727 393.240069  L 803.299091 389.759781  L 804.035455 385.231384  L 805.14 376.681599  L 806.612727 362.708331  L 810.294545 325.38079  L 811.399091 317.183698  L 812.135455 313.286803  L 812.871818 310.847516  L 813.24 310.208366  L 813.608182 309.964927  L 813.976364 310.117591  L 814.344545 310.661787  L 814.712727 311.58806  L 815.449091 314.525762  L 816.185455 318.766404  L 817.29 327.072636  L 818.762727 340.338872  L 820.971818 360.387723  L 822.076364 368.793663  L 823.180909 375.464597  L 823.917273 378.842664  L 824.653636 381.354195  L 825.39 383.030058  L 826.126364 383.929448  L 826.494545 384.112448  L 826.862727 384.13275  L 827.230909 384.002595  L 827.967273 383.342253  L 828.703636 382.236506  L 829.808182 379.973176  L 831.649091 375.406121  L 833.49 370.950754  L 834.594545 368.71696  L 835.699091 366.959053  L 836.803636 365.729236  L 837.54 365.205202  L 838.276364 364.906862  L 839.012727 364.816797  L 839.749091 364.912071  L 840.853636 365.342796  L 841.958182 366.029116  L 844.167273 367.764502  L 846.376364 369.41332  L 847.849091 370.234317  L 849.321818 370.761355  L 850.794545 370.994998  L 852.267273 370.976191  L 854.108182 370.698501  L 861.471818 369.245547  L 864.049091 369.153462  L 867.362727 369.308974  L 874.358182 369.706002  L 879.144545 369.687136  L 884.08 369.58345  L 884.08 369.58345  " clip-path="url(#anim_multipulse_precision-p60d9c80b4f)" fill="none" stroke="#007f86" stroke-opacity="0.21" stroke-width="1.25" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_99">
+    <path d="M 689.899091 369.584399  L 702.049091 369.601007  L 711.253636 369.724419  L 714.935455 369.509369  L 721.562727 369.046307  L 723.771818 369.16079  L 725.980909 369.521199  L 728.558182 370.210268  L 731.871818 371.13123  L 733.344545 371.338872  L 734.817273 371.293017  L 735.921818 371.045413  L 737.026364 370.591739  L 738.130909 369.927883  L 739.603636 368.74692  L 741.812727 366.581749  L 743.653636 364.853589  L 744.758182 364.087154  L 745.494545 363.767198  L 746.230909 363.642744  L 746.967273 363.746986  L 747.703636 364.108091  L 748.44 364.747369  L 749.176364 365.677517  L 749.912727 366.900977  L 751.017273 369.262363  L 752.121818 372.173057  L 753.962727 377.780673  L 755.803636 383.253556  L 756.908182 385.781359  L 757.644545 386.890609  L 758.012727 387.222824  L 758.380909 387.384764  L 758.749091 387.360326  L 759.117273 387.133984  L 759.485455 386.69102  L 759.853636 386.017785  L 760.59 383.932874  L 761.326364 380.801956  L 762.062727 376.583086  L 762.799091 371.278885  L 763.903636 361.424662  L 765.376364 345.503067  L 768.321818 311.959742  L 769.426364 302.198136  L 770.162727 297.374269  L 770.899091 294.128926  L 771.267273 293.131308  L 771.635455 292.554954  L 772.003636 292.394735  L 772.371818 292.638662  L 772.74 293.268051  L 773.108182 294.257829  L 773.844545 297.189118  L 774.949091 303.354258  L 777.526364 319.17897  L 778.262727 322.358532  L 778.999091 324.401889  L 779.367273 324.944069  L 779.735455 325.15078  L 780.103636 325.018485  L 780.471818 324.550394  L 780.84 323.756409  L 781.576364 321.262763  L 782.312727 317.741863  L 783.417273 311.187949  L 785.258182 300.030474  L 785.994545 296.658938  L 786.730909 294.456577  L 787.099091 293.88319  L 787.467273 293.698359  L 787.835455 293.92185  L 788.203636 294.566819  L 788.571818 295.639642  L 789.308182 299.060439  L 790.044545 304.102314  L 790.780909 310.587885  L 791.885455 322.449308  L 794.094545 349.797674  L 795.567273 367.158953  L 796.671818 378.211378  L 797.776364 386.936204  L 798.512727 391.292607  L 799.249091 394.420319  L 799.985455 396.300571  L 800.353636 396.773119  L 800.721818 396.936261  L 801.09 396.792878  L 801.458182 396.346671  L 801.826364 395.602131  L 802.562727 393.240069  L 803.299091 389.759781  L 804.035455 385.231384  L 805.14 376.681599  L 806.612727 362.708331  L 810.294545 325.38079  L 811.399091 317.183698  L 812.135455 313.286803  L 812.871818 310.847516  L 813.24 310.208366  L 813.608182 309.964927  L 813.976364 310.117591  L 814.344545 310.661787  L 814.712727 311.58806  L 815.449091 314.525762  L 816.185455 318.766404  L 817.29 327.072636  L 818.762727 340.338872  L 820.971818 360.387723  L 822.076364 368.793663  L 823.180909 375.464597  L 823.917273 378.842664  L 824.653636 381.354195  L 825.39 383.030058  L 826.126364 383.929448  L 826.494545 384.112448  L 826.862727 384.13275  L 827.230909 384.002595  L 827.967273 383.342253  L 828.703636 382.236506  L 829.808182 379.973176  L 831.649091 375.406121  L 833.49 370.950754  L 834.594545 368.71696  L 835.699091 366.959053  L 836.803636 365.729236  L 837.54 365.205202  L 838.276364 364.906862  L 839.012727 364.816797  L 839.749091 364.912071  L 840.853636 365.342796  L 841.958182 366.029116  L 844.167273 367.764502  L 846.376364 369.41332  L 847.849091 370.234317  L 849.321818 370.761355  L 850.794545 370.994998  L 852.267273 370.976191  L 854.108182 370.698501  L 861.471818 369.245547  L 861.84 369.2167  L 861.84 369.2167  " clip-path="url(#anim_multipulse_precision-p60d9c80b4f)" fill="none" stroke="#007f86" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_24">
+    <path d="M 711.99 408.744  L 711.99 280.602  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-patch_25">
+    <path d="M 711.99 408.744  L 873.99 408.744  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anim_multipulse_precision-line2d_100">
+    <g clip-path="url(#anim_multipulse_precision-p60d9c80b4f)">
+     <use xlink:href="#anim_multipulse_precision-m09ffad83bf" x="861.84" y="369.2167" fill="#007f86" stroke="#ffffff" stroke-width="0.9" />
+    </g>
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-line2d_101">
+   <path d="M 441.54 445.032  L 441.54 5.04  " fill="none" stroke="#9c86c8" stroke-opacity="0.6" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g id="anim_multipulse_precision-line2d_102">
+   <path d="M 5.04 225.036  L 878.04 225.036  " fill="none" stroke="#9c86c8" stroke-opacity="0.6" stroke-width="0.65" stroke-linecap="square" />
+  </g>
+  <g id="anim_multipulse_precision-text_81">
+   <g transform="translate(78.136172 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <defs>
+     <path id="anim_multipulse_precision-LinLibertineOB-54" d="M 2592 787  L 2592 3219  C 2592 3629 2656 3866 2886 3866  L 3027 3866  C 3507 3866 3776 3706 3885 3213  C 3955 3213 4077 3219 4134 3245  C 4090 3539 4058 3872 4051 4160  C 4051 4166 4038 4179 4032 4179  C 3814 4160 3104 4128 2598 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3533 19 3226  C 83 3200 192 3194 269 3194  C 397 3706 659 3866 1082 3866  L 1395 3866  C 1632 3866 1696 3629 1696 3238  L 1696 787  C 1696 256 1587 224 1075 205  C 1037 166 1037 26 1075 -13  C 1389 -6 1715 0 2131 0  C 2547 0 2893 -6 3213 -13  C 3251 26 3251 166 3213 205  C 2701 224 2592 256 2592 787  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-72" d="M 1459 1715  C 1459 1946 1530 2035 1613 2138  C 1664 2195 1722 2246 1811 2246  C 1875 2246 1939 2189 1997 2118  C 2042 2067 2150 2016 2291 2016  C 2477 2016 2662 2214 2662 2483  C 2662 2650 2470 2842 2240 2842  C 2016 2842 1773 2650 1478 2227  L 1453 2227  C 1440 2419 1408 2733 1408 2733  C 1402 2784 1350 2842 1261 2842  C 954 2765 621 2669 198 2630  C 186 2592 198 2470 211 2432  C 557 2394 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1382 0 1645 -6 1920 -13  C 1958 26 1958 166 1920 205  C 1530 230 1459 250 1459 781  L 1459 1715  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-61" d="M 1888 307  C 1933 51 2106 -64 2387 -64  C 2739 -64 2989 70 3226 294  C 3206 365 3181 416 3110 474  C 3027 410 2963 384 2842 384  C 2701 384 2662 499 2662 813  L 2675 1734  C 2675 2656 2106 2842 1581 2842  C 1114 2842 390 2573 390 2150  C 390 1965 467 1824 723 1824  C 947 1824 1120 1965 1120 2125  C 1120 2208 1075 2317 1088 2426  C 1101 2496 1146 2573 1363 2573  C 1632 2573 1856 2458 1856 1645  L 1427 1510  C 749 1299 282 1114 282 608  C 282 166 525 -64 1082 -64  C 1267 -64 1638 141 1850 307  L 1888 307  z M 1856 1395  L 1856 550  C 1696 422 1536 320 1421 320  C 1146 320 1050 506 1050 704  C 1050 941 1069 1133 1523 1286  L 1856 1395  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-6e" d="M 1459 781  L 1459 2054  L 1459 2067  C 1709 2240 1971 2368 2086 2368  C 2342 2368 2534 2253 2534 1888  L 2534 819  C 2534 282 2432 224 2170 205  C 2131 166 2131 26 2170 -13  C 2438 -6 2643 0 2950 0  C 3302 0 3584 -6 3859 -13  C 3898 26 3898 166 3859 205  C 3469 224 3366 282 3366 819  L 3366 1818  C 3366 2522 3066 2842 2515 2842  C 2253 2842 1798 2554 1446 2317  C 1434 2541 1408 2733 1408 2733  C 1402 2810 1350 2842 1261 2842  C 1024 2778 640 2688 198 2630  C 186 2592 198 2464 211 2426  C 557 2387 627 2342 627 1978  L 627 781  C 627 250 557 237 166 205  C 128 166 128 26 166 -13  C 435 -6 698 0 1043 0  C 1331 0 1517 -6 1792 -13  C 1830 26 1830 166 1792 205  C 1523 230 1459 250 1459 781  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-73" d="M 307 934  C 333 614 358 314 416 77  C 531 32 941 -64 1306 -64  C 1798 -64 2413 198 2413 762  C 2413 973 2355 1152 2214 1312  C 2029 1517 1766 1677 1472 1805  C 1216 1914 1126 2112 1126 2304  C 1126 2451 1248 2573 1434 2573  C 1658 2573 1875 2368 2035 1978  C 2150 1958 2221 1965 2285 2010  C 2285 2240 2259 2483 2202 2688  C 1997 2778 1837 2842 1485 2842  C 1146 2842 819 2714 621 2509  C 474 2355 403 2182 403 2010  C 403 1818 474 1664 602 1530  C 800 1312 1146 1082 1344 998  C 1600 883 1670 653 1670 499  C 1670 288 1466 186 1293 186  C 998 186 698 474 563 947  C 461 966 410 960 307 934  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-76" d="M 2189 2573  C 2534 2547 2573 2445 2432 2118  L 1926 947  C 1901 883 1875 934 1862 979  L 1453 2118  C 1344 2426 1254 2534 1658 2573  C 1696 2611 1696 2752 1658 2790  C 1421 2784 1165 2778 851 2778  C 627 2778 301 2784 64 2790  C 26 2752 26 2611 64 2573  C 429 2528 442 2400 576 2080  L 1414 58  C 1453 -38 1562 -77 1645 -77  C 1709 -77 1837 -64 1894 70  L 2771 2074  C 2899 2362 2982 2541 3322 2573  C 3360 2611 3360 2752 3322 2790  C 3181 2784 2976 2778 2835 2778  C 2598 2778 2362 2784 2189 2790  C 2150 2752 2150 2611 2189 2573  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-65" d="M 1133 1760  C 1139 1984 1171 2221 1261 2355  C 1357 2502 1530 2573 1606 2573  C 1779 2573 2016 2406 2016 1894  C 2016 1856 2016 1773 2003 1760  L 1133 1760  z M 2758 826  C 2496 557 2150 486 1907 486  C 1408 486 1101 774 1101 1402  C 1101 1446 1107 1472 1107 1504  L 2643 1504  C 2797 1504 2829 1613 2829 1702  C 2829 2246 2618 2842 1677 2842  C 1005 2842 237 2246 237 1267  C 237 890 371 499 646 256  C 883 32 1197 -64 1658 -64  C 2099 -64 2534 160 2854 627  C 2854 710 2822 826 2758 826  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-6c" d="M 640 813  C 640 282 538 224 147 205  C 109 166 109 26 147 -13  C 416 -6 698 0 1056 0  C 1408 0 1690 -6 1965 -13  C 2003 26 2003 166 1965 205  C 1574 224 1472 282 1472 813  L 1472 3731  C 1472 4147 1491 4384 1491 4384  C 1491 4442 1446 4467 1389 4467  C 1152 4390 640 4320 186 4301  C 166 4224 173 4154 205 4096  C 608 4064 640 4051 640 3616  L 640 813  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-69" d="M 1485 781  L 1485 2054  C 1485 2374 1510 2733 1510 2733  C 1510 2803 1453 2842 1363 2842  C 1178 2771 666 2720 224 2662  C 211 2624 224 2496 237 2458  C 582 2419 653 2374 653 2010  L 653 781  C 653 250 582 237 192 205  C 154 166 154 26 192 -13  C 461 -6 723 0 1069 0  C 1408 0 1670 -6 1946 -13  C 1984 26 1984 166 1946 205  C 1555 230 1485 250 1485 781  z M 621 3814  C 621 3603 774 3392 1030 3392  C 1318 3392 1485 3622 1485 3789  C 1485 3981 1338 4211 1069 4211  C 768 4211 621 4006 621 3814  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-74" d="M 403 2778  C 314 2771 211 2752 134 2682  L 134 2496  C 134 2464 141 2458 166 2458  L 582 2458  C 563 1811 563 992 563 672  C 563 448 614 230 755 115  C 896 -13 1133 -64 1286 -64  C 1638 -64 2029 115 2157 294  C 2157 371 2118 410 2042 474  C 1958 410 1798 384 1677 384  C 1536 384 1395 493 1395 813  C 1395 1133 1389 1818 1389 2458  L 2035 2458  C 2099 2458 2189 2483 2189 2541  L 2189 2739  C 2189 2765 2170 2778 2138 2778  L 1389 2778  L 1395 2995  C 1408 3418 1427 3718 1427 3718  C 1427 3757 1408 3770 1376 3770  C 1331 3770 1088 3699 992 3661  C 883 3616 691 3578 653 3520  C 608 3456 582 3283 582 2778  L 403 2778  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-79" d="M 1549 -1075  C 1645 -896 1747 -666 1824 -474  C 2336 762 2650 1453 2989 2170  C 3078 2355 3270 2554 3507 2573  C 3546 2611 3546 2752 3507 2790  C 3347 2784 3232 2778 3053 2778  C 2829 2778 2611 2784 2374 2790  C 2336 2752 2336 2611 2374 2573  C 2579 2554 2784 2522 2682 2291  L 2022 813  C 2016 806 2016 800 2016 800  C 2016 800 2010 813 2010 826  L 1414 2163  C 1293 2426 1235 2541 1626 2573  C 1664 2611 1664 2752 1626 2790  C 1389 2784 1005 2778 774 2778  C 557 2778 192 2784 64 2790  C 26 2752 26 2611 64 2573  C 346 2547 390 2496 570 2099  L 1395 205  C 1504 51 1626 -64 1574 -179  L 1421 -531  C 1338 -730 1261 -845 1082 -845  C 966 -845 947 -819 858 -819  C 614 -819 474 -986 474 -1114  C 474 -1203 486 -1299 550 -1370  C 608 -1446 710 -1485 800 -1485  C 883 -1485 1075 -1466 1165 -1421  C 1299 -1357 1472 -1203 1549 -1075  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-54" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(65.199997 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(107.999985 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6e" transform="translate(158.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(220.199966 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-76" transform="translate(262.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-65" transform="translate(315.799957 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.699951 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(407.499939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(450.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6c" transform="translate(500.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-69" transform="translate(533.299911 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-74" transform="translate(565.499908 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-79" transform="translate(601.299896 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_82">
+   <g transform="translate(68.086469 37.714647) scale(0.118 -0.118)" fill="#17365d">
+    <defs>
+     <path id="anim_multipulse_precision-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-2b" d="M 1600 2784  L 1600 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 1600 1446  L 1600 358  C 1600 301 1651 262 1702 262  C 1798 262 1920 346 1920 422  L 1920 1446  L 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 1920 1766  L 1920 2867  C 1920 2931 1862 2957 1811 2957  C 1747 2957 1600 2867 1600 2784  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(51.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-3d" transform="translate(76.899979 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(131.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(156.899948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(211.899933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(258.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-37" transform="translate(280.399902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(326.899887 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(373.399872 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(398.399857 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(423.399841 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(448.399826 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(473.399811 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" transform="translate(498.399796 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(552.499786 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(598.199783 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(635.39978 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(662.499771 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-79" transform="translate(694.099762 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(745.599747 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(770.599731 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(795.599716 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2b" transform="translate(820.599701 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(875.599686 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_83">
+   <g transform="translate(294.0525 16.816134) scale(0.135 -0.135)" fill="#17365d">
+    <defs>
+     <path id="anim_multipulse_precision-LinLibertineOB-4b" d="M 691 3347  L 691 781  C 691 250 512 224 160 205  C 96 166 96 26 160 -13  C 416 -6 890 0 1146 0  C 1402 0 1862 -6 2118 -13  C 2182 26 2182 166 2118 205  C 1766 224 1587 250 1587 781  L 1587 2035  C 1779 1990 1869 1901 2003 1734  L 2970 474  C 3098 307 3187 128 3200 26  C 3200 6 3206 -13 3232 -13  C 3360 -6 3699 0 3891 0  C 4141 0 4397 -6 4646 -13  C 4685 26 4685 166 4646 205  C 4454 230 4307 275 4147 474  L 2746 2131  C 2630 2259 2554 2368 2554 2419  C 2554 2464 2560 2541 2630 2605  L 3328 3226  C 3699 3558 4058 3866 4442 3923  C 4480 3962 4480 4102 4442 4141  C 4282 4134 4051 4128 3834 4128  C 3578 4128 3283 4134 3046 4141  C 3008 4102 3008 3962 3046 3923  C 3418 3885 3398 3686 3078 3360  C 2874 3155 2394 2752 2394 2752  C 1971 2381 1798 2253 1587 2182  L 1587 3347  C 1587 3878 1766 3904 2118 3923  C 2182 3962 2182 4102 2118 4141  C 1862 4134 1402 4128 1146 4128  C 890 4128 416 4134 160 4141  C 96 4102 96 3962 160 3923  C 512 3904 691 3878 691 3347  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-77" d="M 3078 2118  C 2963 2419 2886 2707 2886 2707  C 2765 2694 2650 2694 2528 2707  L 1914 1024  C 1901 979 1869 966 1850 1030  L 1478 2118  C 1376 2419 1312 2534 1715 2573  C 1754 2611 1754 2752 1715 2790  C 1478 2784 1203 2778 877 2778  C 653 2778 326 2784 90 2790  C 51 2752 51 2611 90 2573  C 454 2528 474 2406 602 2080  L 1382 58  C 1427 -70 1510 -77 1594 -77  C 1658 -77 1779 -64 1830 70  L 2432 1651  L 3046 58  C 3091 -64 3213 -77 3296 -77  C 3360 -77 3462 -64 3520 70  L 4301 2016  C 4416 2298 4525 2541 4883 2573  C 4922 2611 4922 2752 4883 2790  C 4742 2784 4627 2778 4461 2778  C 4224 2778 3949 2784 3712 2790  C 3674 2752 3674 2611 3712 2573  C 4058 2547 4083 2381 3962 2061  L 3597 1056  C 3565 973 3526 986 3501 1043  L 3078 2118  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-68" d="M 3379 819  L 3379 1818  C 3379 2522 3078 2842 2528 2842  C 2291 2842 1830 2605 1472 2374  L 1472 3731  C 1472 4147 1491 4384 1491 4384  C 1491 4442 1446 4467 1389 4467  C 1152 4390 640 4320 186 4301  C 166 4224 173 4154 205 4096  C 608 4064 640 4051 640 3616  L 640 813  C 640 282 538 224 147 205  C 109 166 109 26 147 -13  C 416 -6 698 0 1056 0  C 1357 0 1562 -6 1837 -13  C 1875 26 1875 166 1837 205  C 1568 224 1472 282 1472 813  L 1472 2118  C 1734 2291 1952 2368 2067 2368  C 2323 2368 2547 2253 2547 1888  L 2547 819  C 2547 282 2445 224 2182 205  C 2144 166 2144 26 2182 -13  C 2451 -6 2656 0 2963 0  C 3315 0 3597 -6 3872 -13  C 3910 26 3910 166 3872 205  C 3482 224 3379 282 3379 819  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-20" transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-33" d="M 1587 3635  C 1856 3635 1984 3475 1984 3181  C 1984 2694 1600 2298 1011 2170  C 1005 2144 1005 2125 1005 2099  C 1005 2035 1018 1958 1056 1914  C 1190 1952 1267 1965 1363 1965  C 1696 1965 2163 1869 2163 1101  C 2163 365 1728 205 1491 205  C 1242 205 1107 365 1024 474  C 954 570 845 710 608 710  C 410 710 294 544 294 435  C 294 301 365 205 506 134  C 736 19 1075 -64 1389 -64  C 1830 -64 2342 147 2662 531  C 2854 762 2989 1056 2989 1421  C 2989 1882 2688 2285 2150 2323  C 2246 2374 2374 2464 2470 2573  C 2624 2746 2746 2944 2746 3194  C 2746 3475 2592 3904 1709 3904  C 1037 3904 768 3680 570 3494  C 429 3366 390 3194 390 3110  C 390 3021 422 2874 634 2874  C 915 2874 992 3021 1030 3226  C 1101 3610 1370 3635 1587 3635  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-28" d="M 230 1619  C 230 1331 262 -109 1715 -1363  L 1907 -1158  C 1702 -928 966 -70 966 1619  C 966 3309 1715 4166 1907 4390  L 1728 4608  C 890 3885 230 2784 230 1619  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-31" d="M 2349 781  L 2349 3091  C 2349 3430 2400 3795 2400 3795  C 2400 3878 2349 3904 2291 3904  C 2227 3904 2118 3878 1971 3808  C 1581 3629 1146 3475 589 3245  C 589 3136 640 3034 730 2970  C 1075 3117 1306 3130 1395 3130  C 1478 3130 1517 3104 1517 2784  L 1517 781  C 1517 250 1210 224 858 205  C 794 166 794 26 858 -13  C 858 -13 1683 0 1939 0  C 2195 0 2483 -6 3008 -13  C 3072 26 3072 166 3008 205  C 2656 224 2349 250 2349 781  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-2c" d="M 717 813  C 550 813 314 550 314 410  C 314 250 442 64 570 38  C 653 13 800 -32 800 -173  C 800 -346 474 -794 186 -870  C 147 -954 154 -1024 230 -1069  C 461 -1030 742 -877 928 -691  C 1107 -512 1274 -198 1274 26  C 1274 550 1056 813 717 813  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-32" d="M 320 2906  C 320 2746 467 2560 698 2560  C 883 2560 1069 2701 1069 2899  C 1069 2931 1056 2976 1037 3034  C 1018 3078 998 3130 998 3200  C 998 3347 1216 3642 1530 3642  C 1664 3642 1792 3565 1907 3418  C 2003 3290 2080 3078 2080 2854  C 2080 2426 2048 2150 1715 1830  L 1171 1312  C 378 550 269 378 250 205  L 275 0  L 2746 0  C 2822 243 2899 685 2944 1050  C 2861 1088 2803 1114 2656 1114  C 2515 678 2330 506 2042 506  L 1210 506  C 1229 710 1293 877 1504 1075  L 1882 1421  C 2643 2118 2899 2272 2899 2874  C 2899 3149 2803 3386 2624 3558  C 2394 3776 2054 3904 1677 3904  C 762 3904 320 3302 320 2906  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineOB-29" d="M 1786 1606  C 1786 1894 1754 3334 301 4589  L 109 4384  C 314 4154 1050 3296 1050 1606  C 1050 -83 301 -941 109 -1165  L 288 -1382  C 1126 -659 1786 442 1786 1606  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-4b" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(73.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-77" transform="translate(124.199982 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(201.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-68" transform="translate(252.499954 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(314.399948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.999939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(407.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-20" transform="translate(458.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-33" transform="translate(483.399902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-28" transform="translate(534.799896 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-31" transform="translate(566.299881 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-2c" transform="translate(617.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-32" transform="translate(642.099869 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-29" transform="translate(693.499863 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_84">
+   <g transform="translate(299.582594 37.714647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <defs>
+     <path id="anim_multipulse_precision-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+     <path id="anim_multipulse_precision-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-4d" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(83.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(129.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(168.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(194.999969 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-76" transform="translate(245.399963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(295.09996 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(320.099945 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(347.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-64" transform="translate(401.399933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(451.999924 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(496.699921 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(545.699905 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(570.69989 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(595.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-34" transform="translate(620.69986 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(667.199844 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(689.199829 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_85">
+   <g transform="translate(528.136172 16.789767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-54" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(65.199997 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(107.999985 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6e" transform="translate(158.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(220.199966 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-76" transform="translate(262.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-65" transform="translate(315.799957 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.699951 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(407.499939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(450.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6c" transform="translate(500.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-69" transform="translate(533.299911 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-74" transform="translate(565.499908 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-79" transform="translate(601.299896 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_86">
+   <g transform="translate(518.086469 37.714647) scale(0.118 -0.118)" fill="#8e2a3f">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(51.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-3d" transform="translate(76.899979 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(131.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(156.899948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(211.899933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(258.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(280.399902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-30" transform="translate(326.899887 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(373.399872 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(398.399857 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(423.399841 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(448.399826 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(473.399811 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" transform="translate(498.399796 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(552.499786 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(598.199783 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(635.39978 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(662.499771 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-79" transform="translate(694.099762 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(745.599747 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(770.599731 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(795.599716 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(820.599701 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(875.599686 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_87">
+   <g transform="translate(744.0525 16.816134) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-4b" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(73.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-77" transform="translate(124.199982 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(201.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-68" transform="translate(252.499954 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(314.399948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.999939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(407.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-20" transform="translate(458.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-33" transform="translate(483.399902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-28" transform="translate(534.799896 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-31" transform="translate(566.299881 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-2c" transform="translate(617.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-32" transform="translate(642.099869 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-29" transform="translate(693.499863 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_88">
+   <g transform="translate(749.582594 37.714647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-4d" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(83.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(129.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(168.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(194.999969 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-76" transform="translate(245.399963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(295.09996 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(320.099945 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(347.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-64" transform="translate(401.399933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(451.999924 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(496.699921 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(545.699905 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(570.69989 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(595.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-34" transform="translate(620.69986 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(667.199844 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(689.199829 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_89">
+   <g transform="translate(78.136172 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-54" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(65.199997 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(107.999985 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6e" transform="translate(158.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(220.199966 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-76" transform="translate(262.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-65" transform="translate(315.799957 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.699951 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(407.499939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(450.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6c" transform="translate(500.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-69" transform="translate(533.299911 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-74" transform="translate(565.499908 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-79" transform="translate(601.299896 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_90">
+   <g transform="translate(71.331469 264.514647) scale(0.118 -0.118)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(51.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-3d" transform="translate(76.899979 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(131.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(156.899948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(203.399933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(225.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(271.899902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(318.399887 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(343.399872 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(368.399857 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(393.399841 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(418.399826 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" transform="translate(443.399811 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(497.499802 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(543.199799 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(580.399796 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(607.499786 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-79" transform="translate(639.099777 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(690.599762 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(715.599747 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(740.599731 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2b" transform="translate(765.599716 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(820.599701 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_91">
+   <g transform="translate(294.0525 243.616134) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-4b" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(73.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-77" transform="translate(124.199982 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(201.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-68" transform="translate(252.499954 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(314.399948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.999939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(407.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-20" transform="translate(458.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-33" transform="translate(483.399902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-28" transform="translate(534.799896 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-31" transform="translate(566.299881 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-2c" transform="translate(617.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-32" transform="translate(642.099869 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-29" transform="translate(693.499863 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_92">
+   <g transform="translate(299.582594 264.514647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-4d" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(83.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(129.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(168.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(194.999969 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-76" transform="translate(245.399963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(295.09996 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(320.099945 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(347.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-64" transform="translate(401.399933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(451.999924 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(496.699921 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(545.699905 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(570.69989 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(595.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-34" transform="translate(620.69986 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(667.199844 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(689.199829 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_93">
+   <g transform="translate(528.136172 243.589767) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-54" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(65.199997 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(107.999985 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6e" transform="translate(158.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(220.199966 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-76" transform="translate(262.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-65" transform="translate(315.799957 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.699951 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-73" transform="translate(407.499939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(450.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-6c" transform="translate(500.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-69" transform="translate(533.299911 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-74" transform="translate(565.499908 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-79" transform="translate(601.299896 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_94">
+   <g transform="translate(521.331469 264.514647) scale(0.118 -0.118)" fill="#8e2a3f">
+    <defs>
+     <path id="anim_multipulse_precision-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+    </defs>
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-70" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(51.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-3d" transform="translate(76.899979 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(131.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-32" transform="translate(156.899948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(203.399933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-38" transform="translate(225.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(271.899902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(318.399887 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(343.399872 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(368.399857 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(393.399841 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(418.399826 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-50" transform="translate(443.399811 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(497.499802 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-72" transform="translate(543.199799 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(580.399796 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-74" transform="translate(607.499786 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-79" transform="translate(639.099777 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(690.599762 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(715.599747 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(740.599731 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2212" transform="translate(765.599716 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-31" transform="translate(820.599701 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_95">
+   <g transform="translate(744.0525 243.616134) scale(0.135 -0.135)" fill="#17365d">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-4b" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(73.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-77" transform="translate(124.199982 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(201.899963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-68" transform="translate(252.499954 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(314.399948 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-72" transform="translate(364.999939 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-61" transform="translate(407.799927 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-20" transform="translate(458.399918 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-33" transform="translate(483.399902 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-28" transform="translate(534.799896 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-31" transform="translate(566.299881 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-2c" transform="translate(617.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-32" transform="translate(642.099869 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineOB-29" transform="translate(693.499863 0)" />
+   </g>
+  </g>
+  <g id="anim_multipulse_precision-text_96">
+   <g transform="translate(749.582594 264.514647) scale(0.118 -0.118)" fill="#6e4b9e">
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-4d" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-61" transform="translate(83.899994 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-73" transform="translate(129.599991 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6c" transform="translate(168.599976 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6f" transform="translate(194.999969 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-76" transform="translate(245.399963 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(295.09996 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-69" transform="translate(320.099945 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-6e" transform="translate(347.199936 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-64" transform="translate(401.399933 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-65" transform="translate(451.999924 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-78" transform="translate(496.699921 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(545.699905 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(570.69989 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-20" transform="translate(595.699875 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-34" transform="translate(620.69986 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-2e" transform="translate(667.199844 0)" />
+    <use xlink:href="#anim_multipulse_precision-LinLibertineO-35" transform="translate(689.199829 0)" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="anim_multipulse_precision-pdec8d015eb">
+   <rect x="41.49" y="53.802" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-p3aa1b19d72">
+   <rect x="261.99" y="53.802" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-p37a81a30a0">
+   <rect x="491.49" y="53.802" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-pd8334c966e">
+   <rect x="711.99" y="53.802" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-p72f58bbead">
+   <rect x="41.49" y="280.602" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-p846d2c756c">
+   <rect x="261.99" y="280.602" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-p007faddadc">
+   <rect x="491.49" y="280.602" width="162" height="128.142" />
+  </clipPath>
+  <clipPath id="anim_multipulse_precision-p60d9c80b4f">
+   <rect x="711.99" y="280.602" width="162" height="128.142" />
+  </clipPath>
+ </defs>
+</svg>
