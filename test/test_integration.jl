@@ -232,8 +232,9 @@ end
 end
 
 @testset "Quickstart example and model registry script" begin
-    ex_out = read(`$(Base.julia_cmd()) --startup-file=no --project=$(@__DIR__) $(joinpath(@__DIR__, "..", "docs", "examples", "first.jl"))`, String)
+    proj = something(Base.active_project(), @__DIR__)
+    ex_out = read(`$(Base.julia_cmd()) --startup-file=no --project=$proj $(joinpath(@__DIR__, "..", "docs", "examples", "first.jl"))`, String)
     @test count("parity_ok = true", ex_out) == 4
-    mod_out = read(`$(Base.julia_cmd()) --startup-file=no --project=$(@__DIR__) $(joinpath(@__DIR__, "..", "docs", "models.jl"))`, String)
+    mod_out = read(`$(Base.julia_cmd()) --startup-file=no --project=$proj $(joinpath(@__DIR__, "..", "docs", "models.jl"))`, String)
     @test length(split(strip(mod_out), '\n')) == 9
 end

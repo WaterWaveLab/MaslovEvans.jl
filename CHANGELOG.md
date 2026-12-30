@@ -4,6 +4,10 @@
 
 This file records changes to MaslovEvans.jl.
 
+## v0.1.1 (2026-12-30)
+
+The integration test for the quickstart script and model catalogue now passes the active test project to its subprocesses so that `Pkg.test("MaslovEvans")` passes cleanly inside read-only installed package depots on Julia 1.10 and Julia 1.13.
+
 ## v0.1.0 (2026-12-30)
 
 The initial release provides spectral calculations for local travelling-wave equations and regular boundary problems. Runtime dependencies are `WaterWaveBase`, `WaveTimeSteppers`, `LinearAlgebra` and `Random`. The licence is `AGPL-3.0-only`.
