@@ -4,7 +4,7 @@
 
 A travelling wave has a localized growing mode if its temporal eigenvalue has positive real part and the associated disturbance decays at both spatial ends. MaslovEvans.jl finds such modes by matching the decaying solutions of a first-order spatial equation.
 
-Use a Hamiltonian system `J u_x = C(x, λ) u` for real Maslov counts, a general system `u_x = A(x, λ) u` for complex Evans calculations, or a regular Sturm–Liouville problem for separated boundary conditions. The [online guide](docs/src/index.md) and [model catalogue](docs/src/models.md) give the equations, assumptions and sources. The package belongs to Layer 3 of WaterWaveLab and depends on `WaterWaveBase`, `WaveTimeSteppers`, `LinearAlgebra` and `Random`.
+Use a Hamiltonian system `J u_x = C(x, λ) u` for real Maslov counts, a general system `u_x = A(x, λ) u` for complex Evans calculations, or a regular Sturm–Liouville problem for separated boundary conditions. The [online documentation](https://waterwavelab.org/docs/MaslovEvans/), [mathematical manual](https://waterwavelab.org/docs/MaslovEvans/manual.pdf), and [model catalogue](https://waterwavelab.org/docs/MaslovEvans/models.html) give the equations, proofs, assumptions and sources. The package belongs to Layer 3 of WaterWaveLab and depends on `WaterWaveBase`, `WaveTimeSteppers`, `LinearAlgebra` and `Random`.
 
 ## Count a known spectrum
 
@@ -50,9 +50,9 @@ Use a positively oriented closed circle, rectangle or semicircle in an analytic 
 
 ## Choose another calculation
 
-The [Maslov guide](docs/src/symplectic-maslov.md) explains the two LW–SW spectral gaps. For [periodic waves and fronts](docs/src/periodic-fronts.md), distinguish a small multiplier gap from loss of hyperbolicity and resolve individual crossings. The [multi-pulse guide](docs/src/transversality-multipulse.md) tests transversality and the empirical Kawahara rule. The [Hamiltonian–Krein and edge guide](docs/src/krein-edge.md) explains constrained counts and the sign of the decay exponent.
+The [Maslov guide](https://waterwavelab.org/docs/MaslovEvans/symplectic-maslov.html) explains the two LW–SW spectral gaps. For [periodic waves and fronts](https://waterwavelab.org/docs/MaslovEvans/periodic-fronts.html), distinguish a small multiplier gap from loss of hyperbolicity and resolve individual crossings. The [multi-pulse guide](https://waterwavelab.org/docs/MaslovEvans/transversality-multipulse.html) tests transversality and the empirical Kawahara rule. The [Hamiltonian–Krein and edge guide](https://waterwavelab.org/docs/MaslovEvans/krein-edge.html) explains constrained counts and the sign of the decay exponent.
 
-The [forced-KdV and boundary guide](docs/src/topography-sturm-liouville.md) distinguishes positive Hessian eigenvalues from temporal growth. The Hessian essential spectrum is `λ ⩽ −(F − 1)`. At `F = 1.2` the limiting half-spacing increment is `1.43393`. On compact intervals a monotone pencil permits rotation counting with sixth-order extrapolated Cayley midpoint steps, QR and safeguarded secant and bisection refinement. Check both the spatial mesh and spectral scan.
+The [forced-KdV and boundary guide](https://waterwavelab.org/docs/MaslovEvans/topography-sturm-liouville.html) distinguishes positive Hessian eigenvalues from temporal growth. The Hessian essential spectrum is `λ ⩽ −(F − 1)`. At `F = 1.2` the limiting half-spacing increment is `1.43393`. On compact intervals a monotone pencil permits rotation counting with sixth-order extrapolated Cayley midpoint steps, QR and safeguarded secant and bisection refinement. Check both the spatial mesh and spectral scan.
 
 ## Precision and verification
 
